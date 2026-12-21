@@ -1,4 +1,10 @@
-# Prediksi Harga Tiket Pesawat Menggunakan Feedforward Neural Network dan XGBoost Berbasis Tabular Data dengan Explainable AI (SHAP)
+# Flight Price Prediction
+
+## Overview
+### Academic Context
+- Course        : Machine Learning
+- Institution   : University of Muhammadiyah Malang
+- Project Type  : Final Assignment (UAP)
 
 ## Dataset
 

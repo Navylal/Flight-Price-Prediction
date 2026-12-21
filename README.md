@@ -1,12 +1,12 @@
-# Flight Price Prediction
+# ✈️ Flight Price Prediction
 
-## Overview
+## 🎯 Overview
 ### Academic Context
 - Course        : Machine Learning
 - Institution   : University of Muhammadiyah Malang
 - Project Type  : Final Assignment (UAP)
 
-## Dataset
+## 📊 Dataset
 
 ### Dataset Information
 - Source             : [Flight Price Prediction](https://www.kaggle.com/datasets/shubhambathwal/flight-price-prediction)

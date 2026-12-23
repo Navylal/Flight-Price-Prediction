@@ -1,10 +1,10 @@
 streamlit
+altair
 pandas
 numpy
-matplotlib
 shap
 joblib
 scikit-learn==1.6.1
-xgboost==3.2.0
+xgboost==3.5.0
 keras==3.15.1
 tensorflow-cpu

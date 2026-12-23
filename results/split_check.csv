@@ -1,0 +1,4 @@
+model,MAE,RMSE,R2,MAPE_%
+random split,65.224,99.258,0.727,22.541
+split by legId (used below),65.671,98.592,0.725,22.492
+time split (train on earlier search dates),63.606,96.414,0.715,23.053

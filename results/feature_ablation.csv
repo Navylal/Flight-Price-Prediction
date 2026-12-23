@@ -1,0 +1,9 @@
+model,MAE,RMSE,R2,MAPE_%,n_features
+all features,65.671,98.592,0.725,22.492,50
+"without route (origin, destination)",72.36,107.455,0.674,24.713,18
+without airline,72.892,108.498,0.667,25.854,42
+without distance,67.424,100.934,0.712,23.136,48
+without duration,65.77,98.89,0.724,22.546,49
+without days_left,68.081,100.708,0.713,23.547,49
+"without flight date (dow, month)",75.257,110.44,0.655,26.425,48
+without basic economy flag,72.09,105.39,0.686,25.97,49

@@ -1,0 +1,6 @@
+model,MAE,RMSE,R2,MAPE_%
+Ridge (baseline),92.057,129.816,0.524,33.853
+XGBoost (default),65.671,98.592,0.725,22.492
+XGBoost (tuned),60.025,92.995,0.756,20.071
+Random Forest,64.776,99.338,0.721,22.215
+Feedforward NN,65.639,98.841,0.724,22.71

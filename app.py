@@ -1,7 +1,6 @@
 import json
 
 import altair as alt
-import joblib
 import keras
 import numpy as np
 import pandas as pd
@@ -44,7 +43,8 @@ def load_artifacts():
     xgb = XGBRegressor()
     xgb.load_model(f"{MODEL_DIR}/xgb_model.json")
     fnn = keras.models.load_model(f"{MODEL_DIR}/fnn_model.keras")
-    scalers = joblib.load(f"{MODEL_DIR}/scalers.joblib")
+    with open(f"{MODEL_DIR}/scalers.json") as f:
+        scalers = json.load(f)
     routes = pd.read_csv(f"{MODEL_DIR}/route_defaults.csv")
     explainer = shap.TreeExplainer(xgb)
     route_airlines = pd.read_csv(f"{MODEL_DIR}/route_airlines.csv")
@@ -68,9 +68,9 @@ def build_features(trip, days_left, columns):
 def predict_fnn(fnn, scalers, rows):
     x = rows.copy()
     cols = scalers["scale_cols"]
-    x[cols] = scalers["x_scaler"].transform(x[cols])
-    pred = fnn.predict(x.values.astype("float32"), verbose=0)
-    return scalers["y_scaler"].inverse_transform(pred).ravel()
+    x[cols] = (x[cols] - np.array(scalers["x_mean"])) / np.array(scalers["x_scale"])
+    pred = fnn.predict(x.values.astype("float32"), verbose=0).ravel()
+    return pred * scalers["y_scale"] + scalers["y_mean"]
 
 
 st.set_page_config(page_title="Flight Fare Prediction", page_icon="✈️", layout="wide")
@@ -99,7 +99,8 @@ with st.sidebar:
                          format_func=lambda n: "Nonstop" if n == 0 else f"{n} stop(s)")
     airlines = sorted(route_airlines.query(
         "origin == @origin and destination == @destination and stops == @stops")["airline"])
-    airline = st.selectbox("Airline", airlines)
+    airline = st.selectbox("Airline", airlines,
+                           index=airlines.index("American Airlines") if "American Airlines" in airlines else 0)
     month = st.selectbox("Departure month", list(MONTHS), index=2)
     day = st.selectbox("Departure day", DAYS)
     dep_hour = st.slider("Departure hour (local time)", 0, 23, 9)
@@ -139,11 +140,16 @@ xgb_price = max(float(xgb.predict(row)[0]), 0)
 fnn_price = max(float(predict_fnn(fnn, scalers, row)[0]), 0)
 
 col1, col2 = st.columns(2)
-for col, label, price, mae in [(col1, "XGBoost", xgb_price, meta["xgb_mae"]),
-                               (col2, "Neural Network", fnn_price, meta["nn_mae"])]:
+for col, label, price, mae, mape in [
+        (col1, "XGBoost", xgb_price, meta["xgb_mae"], meta.get("xgb_mape")),
+        (col2, "Neural Network", fnn_price, meta["nn_mae"], meta.get("nn_mape"))]:
     with col.container(border=True):
         st.metric(label, f"${price:,.0f}")
-        st.caption(f"Typical error: ±${mae:,.0f} (test MAE)")
+        if mape:
+            st.caption(f"Typical error about ±{mape:.0f}% (test MAPE), "
+                       f"roughly ${price * (1 - mape / 100):,.0f} to ${price * (1 + mape / 100):,.0f}")
+        else:
+            st.caption(f"Typical error: ±${mae:,.0f} (test MAE)")
 
 if abs(xgb_price - fnn_price) > 0.3 * min(xgb_price, fnn_price):
     st.warning("The models disagree by more than 30%. Treat these estimates with caution.",
@@ -180,7 +186,8 @@ with st.container(border=True):
     marker = alt.Chart(pd.DataFrame({"days": [days_left]})).mark_rule(
         color=GRAY, strokeDash=[2, 3]).encode(x="days:Q")
     st.altair_chart(lines + marker, width="stretch")
-    st.caption("A model estimate from one period of data, not a guarantee of future prices.")
+    st.caption("Compares different flights searched at different times, it is not the price history of "
+               "one flight. A model estimate from one period of data, not a guarantee of future prices.")
 
 values = pd.Series(explainer.shap_values(row)[0], index=row.columns)
 

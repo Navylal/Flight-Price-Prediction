@@ -1,2474 +1,2474 @@
-origin,destination,stops,airline
-CLT,PHL,1,American Airlines
-IAD,JFK,2,Other
-CLT,DTW,1,Delta
-LGA,ORD,0,United
-PHL,ORD,1,American Airlines
-MIA,ORD,1,Delta
-DEN,DFW,0,United
-SFO,DTW,1,United
-DTW,ATL,0,Delta
-JFK,DFW,1,American Airlines
-DFW,LAX,0,American Airlines
-LGA,PHL,1,United
-ORD,SFO,0,United
-DFW,CLT,0,American Airlines
-LGA,DEN,0,United
-SFO,MIA,1,JetBlue Airways
-MIA,BOS,0,Delta
-MIA,DEN,1,American Airlines
-DFW,EWR,1,United
-LGA,SFO,1,Delta
-BOS,DFW,1,Spirit Airlines
-BOS,DFW,1,Delta
-DTW,CLT,1,Delta
-ATL,MIA,0,American Airlines
-CLT,MIA,1,American Airlines
-PHL,MIA,1,United
-JFK,ORD,0,JetBlue Airways
-IAD,JFK,2,American Airlines
-BOS,MIA,1,United
-ATL,LGA,0,Delta
-DEN,PHL,1,United
-LGA,MIA,0,American Airlines
-CLT,LAX,1,United
-OAK,SFO,1,Delta
-ORD,ATL,1,Spirit Airlines
-ATL,DEN,1,American Airlines
-IAD,ORD,1,Delta
-DEN,CLT,1,Delta
-MIA,DFW,0,American Airlines
-SFO,LAX,0,Alaska Airlines
-ORD,OAK,1,Delta
-CLT,DTW,1,United
-MIA,JFK,0,Delta
-CLT,LGA,0,American Airlines
-LGA,DEN,1,Delta
-IAD,DFW,0,American Airlines
-DEN,MIA,1,American Airlines
-PHL,JFK,1,American Airlines
-CLT,DFW,0,American Airlines
-DEN,BOS,0,United
-LAX,JFK,1,American Airlines
-DTW,PHL,1,United
-JFK,CLT,1,American Airlines
-PHL,LAX,1,American Airlines
-BOS,LAX,1,Spirit Airlines
-ORD,MIA,1,Delta
-EWR,DFW,0,United
-LAX,SFO,0,United
-LAX,DTW,1,Delta
-LGA,ATL,0,Delta
-LAX,LGA,1,United
-LGA,ATL,1,Frontier Airlines
-DEN,DTW,1,Delta
-LAX,IAD,1,Delta
-ORD,LGA,0,Delta
-JFK,DTW,2,Delta
-CLT,DFW,1,American Airlines
-DEN,LAX,2,Other
-ORD,DFW,1,Spirit Airlines
-OAK,DEN,1,Alaska Airlines
-PHL,ORD,1,Frontier Airlines
-PHL,DEN,1,United
-DTW,MIA,1,Delta
-DFW,LAX,1,United
-OAK,BOS,2,Delta
-PHL,DFW,1,Delta
-LAX,EWR,0,JetBlue Airways
-EWR,CLT,0,JetBlue Airways
-ATL,LGA,1,United
-SFO,OAK,1,United
-EWR,ATL,0,Delta
-ORD,DFW,1,American Airlines
-LGA,DTW,1,American Airlines
-ORD,DFW,1,Delta
-DEN,BOS,1,United
-DTW,ATL,3,United
-ATL,LAX,0,Delta
-ORD,LAX,1,Spirit Airlines
-SFO,BOS,1,United
-JFK,DEN,1,Delta
-ORD,PHL,1,American Airlines
-LAX,JFK,0,JetBlue Airways
-OAK,ORD,1,Alaska Airlines
-EWR,ATL,0,United
-MIA,DTW,1,Spirit Airlines
-ORD,DEN,1,American Airlines
-LAX,BOS,1,JetBlue Airways
-BOS,JFK,0,Delta
-MIA,DTW,1,United
-JFK,DFW,1,Delta
-ATL,LAX,1,American Airlines
-CLT,DFW,1,Delta
-OAK,ATL,2,Alaska Airlines
-JFK,MIA,0,JetBlue Airways
-MIA,DTW,2,American Airlines
-IAD,ATL,1,American Airlines
-LGA,PHL,1,American Airlines
-IAD,LGA,1,American Airlines
-DFW,IAD,1,Delta
-ATL,DTW,3,Delta
-BOS,LGA,0,JetBlue Airways
-DEN,LGA,1,American Airlines
-JFK,MIA,1,American Airlines
-MIA,DFW,1,Delta
-MIA,IAD,1,American Airlines
-DFW,ATL,1,United
-LGA,ATL,1,American Airlines
-JFK,CLT,0,American Airlines
-DEN,JFK,1,United
-LGA,OAK,2,United
-ORD,BOS,0,JetBlue Airways
-DEN,LGA,1,JetBlue Airways
-DFW,MIA,0,American Airlines
-SFO,JFK,1,Delta
-DTW,DEN,1,American Airlines
-MIA,CLT,1,Delta
-DFW,OAK,1,Spirit Airlines
-ORD,PHL,0,American Airlines
-MIA,BOS,1,United
-LGA,OAK,2,Alaska Airlines
-CLT,MIA,0,American Airlines
-SFO,LGA,2,Alaska Airlines
-BOS,SFO,1,American Airlines
-IAD,LGA,1,United
-LAX,ORD,1,Delta
-MIA,DFW,1,American Airlines
-IAD,PHL,1,Delta
-SFO,EWR,0,JetBlue Airways
-DEN,LGA,1,United
-ATL,MIA,0,Delta
-DTW,BOS,1,United
-DFW,DTW,1,Spirit Airlines
-LGA,DEN,1,Spirit Airlines
-DFW,CLT,1,Delta
-DEN,LGA,0,Delta
-DTW,CLT,1,JetBlue Airways
-ORD,MIA,1,American Airlines
-DFW,SFO,1,Delta
-LGA,DFW,1,American Airlines
-BOS,DTW,1,United
-LAX,DTW,1,Alaska Airlines
-BOS,LGA,1,American Airlines
-DEN,CLT,1,United
-LAX,DTW,1,American Airlines
-CLT,DEN,0,American Airlines
-JFK,PHL,1,Delta
-DFW,IAD,0,American Airlines
-IAD,SFO,1,United
-JFK,DFW,2,Delta
-SFO,ORD,0,United
-LGA,CLT,1,United
-BOS,IAD,1,Delta
-CLT,LGA,1,American Airlines
-LAX,MIA,1,Delta
-BOS,LAX,1,American Airlines
-ATL,DFW,1,Spirit Airlines
-PHL,EWR,1,American Airlines
-PHL,SFO,1,United
-IAD,BOS,1,United
-LGA,MIA,1,American Airlines
-DFW,EWR,1,American Airlines
-SFO,PHL,1,Alaska Airlines
-CLT,BOS,0,American Airlines
-BOS,DTW,1,Spirit Airlines
-ATL,ORD,1,American Airlines
-SFO,PHL,0,American Airlines
-DEN,LAX,1,Alaska Airlines
-IAD,ORD,3,United
-CLT,ATL,1,United
-SFO,JFK,0,United
-LAX,BOS,0,American Airlines
-DTW,BOS,0,Delta
-OAK,ATL,1,Delta
-LGA,BOS,0,Delta
-BOS,CLT,1,American Airlines
-IAD,LGA,0,United
-DFW,ORD,1,American Airlines
-LGA,OAK,2,Delta
-DFW,JFK,1,United
-DTW,EWR,1,Spirit Airlines
-ORD,DFW,0,United
-SFO,DEN,1,United
-BOS,LGA,1,United
-LAX,DEN,1,Frontier Airlines
-IAD,JFK,0,Delta
-LAX,MIA,1,American Airlines
-OAK,CLT,2,Alaska Airlines
-BOS,DFW,1,American Airlines
-LAX,DFW,0,American Airlines
-DTW,DFW,1,United
-DTW,CLT,1,United
-LGA,DFW,0,Delta
-IAD,DTW,1,American Airlines
-DTW,CLT,0,American Airlines
-ATL,DFW,0,American Airlines
-LAX,DFW,1,Spirit Airlines
-LAX,BOS,1,American Airlines
-ORD,LGA,1,American Airlines
-DEN,ORD,1,Spirit Airlines
-SFO,PHL,1,United
-LGA,DFW,1,Spirit Airlines
-OAK,BOS,2,Alaska Airlines
-JFK,IAD,1,American Airlines
-LGA,LAX,1,Spirit Airlines
-OAK,IAD,1,Alaska Airlines
-LGA,ATL,1,United
-CLT,BOS,1,United
-ATL,PHL,1,American Airlines
-LAX,ORD,1,Alaska Airlines
-ORD,EWR,1,Spirit Airlines
-SFO,EWR,0,Alaska Airlines
-CLT,BOS,1,Delta
-DFW,ORD,1,United
-EWR,PHL,1,American Airlines
-LAX,LGA,1,American Airlines
-DTW,CLT,1,American Airlines
-MIA,PHL,1,American Airlines
-IAD,CLT,0,American Airlines
-MIA,ORD,1,American Airlines
-LAX,MIA,1,United
-DTW,OAK,2,Delta
-LGA,ORD,0,JetBlue Airways
-OAK,BOS,1,Delta
-MIA,DEN,2,American Airlines
-LGA,DTW,0,JetBlue Airways
-LGA,LAX,1,United
-SFO,IAD,1,United
-PHL,DTW,1,United
-OAK,LAX,2,Alaska Airlines
-ATL,DEN,1,United
-MIA,LAX,1,United
-SFO,LGA,1,United
-DFW,OAK,2,Spirit Airlines
-PHL,DFW,1,United
-CLT,IAD,0,American Airlines
-LAX,DFW,0,Delta
-PHL,CLT,0,American Airlines
-LGA,CLT,1,American Airlines
-ORD,LAX,1,Delta
-IAD,LAX,1,American Airlines
-ORD,DFW,0,American Airlines
-JFK,IAD,2,American Airlines
-ATL,JFK,1,American Airlines
-CLT,ATL,0,American Airlines
-PHL,MIA,0,American Airlines
-MIA,LAX,2,Delta
-MIA,DEN,1,Frontier Airlines
-BOS,ATL,0,JetBlue Airways
-DTW,SFO,1,Delta
-ATL,JFK,1,Delta
-SFO,MIA,1,American Airlines
-JFK,OAK,1,Delta
-DFW,DEN,0,American Airlines
-EWR,MIA,0,JetBlue Airways
-BOS,OAK,1,Alaska Airlines
-CLT,DTW,0,American Airlines
-SFO,CLT,1,United
-OAK,JFK,1,Delta
-LAX,DEN,1,Delta
-ATL,EWR,0,Delta
-DTW,LAX,1,American Airlines
-MIA,JFK,0,American Airlines
-PHL,ORD,1,Delta
-ATL,SFO,1,United
-LGA,SFO,1,JetBlue Airways
-DTW,OAK,2,United
-PHL,LGA,1,JetBlue Airways
-ATL,SFO,1,Frontier Airlines
-EWR,DTW,1,Spirit Airlines
-OAK,BOS,1,Alaska Airlines
-JFK,BOS,0,American Airlines
-ATL,ORD,1,JetBlue Airways
-LAX,CLT,1,United
-BOS,EWR,0,American Airlines
-CLT,DEN,1,Frontier Airlines
-LAX,EWR,1,American Airlines
-IAD,DFW,1,Delta
-PHL,DEN,0,United
-DFW,BOS,1,Spirit Airlines
-ORD,BOS,1,American Airlines
-BOS,LAX,1,JetBlue Airways
-MIA,PHL,1,Frontier Airlines
-LAX,SFO,0,JetBlue Airways
-ORD,LAX,0,United
-PHL,IAD,1,United
-DTW,OAK,1,Delta
-LAX,PHL,1,JetBlue Airways
-EWR,ORD,1,United
-OAK,DFW,1,Spirit Airlines
-ORD,ATL,1,American Airlines
-LAX,ATL,0,American Airlines
-CLT,LAX,1,Alaska Airlines
-DFW,SFO,1,United
-OAK,CLT,2,Delta
-ATL,IAD,0,Delta
-LGA,LAX,1,Delta
-DFW,BOS,1,American Airlines
-BOS,CLT,0,American Airlines
-IAD,LGA,2,Other
-DFW,SFO,1,Alaska Airlines
-ORD,EWR,0,JetBlue Airways
-DFW,LGA,1,Frontier Airlines
-OAK,LGA,2,Alaska Airlines
-ATL,PHL,0,Delta
-ORD,SFO,1,Delta
-ORD,MIA,0,United
-DFW,LAX,1,American Airlines
-BOS,DEN,1,United
-PHL,ORD,0,American Airlines
-LGA,IAD,0,United
-ATL,BOS,0,JetBlue Airways
-SFO,DTW,1,Alaska Airlines
-SFO,ORD,1,United
-DTW,CLT,2,Delta
-LGA,ORD,1,Spirit Airlines
-JFK,LAX,0,Delta
-CLT,SFO,2,Delta
-JFK,LAX,1,American Airlines
-SFO,DEN,0,Frontier Airlines
-DTW,LAX,1,Alaska Airlines
-SFO,OAK,1,Delta
-ORD,MIA,1,United
-JFK,SFO,1,JetBlue Airways
-LAX,ATL,1,Delta
-CLT,PHL,1,JetBlue Airways
-DEN,LAX,1,American Airlines
-PHL,CLT,1,Spirit Airlines
-MIA,DEN,1,Delta
-DFW,LGA,0,Delta
-DFW,DEN,1,Spirit Airlines
-DFW,LGA,0,American Airlines
-EWR,IAD,1,American Airlines
-LGA,DFW,1,United
-LAX,BOS,1,United
-DTW,ATL,1,American Airlines
-ORD,JFK,1,United
-OAK,DEN,1,Delta
-JFK,CLT,0,JetBlue Airways
-OAK,PHL,2,Delta
-BOS,SFO,2,American Airlines
-LAX,ATL,1,United
-MIA,CLT,1,United
-CLT,ATL,0,Delta
-EWR,CLT,1,Delta
-DTW,LAX,1,Delta
-SFO,EWR,0,United
-MIA,DTW,1,JetBlue Airways
-LAX,JFK,1,Delta
-ATL,DTW,0,Delta
-DFW,LGA,1,Delta
-DTW,ATL,1,United
-EWR,LAX,1,American Airlines
-DFW,ORD,1,Delta
-MIA,LAX,1,Delta
-PHL,LGA,1,United
-CLT,LGA,1,United
-ORD,EWR,0,United
-DFW,OAK,2,United
-DEN,ORD,0,United
-ORD,OAK,2,United
-DEN,EWR,1,United
-ORD,LAX,0,American Airlines
-PHL,ATL,0,Frontier Airlines
-JFK,LAX,1,Alaska Airlines
-MIA,LAX,0,JetBlue Airways
-ATL,PHL,0,Frontier Airlines
-ATL,ORD,0,United
-DFW,ATL,0,American Airlines
-ATL,ORD,1,United
-SFO,MIA,2,Alaska Airlines
-LAX,DEN,1,Alaska Airlines
-LAX,BOS,1,Delta
-ORD,OAK,1,Alaska Airlines
-SFO,LAX,0,United
-EWR,CLT,1,United
-JFK,MIA,0,American Airlines
-IAD,MIA,1,Delta
-BOS,DEN,1,JetBlue Airways
-MIA,JFK,1,American Airlines
-IAD,DEN,1,Delta
-MIA,SFO,2,Alaska Airlines
-BOS,ATL,1,United
-LAX,DTW,0,Spirit Airlines
-DEN,ORD,1,Delta
-CLT,SFO,1,United
-EWR,ORD,1,Spirit Airlines
-BOS,DEN,0,United
-PHL,JFK,1,Delta
-ATL,DTW,1,JetBlue Airways
-EWR,DEN,1,American Airlines
-LAX,MIA,1,Alaska Airlines
-SFO,ORD,1,Alaska Airlines
-LAX,DFW,1,United
-ATL,DFW,1,United
-EWR,SFO,1,United
-MIA,EWR,1,Delta
-BOS,DEN,1,American Airlines
-LAX,MIA,2,Alaska Airlines
-SFO,LGA,1,Delta
-MIA,LGA,1,American Airlines
-SFO,ATL,1,Alaska Airlines
-DEN,LAX,0,United
-IAD,LGA,2,American Airlines
-DEN,BOS,1,American Airlines
-DEN,LGA,1,Spirit Airlines
-DEN,IAD,1,United
-DEN,LAX,1,Delta
-OAK,LAX,1,Alaska Airlines
-PHL,LAX,1,JetBlue Airways
-DEN,DTW,1,American Airlines
-LGA,MIA,1,Frontier Airlines
-DEN,DFW,1,Delta
-CLT,SFO,0,American Airlines
-LAX,DTW,1,Spirit Airlines
-JFK,ORD,1,Delta
-EWR,DTW,1,Delta
-PHL,ATL,1,United
-DFW,ATL,1,Frontier Airlines
-ORD,JFK,0,Delta
-LGA,DFW,0,American Airlines
-LAX,DTW,1,United
-MIA,OAK,1,Delta
-PHL,OAK,2,United
-DEN,LGA,0,American Airlines
-LGA,ATL,0,JetBlue Airways
-ORD,IAD,0,United
-DFW,ORD,1,Spirit Airlines
-JFK,ATL,1,Delta
-EWR,DFW,1,Spirit Airlines
-SFO,JFK,1,JetBlue Airways
-DTW,DEN,1,Spirit Airlines
-BOS,ATL,0,Delta
-SFO,DFW,1,Alaska Airlines
-DFW,LGA,1,American Airlines
-DFW,MIA,0,Frontier Airlines
-CLT,BOS,1,Spirit Airlines
-BOS,EWR,0,United
-LAX,PHL,1,Delta
-PHL,EWR,1,Delta
-SFO,CLT,1,Delta
-EWR,ATL,1,Spirit Airlines
-LAX,IAD,0,United
-CLT,ORD,1,American Airlines
-BOS,ORD,1,Spirit Airlines
-MIA,BOS,1,JetBlue Airways
-JFK,OAK,2,Delta
-DTW,BOS,1,Spirit Airlines
-BOS,LAX,0,United
-PHL,DTW,1,JetBlue Airways
-ATL,LGA,1,JetBlue Airways
-LGA,LAX,1,American Airlines
-CLT,LAX,1,American Airlines
-LGA,BOS,1,United
-DEN,BOS,1,Delta
-MIA,JFK,0,JetBlue Airways
-SFO,DEN,1,Alaska Airlines
-DFW,MIA,1,Delta
-JFK,LAX,0,American Airlines
-DTW,LAX,1,JetBlue Airways
-ORD,DFW,0,Spirit Airlines
-ATL,EWR,1,American Airlines
-LAX,DEN,1,United
-PHL,CLT,1,American Airlines
-BOS,DTW,1,American Airlines
-EWR,ORD,1,American Airlines
-LAX,DTW,0,Delta
-BOS,ATL,1,American Airlines
-LGA,ORD,1,United
-SFO,DTW,1,JetBlue Airways
-CLT,EWR,0,American Airlines
-BOS,ATL,1,Delta
-MIA,PHL,1,Delta
-OAK,ORD,1,Delta
-LAX,ATL,1,Spirit Airlines
-IAD,DEN,1,United
-ORD,MIA,1,JetBlue Airways
-ATL,DEN,0,Delta
-EWR,DTW,1,American Airlines
-DTW,BOS,1,American Airlines
-IAD,DTW,0,Delta
-LGA,DFW,0,JetBlue Airways
-CLT,EWR,1,Spirit Airlines
-ORD,EWR,1,United
-DFW,PHL,1,American Airlines
-JFK,BOS,1,Other
-JFK,SFO,0,JetBlue Airways
-DTW,DFW,1,Spirit Airlines
-DTW,DFW,1,Delta
-JFK,DTW,1,Delta
-BOS,LGA,0,Delta
-SFO,MIA,0,American Airlines
-DTW,ORD,1,United
-ATL,DEN,1,Frontier Airlines
-JFK,BOS,0,JetBlue Airways
-LAX,SFO,0,American Airlines
-MIA,BOS,1,American Airlines
-DEN,BOS,0,JetBlue Airways
-ATL,DTW,1,Spirit Airlines
-BOS,LAX,1,Delta
-DFW,MIA,0,Spirit Airlines
-ATL,DTW,1,American Airlines
-LAX,ORD,0,American Airlines
-SFO,ATL,1,United
-CLT,JFK,0,JetBlue Airways
-JFK,SFO,0,American Airlines
-LAX,CLT,0,American Airlines
-SFO,BOS,0,JetBlue Airways
-DTW,SFO,1,United
-ATL,MIA,1,United
-SFO,BOS,1,American Airlines
-MIA,LGA,1,United
-EWR,CLT,0,American Airlines
-DTW,DEN,0,Delta
-PHL,SFO,1,Frontier Airlines
-LAX,EWR,1,United
-IAD,DFW,1,American Airlines
-EWR,PHL,1,United
-LAX,PHL,1,American Airlines
-ATL,ORD,0,Delta
-DFW,CLT,1,Frontier Airlines
-DFW,BOS,1,United
-CLT,MIA,1,Delta
-BOS,LAX,1,United
-BOS,CLT,1,Delta
-IAD,DFW,1,United
-LGA,BOS,0,JetBlue Airways
-DTW,BOS,1,JetBlue Airways
-DFW,CLT,1,American Airlines
-PHL,MIA,1,Frontier Airlines
-PHL,ATL,1,Spirit Airlines
-OAK,IAD,2,Delta
-LAX,MIA,0,JetBlue Airways
-BOS,IAD,1,United
-LAX,IAD,2,American Airlines
-PHL,SFO,2,Delta
-MIA,ATL,1,United
-BOS,LAX,0,Delta
-LAX,DFW,1,Delta
-SFO,LAX,0,Delta
-BOS,CLT,1,JetBlue Airways
-MIA,LAX,1,American Airlines
-LAX,EWR,0,American Airlines
-LGA,DTW,1,United
-ATL,BOS,1,American Airlines
-IAD,DEN,1,American Airlines
-MIA,SFO,2,American Airlines
-MIA,LAX,0,American Airlines
-SFO,IAD,0,United
-ORD,DEN,1,United
-OAK,ATL,1,Alaska Airlines
-LAX,ORD,1,Spirit Airlines
-ATL,DEN,1,Spirit Airlines
-PHL,SFO,1,American Airlines
-MIA,LGA,0,Delta
-OAK,LAX,0,Delta
-MIA,BOS,0,American Airlines
-SFO,DEN,1,Delta
-ORD,SFO,0,American Airlines
-LGA,BOS,0,American Airlines
-EWR,BOS,1,JetBlue Airways
-JFK,ATL,1,American Airlines
-SFO,DFW,0,American Airlines
-DTW,ORD,0,United
-BOS,LAX,0,American Airlines
-LAX,EWR,0,United
-BOS,PHL,1,United
-CLT,DEN,2,United
-OAK,IAD,1,Delta
-ORD,LGA,0,American Airlines
-MIA,DEN,1,Spirit Airlines
-DEN,EWR,1,Spirit Airlines
-ORD,DTW,0,United
-DEN,MIA,1,Frontier Airlines
-DTW,JFK,2,United
-OAK,JFK,1,Alaska Airlines
-DTW,LAX,1,Spirit Airlines
-JFK,IAD,1,Delta
-DEN,SFO,0,Frontier Airlines
-DEN,BOS,1,JetBlue Airways
-PHL,CLT,1,United
-ATL,CLT,1,United
-CLT,ORD,0,American Airlines
-MIA,DEN,0,Spirit Airlines
-DTW,SFO,1,American Airlines
-CLT,LAX,1,Delta
-DEN,SFO,1,Delta
-BOS,DFW,0,American Airlines
-LAX,ORD,1,Other
-JFK,LAX,0,JetBlue Airways
-JFK,ATL,0,Delta
-OAK,DTW,2,Delta
-DTW,MIA,1,American Airlines
-ORD,ATL,0,United
-ATL,ORD,1,Delta
-DFW,SFO,1,Frontier Airlines
-ATL,LAX,1,Frontier Airlines
-EWR,ORD,0,American Airlines
-ORD,CLT,0,American Airlines
-ATL,SFO,1,Alaska Airlines
-JFK,DFW,0,American Airlines
-BOS,ORD,0,JetBlue Airways
-SFO,MIA,1,Delta
-PHL,LAX,1,United
-BOS,SFO,1,Delta
-ORD,CLT,1,American Airlines
-DFW,EWR,1,Delta
-CLT,EWR,0,United
-SFO,JFK,0,JetBlue Airways
-MIA,ORD,1,United
-EWR,IAD,1,United
-BOS,CLT,1,United
-EWR,DEN,0,United
-MIA,IAD,1,United
-CLT,ORD,0,United
-DTW,ORD,0,American Airlines
-EWR,MIA,0,Spirit Airlines
-PHL,SFO,0,American Airlines
-SFO,DEN,0,United
-DEN,JFK,1,American Airlines
-CLT,LGA,0,JetBlue Airways
-CLT,MIA,1,United
-ATL,ORD,0,American Airlines
-ATL,IAD,0,United
-PHL,LGA,2,American Airlines
-SFO,ORD,0,American Airlines
-LGA,CLT,0,JetBlue Airways
-DTW,MIA,1,United
-LGA,IAD,2,American Airlines
-JFK,DEN,1,American Airlines
-DTW,OAK,1,Spirit Airlines
-SFO,JFK,1,Alaska Airlines
-DFW,EWR,0,JetBlue Airways
-MIA,PHL,1,United
-LAX,ATL,1,American Airlines
-LGA,DEN,1,American Airlines
-CLT,IAD,1,Delta
-BOS,SFO,0,American Airlines
-BOS,SFO,0,United
-JFK,BOS,0,Delta
-ORD,DEN,1,Delta
-LAX,OAK,1,United
-DFW,PHL,1,United
-DEN,PHL,0,United
-MIA,BOS,1,Delta
-DTW,EWR,1,American Airlines
-DTW,ATL,1,Delta
-ATL,LGA,1,Delta
-PHL,MIA,1,Delta
-PHL,LGA,1,Delta
-ATL,LAX,1,Delta
-JFK,LAX,1,United
-EWR,DTW,2,JetBlue Airways
-DFW,ATL,0,Delta
-DFW,MIA,1,American Airlines
-LAX,JFK,1,Alaska Airlines
-EWR,LAX,0,United
-CLT,PHL,1,United
-BOS,LGA,0,American Airlines
-DFW,CLT,1,United
-EWR,PHL,2,American Airlines
-LAX,PHL,1,Alaska Airlines
-IAD,EWR,0,United
-CLT,JFK,0,Delta
-SFO,DTW,0,Delta
-EWR,ORD,0,JetBlue Airways
-CLT,DEN,1,Alaska Airlines
-SFO,PHL,1,JetBlue Airways
-IAD,LGA,1,Delta
-CLT,MIA,1,Frontier Airlines
-DEN,MIA,1,Delta
-ORD,LGA,0,United
-LAX,SFO,0,Alaska Airlines
-BOS,JFK,0,JetBlue Airways
-DEN,EWR,0,United
-ORD,LGA,0,JetBlue Airways
-LGA,IAD,1,Delta
-BOS,EWR,2,American Airlines
-MIA,IAD,1,Delta
-EWR,LAX,1,Delta
-LGA,ATL,1,JetBlue Airways
-DTW,OAK,1,Alaska Airlines
-IAD,BOS,1,American Airlines
-DFW,PHL,1,JetBlue Airways
-DTW,OAK,2,Alaska Airlines
-LAX,MIA,1,Spirit Airlines
-ORD,BOS,0,American Airlines
-DTW,DEN,2,United
-ORD,BOS,2,American Airlines
-EWR,MIA,0,United
-LAX,SFO,0,Delta
-ORD,PHL,0,United
-PHL,DFW,1,Spirit Airlines
-DFW,JFK,1,American Airlines
-PHL,MIA,1,American Airlines
-MIA,DEN,1,JetBlue Airways
-EWR,OAK,1,United
-DEN,DFW,1,United
-DEN,JFK,0,Delta
-IAD,SFO,0,American Airlines
-OAK,MIA,2,Alaska Airlines
-ATL,CLT,0,Delta
-LAX,CLT,1,Alaska Airlines
-OAK,DEN,1,Spirit Airlines
-LAX,CLT,2,Delta
-IAD,SFO,1,Delta
-BOS,PHL,0,Delta
-CLT,PHL,0,American Airlines
-OAK,LGA,2,Delta
-DTW,JFK,1,American Airlines
-EWR,DTW,0,United
-SFO,IAD,2,American Airlines
-PHL,DEN,2,United
-DEN,PHL,1,Delta
-IAD,OAK,1,Delta
-ATL,MIA,1,JetBlue Airways
-BOS,JFK,0,American Airlines
-LGA,PHL,1,Delta
-LAX,PHL,1,United
-DEN,EWR,1,American Airlines
-LAX,SFO,1,Delta
-IAD,ORD,0,United
-JFK,PHL,1,American Airlines
-SFO,MIA,1,United
-MIA,EWR,0,American Airlines
-BOS,DFW,1,United
-PHL,DTW,0,American Airlines
-DEN,DTW,0,Delta
-ORD,SFO,1,United
-JFK,ATL,0,American Airlines
-ORD,MIA,0,American Airlines
-EWR,ORD,0,United
-SFO,BOS,1,Delta
-ATL,EWR,1,Spirit Airlines
-DEN,LAX,1,United
-ATL,DFW,0,Delta
-DFW,DTW,1,Delta
-MIA,LGA,0,JetBlue Airways
-LAX,DEN,0,Delta
-MIA,DFW,0,Spirit Airlines
-DTW,LGA,1,United
-ORD,IAD,1,American Airlines
-SFO,DFW,0,Frontier Airlines
-JFK,DFW,0,JetBlue Airways
-CLT,OAK,2,United
-DTW,LAX,1,United
-ATL,EWR,0,United
-DTW,ORD,0,Delta
-CLT,JFK,0,American Airlines
-IAD,PHL,2,Other
-LAX,IAD,1,United
-MIA,ATL,0,Delta
-ORD,EWR,0,American Airlines
-MIA,CLT,0,American Airlines
-LAX,EWR,1,Spirit Airlines
-SFO,IAD,1,Alaska Airlines
-MIA,SFO,1,American Airlines
-CLT,DTW,2,Delta
-MIA,SFO,1,JetBlue Airways
-OAK,DEN,2,Alaska Airlines
-BOS,DTW,0,JetBlue Airways
-ORD,CLT,0,United
-MIA,DTW,1,American Airlines
-IAD,LAX,2,American Airlines
-BOS,JFK,2,United
-DTW,PHL,1,American Airlines
-MIA,ORD,0,American Airlines
-ORD,BOS,0,Delta
-IAD,SFO,0,United
-LGA,ORD,0,American Airlines
-ATL,LGA,1,American Airlines
-SFO,DEN,1,American Airlines
-MIA,ATL,0,American Airlines
-ORD,OAK,1,Spirit Airlines
-DEN,LGA,0,United
-DFW,LAX,0,Spirit Airlines
-EWR,DFW,0,American Airlines
-DFW,PHL,1,Delta
-JFK,ATL,2,Delta
-BOS,DTW,1,JetBlue Airways
-BOS,LAX,0,JetBlue Airways
-DFW,DTW,1,United
-ORD,ATL,0,American Airlines
-PHL,LAX,1,Delta
-ORD,IAD,3,United
-LAX,ATL,2,Spirit Airlines
-LAX,JFK,0,Delta
-DTW,JFK,1,Delta
-LAX,SFO,1,Frontier Airlines
-LAX,BOS,0,JetBlue Airways
-PHL,DEN,1,American Airlines
-SFO,ORD,1,American Airlines
-DTW,PHL,1,Spirit Airlines
-EWR,DFW,1,Delta
-LGA,SFO,2,Delta
-MIA,ATL,1,American Airlines
-DEN,ATL,1,Spirit Airlines
-SFO,JFK,0,American Airlines
-SFO,ATL,1,JetBlue Airways
-DEN,PHL,1,American Airlines
-IAD,JFK,1,United
-PHL,CLT,1,JetBlue Airways
-PHL,DFW,1,American Airlines
-DEN,IAD,0,United
-ORD,ATL,1,Delta
-PHL,BOS,0,American Airlines
-LAX,DEN,1,American Airlines
-MIA,SFO,1,Delta
-MIA,LGA,0,American Airlines
-DEN,SFO,1,United
-LGA,DTW,1,Spirit Airlines
-SFO,PHL,1,Delta
-PHL,LAX,0,American Airlines
-LAX,MIA,2,Delta
-ATL,DFW,1,American Airlines
-ORD,CLT,1,United
-LAX,DFW,1,American Airlines
-OAK,ATL,1,Spirit Airlines
-BOS,MIA,1,JetBlue Airways
-ATL,OAK,1,Spirit Airlines
-BOS,DEN,1,Delta
-EWR,ATL,1,JetBlue Airways
-ATL,BOS,0,Delta
-SFO,ATL,2,United
-ATL,DTW,1,Delta
-PHL,DFW,1,Frontier Airlines
-EWR,ATL,1,American Airlines
-DEN,DTW,0,United
-PHL,DTW,0,Delta
-MIA,OAK,2,United
-ATL,BOS,1,United
-BOS,SFO,2,United
-DTW,MIA,1,Spirit Airlines
-PHL,MIA,1,JetBlue Airways
-ATL,OAK,1,Delta
-ORD,PHL,1,Spirit Airlines
-DFW,BOS,1,JetBlue Airways
-ORD,IAD,1,United
-DTW,BOS,2,American Airlines
-DTW,SFO,2,United
-DTW,EWR,1,JetBlue Airways
-ATL,DFW,0,Spirit Airlines
-ATL,CLT,1,American Airlines
-OAK,MIA,2,Delta
-LAX,CLT,1,American Airlines
-LAX,EWR,1,Delta
-IAD,OAK,2,United
-SFO,JFK,0,Delta
-DFW,BOS,0,JetBlue Airways
-ATL,LGA,1,Spirit Airlines
-MIA,DEN,1,Alaska Airlines
-IAD,DEN,0,United
-MIA,OAK,2,Delta
-OAK,DFW,1,Delta
-MIA,LGA,1,Spirit Airlines
-LAX,JFK,1,JetBlue Airways
-PHL,DEN,1,Delta
-MIA,DTW,0,Spirit Airlines
-CLT,JFK,1,JetBlue Airways
-ORD,IAD,2,American Airlines
-LAX,LGA,1,Spirit Airlines
-BOS,MIA,1,American Airlines
-MIA,CLT,1,Frontier Airlines
-OAK,CLT,1,Delta
-BOS,CLT,0,Delta
-ATL,BOS,1,JetBlue Airways
-LAX,EWR,0,Alaska Airlines
-ORD,CLT,1,Delta
-PHL,ORD,0,United
-LAX,DEN,0,United
-BOS,IAD,1,American Airlines
-LGA,MIA,0,JetBlue Airways
-PHL,ORD,1,JetBlue Airways
-ORD,BOS,1,Delta
-IAD,LAX,0,United
-EWR,SFO,0,United
-BOS,EWR,0,Delta
-DFW,IAD,1,United
-EWR,PHL,1,Delta
-SFO,LAX,0,American Airlines
-JFK,CLT,1,Delta
-PHL,JFK,1,United
-BOS,MIA,0,American Airlines
-SFO,BOS,0,Delta
-DEN,LAX,0,Alaska Airlines
-ATL,OAK,1,Frontier Airlines
-MIA,SFO,1,United
-CLT,LGA,1,JetBlue Airways
-DTW,CLT,3,American Airlines
-DFW,LAX,1,Spirit Airlines
-CLT,ORD,1,United
-MIA,LAX,1,Spirit Airlines
-LAX,IAD,1,American Airlines
-SFO,BOS,0,Alaska Airlines
-DTW,MIA,0,Delta
-BOS,ATL,0,American Airlines
-CLT,OAK,1,Spirit Airlines
-BOS,ORD,1,United
-MIA,EWR,1,American Airlines
-ORD,DEN,0,American Airlines
-IAD,SFO,1,American Airlines
-JFK,DFW,0,Delta
-LAX,ORD,0,United
-LAX,ATL,0,Delta
-DTW,LGA,1,American Airlines
-CLT,LAX,1,JetBlue Airways
-LAX,OAK,2,Alaska Airlines
-DTW,CLT,0,Delta
-OAK,PHL,2,Alaska Airlines
-DFW,LGA,0,JetBlue Airways
-DTW,CLT,1,Spirit Airlines
-MIA,OAK,2,Alaska Airlines
-ATL,BOS,1,Delta
-BOS,EWR,1,American Airlines
-SFO,LGA,1,JetBlue Airways
-LAX,SFO,0,Frontier Airlines
-EWR,MIA,0,American Airlines
-PHL,ATL,1,American Airlines
-IAD,OAK,1,United
-DTW,PHL,0,American Airlines
-LAX,CLT,1,JetBlue Airways
-CLT,DFW,1,United
-SFO,CLT,2,United
-LAX,OAK,1,Alaska Airlines
-OAK,PHL,1,Alaska Airlines
-CLT,IAD,2,United
-JFK,PHL,1,JetBlue Airways
-BOS,ORD,1,Delta
-IAD,PHL,1,American Airlines
-DFW,ATL,0,Spirit Airlines
-ATL,ORD,1,Spirit Airlines
-SFO,BOS,1,Alaska Airlines
-EWR,SFO,1,JetBlue Airways
-LAX,ORD,1,American Airlines
-IAD,SFO,2,American Airlines
-SFO,CLT,1,Alaska Airlines
-LGA,ORD,1,American Airlines
-ORD,LAX,1,Alaska Airlines
-SFO,OAK,1,Alaska Airlines
-BOS,DFW,0,JetBlue Airways
-DFW,SFO,0,American Airlines
-CLT,DTW,0,Delta
-PHL,IAD,1,Delta
-LAX,JFK,0,American Airlines
-SFO,CLT,0,American Airlines
-EWR,CLT,1,American Airlines
-DFW,EWR,1,Spirit Airlines
-MIA,DTW,0,Delta
-EWR,DTW,0,Delta
-PHL,LGA,1,American Airlines
-DEN,ATL,1,Frontier Airlines
-LAX,ORD,1,United
-LGA,SFO,1,American Airlines
-IAD,LAX,1,Alaska Airlines
-PHL,IAD,1,American Airlines
-SFO,DTW,1,American Airlines
-DEN,OAK,1,United
-SFO,JFK,2,American Airlines
-EWR,LAX,0,American Airlines
-SFO,DFW,1,United
-CLT,LGA,0,Delta
-MIA,ORD,3,American Airlines
-IAD,BOS,3,Delta
-EWR,BOS,0,United
-OAK,DFW,2,Delta
-CLT,SFO,1,Delta
-DFW,DTW,0,American Airlines
-PHL,DTW,1,Spirit Airlines
-ORD,LGA,1,United
-ORD,OAK,1,United
-DEN,IAD,1,Delta
-DTW,LGA,1,JetBlue Airways
-EWR,DFW,1,American Airlines
-OAK,ATL,2,Delta
-DFW,JFK,0,Delta
-EWR,MIA,1,Delta
-MIA,SFO,2,United
-ATL,LAX,0,American Airlines
-SFO,IAD,1,American Airlines
-LGA,BOS,2,American Airlines
-EWR,IAD,0,United
-JFK,ORD,0,Delta
-ORD,PHL,1,Delta
-DEN,DTW,1,JetBlue Airways
-ORD,LAX,1,American Airlines
-IAD,ATL,0,Delta
-EWR,DEN,1,Delta
-LGA,IAD,1,American Airlines
-SFO,LAX,0,Frontier Airlines
-MIA,DFW,1,United
-DTW,DEN,1,United
-JFK,SFO,1,American Airlines
-EWR,BOS,1,American Airlines
-BOS,EWR,0,JetBlue Airways
-SFO,ATL,1,American Airlines
-CLT,ATL,2,American Airlines
-JFK,ORD,1,American Airlines
-BOS,MIA,0,JetBlue Airways
-ATL,PHL,1,Spirit Airlines
-LAX,BOS,0,Delta
-EWR,DEN,1,Spirit Airlines
-ATL,CLT,0,American Airlines
-MIA,CLT,1,American Airlines
-MIA,PHL,0,Frontier Airlines
-CLT,SFO,1,Frontier Airlines
-DTW,JFK,0,JetBlue Airways
-CLT,DFW,3,American Airlines
-DTW,JFK,0,Delta
-CLT,ORD,3,American Airlines
-DFW,DTW,1,American Airlines
-ORD,DEN,0,United
-CLT,SFO,1,American Airlines
-SFO,DFW,1,American Airlines
-MIA,ATL,1,Frontier Airlines
-LAX,MIA,0,American Airlines
-PHL,CLT,1,Delta
-ORD,PHL,1,JetBlue Airways
-DFW,ATL,1,Spirit Airlines
-MIA,ATL,0,Spirit Airlines
-LAX,DEN,0,Alaska Airlines
-ATL,LAX,1,United
-JFK,CLT,0,Delta
-CLT,SFO,1,Alaska Airlines
-OAK,EWR,1,Alaska Airlines
-LAX,BOS,1,Spirit Airlines
-EWR,SFO,1,American Airlines
-ATL,SFO,1,Delta
-DFW,DEN,1,Alaska Airlines
-BOS,SFO,1,United
-BOS,OAK,1,Delta
-ATL,PHL,1,United
-LGA,MIA,0,Delta
-PHL,ATL,1,Frontier Airlines
-PHL,SFO,2,United
-DEN,SFO,1,Alaska Airlines
-DFW,SFO,1,American Airlines
-JFK,DTW,0,Delta
-ATL,OAK,2,United
-LGA,SFO,1,United
-DEN,ORD,1,American Airlines
-DEN,DFW,0,American Airlines
-DFW,DTW,0,Delta
-DTW,EWR,0,United
-EWR,DEN,1,United
-LGA,ATL,1,Spirit Airlines
-LAX,ORD,0,Spirit Airlines
-DFW,JFK,1,Delta
-ATL,BOS,1,Spirit Airlines
-OAK,PHL,1,Spirit Airlines
-ATL,JFK,0,American Airlines
-MIA,ORD,1,JetBlue Airways
-LAX,LGA,1,Delta
-DTW,ATL,1,JetBlue Airways
-DFW,DEN,0,United
-DTW,MIA,0,Spirit Airlines
-ORD,PHL,1,Frontier Airlines
-IAD,CLT,1,Delta
-SFO,BOS,2,United
-DTW,SFO,1,Alaska Airlines
-ATL,IAD,1,American Airlines
-EWR,SFO,1,Delta
-BOS,PHL,1,Spirit Airlines
-DTW,DFW,3,American Airlines
-MIA,EWR,0,United
-LGA,DTW,1,Delta
-JFK,OAK,1,Alaska Airlines
-PHL,SFO,1,Alaska Airlines
-PHL,EWR,1,JetBlue Airways
-PHL,SFO,1,Delta
-LGA,DFW,1,Delta
-DTW,ATL,1,Spirit Airlines
-DEN,DTW,1,United
-MIA,CLT,1,Spirit Airlines
-SFO,LAX,0,JetBlue Airways
-ORD,MIA,1,Spirit Airlines
-BOS,DFW,0,Delta
-DTW,LGA,0,JetBlue Airways
-DFW,SFO,2,United
-DFW,BOS,1,Delta
-BOS,ORD,0,American Airlines
-SFO,DTW,1,Delta
-BOS,ORD,0,United
-CLT,MIA,1,Spirit Airlines
-LAX,EWR,2,Delta
-DEN,EWR,1,Delta
-DEN,OAK,1,Delta
-IAD,DTW,1,United
-EWR,SFO,0,American Airlines
-DTW,DFW,0,American Airlines
-LAX,EWR,1,JetBlue Airways
-LAX,CLT,1,Delta
-CLT,DEN,0,Frontier Airlines
-SFO,DEN,1,Frontier Airlines
-CLT,DEN,1,American Airlines
-LAX,CLT,1,Spirit Airlines
-IAD,EWR,1,American Airlines
-OAK,ATL,2,Spirit Airlines
-DEN,DFW,0,Frontier Airlines
-LGA,OAK,1,Delta
-LAX,BOS,1,Alaska Airlines
-IAD,ORD,2,Other
-JFK,MIA,0,Delta
-PHL,LAX,1,Spirit Airlines
-CLT,LAX,0,American Airlines
-LAX,ATL,0,Alaska Airlines
-EWR,DFW,0,JetBlue Airways
-ORD,DTW,0,Delta
-ATL,JFK,0,Delta
-MIA,LGA,1,Delta
-MIA,LGA,2,Delta
-LGA,LAX,1,JetBlue Airways
-EWR,BOS,0,Delta
-DEN,PHL,1,Spirit Airlines
-SFO,LGA,1,American Airlines
-OAK,SFO,1,Alaska Airlines
-IAD,PHL,1,United
-SFO,BOS,0,United
-LAX,LGA,2,American Airlines
-DTW,IAD,0,United
-ATL,PHL,1,JetBlue Airways
-JFK,ORD,0,American Airlines
-DFW,CLT,1,Spirit Airlines
-ORD,EWR,1,JetBlue Airways
-BOS,SFO,1,Alaska Airlines
-DTW,IAD,1,United
-PHL,DTW,1,American Airlines
-OAK,DTW,1,Spirit Airlines
-BOS,PHL,0,JetBlue Airways
-BOS,ORD,1,American Airlines
-ORD,CLT,3,American Airlines
-ORD,ATL,0,Delta
-ATL,SFO,1,American Airlines
-ATL,SFO,0,Delta
-DFW,MIA,1,United
-ATL,PHL,0,American Airlines
-BOS,EWR,1,JetBlue Airways
-LAX,DTW,1,JetBlue Airways
-ATL,DTW,1,United
-BOS,JFK,1,United
-PHL,DFW,0,American Airlines
-JFK,ATL,0,JetBlue Airways
-LAX,DTW,1,Frontier Airlines
-LGA,MIA,1,Delta
-LAX,ATL,1,JetBlue Airways
-SFO,BOS,0,American Airlines
-DEN,MIA,1,United
-PHL,ORD,1,Spirit Airlines
-DEN,ATL,1,American Airlines
-BOS,DTW,0,Delta
-IAD,LAX,1,Delta
-IAD,MIA,2,American Airlines
-LGA,MIA,1,United
-ORD,LAX,1,United
-EWR,CLT,1,JetBlue Airways
-ATL,LGA,0,Frontier Airlines
-SFO,EWR,1,Delta
-LGA,CLT,0,American Airlines
-EWR,SFO,0,Alaska Airlines
-DTW,ATL,0,Spirit Airlines
-ORD,DTW,0,American Airlines
-LGA,PHL,2,American Airlines
-MIA,BOS,0,JetBlue Airways
-IAD,BOS,0,United
-SFO,CLT,1,JetBlue Airways
-BOS,ATL,1,Spirit Airlines
-MIA,ORD,1,Spirit Airlines
-LGA,CLT,0,Delta
-DFW,DTW,0,Spirit Airlines
-DEN,DTW,1,Spirit Airlines
-ORD,BOS,1,Spirit Airlines
-DEN,ATL,0,Delta
-ORD,SFO,1,Frontier Airlines
-CLT,DEN,1,Delta
-EWR,CLT,0,United
-LAX,SFO,1,American Airlines
-DEN,CLT,0,Frontier Airlines
-DTW,MIA,0,American Airlines
-LAX,LGA,2,Spirit Airlines
-ATL,MIA,0,Frontier Airlines
-DTW,BOS,0,JetBlue Airways
-DFW,MIA,1,Spirit Airlines
-LAX,ATL,0,Spirit Airlines
-IAD,LAX,1,United
-BOS,MIA,1,Delta
-OAK,DTW,2,Alaska Airlines
-LGA,DEN,1,JetBlue Airways
-ATL,OAK,1,Alaska Airlines
-BOS,OAK,2,Delta
-ATL,DTW,0,Spirit Airlines
-EWR,BOS,0,JetBlue Airways
-LGA,CLT,1,Spirit Airlines
-IAD,ATL,0,United
-MIA,IAD,2,American Airlines
-CLT,DFW,1,Spirit Airlines
-ATL,JFK,1,United
-LAX,LGA,1,JetBlue Airways
-BOS,DTW,1,Delta
-OAK,EWR,2,Delta
-MIA,PHL,0,American Airlines
-EWR,LAX,2,Delta
-LGA,ATL,1,Delta
-ORD,LGA,1,Spirit Airlines
-DFW,DEN,1,Delta
-OAK,LAX,1,Spirit Airlines
-LAX,BOS,2,American Airlines
-JFK,SFO,0,United
-PHL,DEN,1,Frontier Airlines
-SFO,LGA,2,American Airlines
-IAD,OAK,2,Alaska Airlines
-ORD,ATL,0,Spirit Airlines
-ORD,DEN,0,Frontier Airlines
-ATL,LAX,1,Spirit Airlines
-DFW,LGA,1,Spirit Airlines
-OAK,ORD,1,Spirit Airlines
-DEN,MIA,0,Spirit Airlines
-ORD,MIA,0,Spirit Airlines
-DTW,LAX,0,Spirit Airlines
-DFW,PHL,1,Spirit Airlines
-PHL,ATL,0,Delta
-CLT,BOS,1,American Airlines
-DTW,SFO,1,Frontier Airlines
-LAX,SFO,1,Alaska Airlines
-DFW,SFO,2,American Airlines
-EWR,LAX,0,Alaska Airlines
-ORD,BOS,0,United
-ORD,JFK,1,Delta
-IAD,DTW,0,United
-DTW,DEN,0,United
-DFW,IAD,1,American Airlines
-LGA,ATL,0,American Airlines
-DFW,LGA,1,United
-DTW,EWR,0,Delta
-ATL,LGA,0,JetBlue Airways
-LAX,OAK,2,United
-EWR,BOS,1,United
-DTW,DFW,1,American Airlines
-SFO,DFW,0,United
-LGA,ORD,0,Delta
-JFK,DTW,0,American Airlines
-DTW,LGA,0,American Airlines
-MIA,DTW,0,American Airlines
-MIA,ATL,1,JetBlue Airways
-DTW,MIA,2,American Airlines
-PHL,MIA,0,Spirit Airlines
-DTW,PHL,1,JetBlue Airways
-DTW,DEN,1,Delta
-OAK,EWR,1,Delta
-LGA,DEN,0,Delta
-DTW,LAX,0,Delta
-BOS,SFO,1,JetBlue Airways
-CLT,DEN,1,United
-JFK,CLT,1,JetBlue Airways
-LGA,SFO,2,American Airlines
-DFW,PHL,0,Frontier Airlines
-MIA,PHL,2,JetBlue Airways
-LGA,ORD,1,JetBlue Airways
-IAD,CLT,2,Other
-DFW,PHL,0,American Airlines
-LAX,DFW,1,Alaska Airlines
-MIA,DEN,1,United
-SFO,EWR,1,United
-DFW,PHL,1,Frontier Airlines
-CLT,JFK,2,United
-DFW,DEN,0,Frontier Airlines
-CLT,ORD,1,Delta
-DTW,JFK,2,Delta
-ATL,JFK,2,United
-ORD,BOS,1,United
-SFO,LGA,2,United
-IAD,ATL,1,Delta
-ATL,DEN,0,United
-OAK,LAX,0,Spirit Airlines
-JFK,DTW,1,American Airlines
-DFW,BOS,0,American Airlines
-ORD,SFO,1,Alaska Airlines
-SFO,DFW,0,Alaska Airlines
-DEN,MIA,0,American Airlines
-DEN,MIA,0,Frontier Airlines
-ORD,BOS,2,United
-ORD,MIA,1,Frontier Airlines
-PHL,DFW,0,Frontier Airlines
-DEN,IAD,1,American Airlines
-ORD,CLT,1,Spirit Airlines
-DEN,OAK,1,Frontier Airlines
-PHL,LAX,0,Spirit Airlines
-CLT,PHL,1,Delta
-LGA,DTW,0,Delta
-IAD,ORD,1,American Airlines
-LAX,JFK,1,United
-PHL,JFK,1,JetBlue Airways
-DFW,LAX,0,Delta
-DFW,IAD,0,United
-DTW,ATL,2,United
-EWR,ORD,1,Delta
-IAD,MIA,1,American Airlines
-IAD,JFK,1,American Airlines
-PHL,EWR,1,United
-ATL,DEN,1,JetBlue Airways
-ORD,LGA,1,JetBlue Airways
-CLT,OAK,2,Delta
-BOS,IAD,3,Other
-PHL,MIA,0,Frontier Airlines
-JFK,DEN,0,JetBlue Airways
-BOS,SFO,0,JetBlue Airways
-ATL,DEN,2,United
-EWR,LAX,1,United
-JFK,IAD,3,Other
-BOS,ATL,1,JetBlue Airways
-CLT,EWR,1,Delta
-JFK,BOS,1,Delta
-LAX,OAK,0,Delta
-BOS,PHL,0,American Airlines
-LAX,OAK,0,Spirit Airlines
-DEN,LAX,0,American Airlines
-CLT,BOS,1,JetBlue Airways
-ORD,DTW,1,American Airlines
-CLT,EWR,0,JetBlue Airways
-CLT,LAX,2,Delta
-LGA,BOS,1,American Airlines
-IAD,MIA,1,United
-MIA,EWR,0,JetBlue Airways
-DEN,JFK,0,American Airlines
-CLT,PHL,1,Spirit Airlines
-LAX,DEN,2,American Airlines
-MIA,BOS,2,American Airlines
-IAD,DFW,2,American Airlines
-PHL,IAD,2,American Airlines
-SFO,PHL,1,American Airlines
-DTW,DEN,0,Frontier Airlines
-SFO,DFW,2,United
-DTW,MIA,1,JetBlue Airways
-ATL,MIA,1,Delta
-IAD,ORD,1,United
-DEN,OAK,1,Alaska Airlines
-DTW,LGA,1,Delta
-MIA,JFK,1,United
-JFK,SFO,0,Delta
-DEN,DFW,1,American Airlines
-OAK,ATL,1,Frontier Airlines
-BOS,PHL,0,Frontier Airlines
-SFO,JFK,0,Alaska Airlines
-LGA,DTW,0,Spirit Airlines
-DEN,CLT,1,American Airlines
-ORD,ATL,1,JetBlue Airways
-DFW,OAK,1,Delta
-SFO,DFW,1,Delta
-PHL,DTW,1,Frontier Airlines
-DEN,ATL,0,United
-DTW,LGA,2,American Airlines
-MIA,DTW,1,Delta
-EWR,OAK,1,Spirit Airlines
-OAK,LAX,1,Delta
-DTW,PHL,0,Delta
-EWR,LAX,1,Other
-PHL,LAX,1,Frontier Airlines
-SFO,ORD,0,Alaska Airlines
-EWR,BOS,1,Spirit Airlines
-DEN,CLT,0,American Airlines
-PHL,OAK,0,Spirit Airlines
-ORD,CLT,1,JetBlue Airways
-LGA,SFO,2,United
-DEN,ORD,0,American Airlines
-ATL,LAX,0,Spirit Airlines
-BOS,CLT,0,JetBlue Airways
-IAD,BOS,1,Delta
-LAX,PHL,1,Spirit Airlines
-DEN,LAX,1,Frontier Airlines
-DFW,OAK,1,Alaska Airlines
-DTW,LGA,0,Delta
-EWR,OAK,1,Delta
-DFW,LAX,1,Delta
-BOS,DEN,2,United
-JFK,DTW,2,American Airlines
-SFO,MIA,2,American Airlines
-PHL,BOS,1,Spirit Airlines
-JFK,LAX,1,Delta
-DEN,DFW,1,Spirit Airlines
-MIA,LAX,2,United
-SFO,ATL,0,Delta
-CLT,DTW,1,American Airlines
-ORD,LAX,0,Spirit Airlines
-IAD,EWR,1,Delta
-BOS,ORD,1,Other
-ATL,LGA,0,American Airlines
-BOS,OAK,1,United
-SFO,ORD,1,Delta
-DTW,DFW,0,Delta
-ATL,EWR,0,Spirit Airlines
-MIA,IAD,0,United
-IAD,OAK,2,Delta
-DTW,IAD,0,Delta
-EWR,IAD,1,Delta
-OAK,DFW,2,Spirit Airlines
-DTW,ORD,1,American Airlines
-PHL,EWR,0,United
-ORD,JFK,0,American Airlines
-CLT,JFK,1,United
-CLT,IAD,1,United
-OAK,MIA,1,Delta
-CLT,DFW,2,American Airlines
-DEN,PHL,0,American Airlines
-ORD,DEN,1,Other
-CLT,BOS,0,Delta
-ORD,ATL,2,Other
-DTW,EWR,1,United
-BOS,LAX,1,Alaska Airlines
-SFO,CLT,1,American Airlines
-DEN,LAX,0,Frontier Airlines
-DEN,CLT,1,Frontier Airlines
-PHL,EWR,2,American Airlines
-MIA,LGA,0,Spirit Airlines
-EWR,PHL,1,JetBlue Airways
-LGA,DTW,1,Frontier Airlines
-PHL,OAK,1,Delta
-OAK,DTW,1,Alaska Airlines
-SFO,EWR,1,American Airlines
-ATL,OAK,3,United
-LAX,CLT,2,Alaska Airlines
-MIA,EWR,1,Spirit Airlines
-ATL,JFK,2,American Airlines
-DEN,SFO,0,United
-DTW,SFO,0,Delta
-OAK,EWR,2,Alaska Airlines
-BOS,JFK,1,Delta
-ATL,CLT,1,Delta
-ORD,JFK,0,JetBlue Airways
-SFO,LGA,2,Delta
-LAX,ATL,1,Alaska Airlines
-ORD,DFW,3,American Airlines
-CLT,BOS,0,JetBlue Airways
-IAD,LGA,2,Delta
-IAD,LAX,0,Alaska Airlines
-OAK,ORD,2,Alaska Airlines
-PHL,ATL,0,American Airlines
-CLT,JFK,1,American Airlines
-LGA,MIA,1,Spirit Airlines
-LAX,IAD,1,Alaska Airlines
-PHL,CLT,0,Frontier Airlines
-CLT,IAD,0,United
-SFO,CLT,2,American Airlines
-IAD,CLT,0,United
-ORD,JFK,1,American Airlines
-LAX,OAK,1,Frontier Airlines
-ATL,MIA,1,Frontier Airlines
-MIA,BOS,1,Spirit Airlines
-EWR,LAX,0,JetBlue Airways
-PHL,ATL,0,Spirit Airlines
-ATL,CLT,1,JetBlue Airways
-SFO,IAD,2,Alaska Airlines
-ATL,EWR,1,United
-BOS,LGA,2,American Airlines
-DEN,ATL,1,United
-MIA,LGA,1,JetBlue Airways
-DEN,LGA,1,Frontier Airlines
-LGA,CLT,1,JetBlue Airways
-JFK,DTW,0,JetBlue Airways
-LGA,PHL,1,JetBlue Airways
-IAD,DEN,2,American Airlines
-MIA,DEN,0,American Airlines
-JFK,MIA,1,Delta
-DTW,SFO,1,JetBlue Airways
-MIA,OAK,1,Spirit Airlines
-ORD,MIA,3,Other
-SFO,ATL,2,Alaska Airlines
-DEN,MIA,1,JetBlue Airways
-PHL,ORD,3,American Airlines
-IAD,PHL,2,United
-LAX,OAK,1,Spirit Airlines
-SFO,EWR,2,Delta
-PHL,DTW,2,American Airlines
-IAD,EWR,1,United
-BOS,DEN,1,Other
-DFW,DEN,1,American Airlines
-DFW,ORD,0,American Airlines
-SFO,MIA,1,Alaska Airlines
-DFW,ATL,2,American Airlines
-ORD,EWR,1,Delta
-ORD,BOS,3,Other
-JFK,SFO,0,Alaska Airlines
-EWR,CLT,1,Spirit Airlines
-MIA,PHL,1,JetBlue Airways
-DFW,LAX,2,United
-EWR,SFO,0,JetBlue Airways
-EWR,PHL,0,United
-ORD,CLT,3,Other
-DEN,PHL,1,Frontier Airlines
-ORD,IAD,1,Delta
-ORD,DFW,1,United
-ATL,MIA,0,Spirit Airlines
-PHL,MIA,1,Spirit Airlines
-SFO,IAD,1,Delta
-JFK,IAD,0,Delta
-BOS,IAD,0,United
-IAD,SFO,0,Alaska Airlines
-SFO,BOS,1,JetBlue Airways
-DTW,IAD,1,American Airlines
-EWR,DEN,2,Delta
-ATL,PHL,0,Spirit Airlines
-IAD,ATL,1,United
-EWR,LAX,1,Spirit Airlines
-DFW,LGA,2,United
-DFW,LAX,1,Frontier Airlines
-SFO,EWR,1,JetBlue Airways
-CLT,PHL,0,Frontier Airlines
-JFK,CLT,2,Delta
-OAK,DFW,2,Alaska Airlines
-LAX,ATL,1,Frontier Airlines
-ORD,DTW,2,American Airlines
-PHL,OAK,1,Alaska Airlines
-MIA,BOS,0,Frontier Airlines
-DFW,EWR,0,American Airlines
-ATL,SFO,0,Frontier Airlines
-LGA,ATL,0,Frontier Airlines
-LGA,DTW,0,American Airlines
-SFO,CLT,1,Frontier Airlines
-SFO,LGA,1,Alaska Airlines
-SFO,EWR,1,Alaska Airlines
-ORD,EWR,1,American Airlines
-DEN,BOS,2,American Airlines
-MIA,EWR,1,JetBlue Airways
-DEN,LGA,1,Delta
-PHL,ATL,1,JetBlue Airways
-EWR,DFW,1,United
-DFW,ORD,0,United
-EWR,MIA,1,United
-DTW,BOS,0,American Airlines
-OAK,PHL,1,Delta
-LAX,DEN,0,American Airlines
-LAX,DFW,1,Frontier Airlines
-ATL,OAK,2,Delta
-SFO,ATL,1,Frontier Airlines
-DEN,SFO,2,United
-IAD,DFW,0,United
-EWR,ORD,1,JetBlue Airways
-CLT,ORD,1,Spirit Airlines
-PHL,OAK,2,Delta
-CLT,LAX,2,American Airlines
-DEN,IAD,2,Delta
-PHL,DEN,0,American Airlines
-CLT,SFO,1,JetBlue Airways
-JFK,LAX,0,United
-OAK,DFW,1,Alaska Airlines
-MIA,DFW,1,Frontier Airlines
-DEN,JFK,1,Delta
-DTW,LGA,0,Spirit Airlines
-BOS,CLT,2,Other
-ATL,MIA,1,American Airlines
-PHL,OAK,1,Spirit Airlines
-SFO,DEN,2,Alaska Airlines
-LGA,DFW,1,Frontier Airlines
-SFO,PHL,0,United
-CLT,EWR,1,United
-LAX,PHL,1,Other
-DFW,JFK,0,American Airlines
-OAK,CLT,1,Spirit Airlines
-EWR,OAK,2,United
-DFW,DTW,1,Frontier Airlines
-LAX,PHL,0,American Airlines
-ORD,SFO,1,American Airlines
-IAD,OAK,1,Alaska Airlines
-DEN,EWR,1,JetBlue Airways
-EWR,SFO,1,Other
-BOS,ORD,0,Delta
-DFW,DEN,1,United
-OAK,JFK,2,Delta
-PHL,BOS,1,American Airlines
-OAK,IAD,2,Alaska Airlines
-LAX,LGA,1,Alaska Airlines
-LAX,OAK,1,Delta
-DFW,EWR,0,United
-LAX,DEN,1,Spirit Airlines
-DEN,CLT,2,Spirit Airlines
-BOS,OAK,1,Spirit Airlines
-OAK,EWR,1,Spirit Airlines
-CLT,LAX,1,Frontier Airlines
-SFO,ATL,2,Delta
-BOS,ORD,1,JetBlue Airways
-DEN,DTW,1,Frontier Airlines
-JFK,ORD,1,JetBlue Airways
-ORD,PHL,3,Other
-JFK,DEN,0,Delta
-BOS,MIA,0,Spirit Airlines
-LGA,MIA,0,Spirit Airlines
-EWR,DTW,1,United
-IAD,SFO,2,United
-DFW,SFO,0,Frontier Airlines
-MIA,ORD,0,United
-ORD,DFW,2,American Airlines
-SFO,LAX,1,American Airlines
-BOS,EWR,1,Spirit Airlines
-BOS,OAK,2,United
-ATL,BOS,0,Spirit Airlines
-SFO,DTW,2,United
-DFW,JFK,2,Delta
-ATL,IAD,1,United
-PHL,BOS,0,Delta
-ORD,ATL,1,Frontier Airlines
-LGA,LAX,0,Spirit Airlines
-DEN,LAX,0,Delta
-LGA,DFW,0,Spirit Airlines
-MIA,SFO,0,American Airlines
-ATL,OAK,2,Spirit Airlines
-LAX,DFW,0,Spirit Airlines
-EWR,MIA,1,Spirit Airlines
-BOS,PHL,1,American Airlines
-DTW,BOS,1,Delta
-OAK,DTW,1,Delta
-SFO,ATL,1,Delta
-DEN,CLT,0,United
-ORD,SFO,0,Alaska Airlines
-DEN,ATL,1,Delta
-DFW,PHL,2,American Airlines
-BOS,DEN,1,Spirit Airlines
-LAX,DFW,0,Frontier Airlines
-DEN,PHL,1,JetBlue Airways
-MIA,LAX,2,American Airlines
-SFO,EWR,0,American Airlines
-LAX,EWR,0,Spirit Airlines
-BOS,CLT,1,Spirit Airlines
-SFO,CLT,2,Delta
-ATL,JFK,0,JetBlue Airways
-BOS,SFO,0,Alaska Airlines
-BOS,LAX,1,Other
-DFW,JFK,2,United
-JFK,SFO,1,United
-ATL,EWR,1,JetBlue Airways
-LAX,PHL,2,Delta
-SFO,PHL,2,Alaska Airlines
-SFO,JFK,1,American Airlines
-ATL,LAX,0,Alaska Airlines
-ORD,ATL,1,United
-JFK,OAK,2,United
-BOS,DEN,0,American Airlines
-EWR,ATL,1,Delta
-DFW,CLT,3,American Airlines
-EWR,MIA,1,American Airlines
-BOS,MIA,0,Frontier Airlines
-LAX,CLT,1,Frontier Airlines
-ATL,DEN,1,Delta
-OAK,DEN,0,Frontier Airlines
-SFO,DFW,1,Frontier Airlines
-ATL,SFO,2,Delta
-LAX,MIA,2,United
-ORD,IAD,2,United
-LGA,DTW,1,JetBlue Airways
-PHL,OAK,2,Alaska Airlines
-LAX,DFW,2,United
-PHL,LAX,1,Other
-DEN,SFO,2,Delta
-LAX,IAD,0,Alaska Airlines
-DFW,ORD,0,Spirit Airlines
-ATL,IAD,3,Delta
-LAX,MIA,1,Frontier Airlines
-LAX,DEN,2,United
-IAD,SFO,1,Alaska Airlines
-BOS,OAK,2,Alaska Airlines
-CLT,JFK,1,Delta
-DEN,LAX,1,Spirit Airlines
-MIA,DFW,1,Spirit Airlines
-DEN,PHL,0,Frontier Airlines
-OAK,LAX,1,Frontier Airlines
-DEN,OAK,1,Spirit Airlines
-BOS,SFO,2,Delta
-DFW,BOS,1,Frontier Airlines
-PHL,BOS,0,Frontier Airlines
-DFW,LAX,1,Alaska Airlines
-ATL,MIA,1,Spirit Airlines
-EWR,SFO,2,American Airlines
-PHL,BOS,1,United
-LAX,DFW,0,Alaska Airlines
-CLT,EWR,1,JetBlue Airways
-MIA,EWR,0,Spirit Airlines
-DEN,MIA,2,Delta
-CLT,OAK,1,Frontier Airlines
-DTW,JFK,1,United
-IAD,DTW,1,Delta
-MIA,ATL,1,Spirit Airlines
-IAD,CLT,1,United
-EWR,ATL,1,United
-DFW,BOS,0,Delta
-DTW,DEN,1,Frontier Airlines
-CLT,ORD,1,JetBlue Airways
-LGA,LAX,2,Delta
-PHL,DFW,3,American Airlines
-DFW,SFO,0,United
-LAX,ATL,2,United
-LAX,BOS,0,United
-JFK,DEN,0,American Airlines
-DTW,PHL,0,Spirit Airlines
-CLT,ATL,1,Delta
-MIA,SFO,2,Delta
-ATL,BOS,0,American Airlines
-DEN,SFO,1,American Airlines
-EWR,OAK,1,Alaska Airlines
-MIA,PHL,1,Spirit Airlines
-PHL,DEN,1,JetBlue Airways
-EWR,LAX,2,American Airlines
-CLT,LAX,1,Spirit Airlines
-SFO,DTW,2,Delta
-MIA,DEN,2,United
-BOS,MIA,1,Spirit Airlines
-JFK,OAK,1,United
-JFK,BOS,2,Other
-BOS,DFW,1,JetBlue Airways
-LGA,OAK,1,Spirit Airlines
-DFW,LGA,0,Spirit Airlines
-LAX,EWR,1,Alaska Airlines
-DEN,ATL,1,JetBlue Airways
-PHL,SFO,1,Other
-BOS,JFK,1,Other
-PHL,SFO,1,JetBlue Airways
-EWR,LAX,1,JetBlue Airways
-CLT,DTW,1,Spirit Airlines
-EWR,SFO,1,Alaska Airlines
-DTW,PHL,2,United
-LGA,IAD,2,Delta
-CLT,JFK,2,Delta
-SFO,IAD,0,American Airlines
-DTW,SFO,2,Delta
-OAK,BOS,1,Spirit Airlines
-DEN,IAD,2,American Airlines
-PHL,SFO,0,United
-BOS,SFO,0,Delta
-CLT,LAX,2,United
-CLT,PHL,1,Frontier Airlines
-ATL,ORD,0,Spirit Airlines
-LAX,BOS,1,Other
-ORD,DFW,2,Other
-DFW,SFO,0,Alaska Airlines
-BOS,MIA,0,Delta
-SFO,CLT,2,Alaska Airlines
-IAD,SFO,2,Delta
-DTW,IAD,1,Delta
-LGA,SFO,1,Frontier Airlines
-LGA,LAX,2,Spirit Airlines
-SFO,IAD,0,Alaska Airlines
-DEN,OAK,2,United
-DFW,JFK,0,JetBlue Airways
-IAD,LAX,2,Delta
-EWR,CLT,2,United
-ATL,DEN,0,Frontier Airlines
-SFO,LAX,1,Other
-ORD,SFO,2,United
-EWR,BOS,0,American Airlines
-ORD,OAK,0,Spirit Airlines
-LAX,JFK,0,United
-LAX,IAD,2,Delta
-SFO,DFW,2,American Airlines
-LGA,DEN,0,JetBlue Airways
-EWR,DEN,2,United
-EWR,LAX,1,Alaska Airlines
-DTW,DFW,0,Spirit Airlines
-ORD,DFW,1,Frontier Airlines
-MIA,IAD,2,United
-DEN,LAX,0,Spirit Airlines
-DFW,ATL,1,American Airlines
-PHL,DEN,1,Other
-ATL,SFO,1,JetBlue Airways
-ATL,BOS,2,United
-LAX,IAD,2,Alaska Airlines
-PHL,OAK,1,Frontier Airlines
-MIA,BOS,0,Spirit Airlines
-SFO,ATL,0,United
-JFK,DEN,2,Delta
-LAX,LGA,1,Frontier Airlines
-ORD,CLT,2,United
-PHL,LAX,2,American Airlines
-ORD,LAX,1,Other
-PHL,SFO,2,American Airlines
-SFO,ORD,2,American Airlines
-IAD,DEN,2,United
-DEN,BOS,2,United
-JFK,DFW,1,JetBlue Airways
-SFO,MIA,2,Delta
-SFO,PHL,2,Delta
-DEN,ORD,1,United
-ORD,PHL,1,United
-JFK,LAX,1,JetBlue Airways
-JFK,LAX,2,American Airlines
-PHL,DTW,0,Spirit Airlines
-PHL,BOS,0,JetBlue Airways
-IAD,MIA,2,United
-EWR,DEN,1,Other
-SFO,PHL,1,Frontier Airlines
-DTW,PHL,1,Frontier Airlines
-MIA,OAK,3,United
-PHL,MIA,2,JetBlue Airways
-DTW,OAK,1,Frontier Airlines
-BOS,DEN,1,Frontier Airlines
-CLT,SFO,2,United
-IAD,MIA,0,United
-CLT,BOS,2,American Airlines
-PHL,DFW,0,Spirit Airlines
-BOS,DTW,0,American Airlines
-JFK,DTW,1,JetBlue Airways
-SFO,EWR,2,United
-BOS,DTW,2,United
-SFO,DEN,2,United
-SFO,PHL,2,United
-SFO,JFK,1,United
-BOS,CLT,1,Frontier Airlines
-BOS,MIA,1,Frontier Airlines
-DFW,BOS,2,Delta
-LAX,LGA,2,Delta
-DEN,ATL,2,United
-EWR,DEN,2,American Airlines
-DEN,MIA,2,American Airlines
-EWR,ATL,0,Spirit Airlines
-LAX,BOS,2,United
-DTW,ATL,0,Frontier Airlines
-ATL,PHL,1,Frontier Airlines
-OAK,ORD,2,Delta
-LGA,IAD,1,United
-BOS,DEN,2,American Airlines
-DTW,SFO,2,American Airlines
-CLT,OAK,1,Delta
-IAD,ORD,2,United
-SFO,DTW,2,Alaska Airlines
-BOS,DEN,0,JetBlue Airways
-PHL,LGA,2,Delta
-LAX,EWR,1,Other
-DEN,IAD,3,United
-DEN,JFK,1,JetBlue Airways
-DFW,ORD,3,American Airlines
-JFK,SFO,1,Delta
-ATL,LAX,2,Spirit Airlines
-BOS,DEN,2,Delta
-DEN,LAX,1,Other
-BOS,ORD,1,Frontier Airlines
-SFO,MIA,2,United
-DFW,DEN,1,Other
-DFW,IAD,2,American Airlines
-CLT,BOS,2,Delta
-SFO,ORD,2,United
-SFO,DTW,1,Frontier Airlines
-SFO,LAX,2,Alaska Airlines
-LGA,DEN,1,United
-DEN,SFO,1,Frontier Airlines
-EWR,DTW,1,JetBlue Airways
-BOS,ATL,2,United
-CLT,SFO,2,American Airlines
-DTW,MIA,2,United
-CLT,ORD,2,American Airlines
-LAX,DFW,2,Alaska Airlines
-DTW,DEN,1,JetBlue Airways
-SFO,BOS,2,American Airlines
-CLT,ATL,1,American Airlines
-DEN,PHL,2,American Airlines
-MIA,DFW,1,JetBlue Airways
-JFK,SFO,2,Delta
-EWR,LAX,0,Spirit Airlines
-ORD,OAK,2,Delta
-PHL,DTW,1,Delta
-IAD,ORD,2,American Airlines
-JFK,LAX,2,Delta
-LAX,PHL,2,Alaska Airlines
-SFO,LAX,1,Delta
-SFO,BOS,2,Delta
-SFO,BOS,2,Alaska Airlines
-LGA,LAX,2,American Airlines
-EWR,OAK,2,Alaska Airlines
-DTW,LAX,1,Frontier Airlines
-OAK,SFO,2,Delta
-SFO,LAX,1,Alaska Airlines
-DFW,DTW,1,JetBlue Airways
-CLT,EWR,2,United
-LAX,DEN,0,Frontier Airlines
-LAX,PHL,0,Spirit Airlines
-SFO,DFW,1,Other
-LAX,LGA,2,United
-MIA,DEN,0,United
-BOS,CLT,2,United
-SFO,DTW,2,American Airlines
-DTW,OAK,0,Delta
-ATL,SFO,0,United
-LAX,ATL,2,Alaska Airlines
-DEN,ORD,3,United
-BOS,DFW,2,American Airlines
-DFW,PHL,0,Spirit Airlines
-DTW,DFW,1,JetBlue Airways
-DEN,JFK,0,JetBlue Airways
-JFK,ATL,1,JetBlue Airways
-ORD,DEN,3,Other
-DTW,ORD,1,JetBlue Airways
-MIA,DTW,1,Frontier Airlines
-LGA,MIA,1,JetBlue Airways
-EWR,IAD,2,Delta
-MIA,OAK,1,Frontier Airlines
-BOS,DTW,2,American Airlines
-ATL,CLT,2,American Airlines
-OAK,DFW,1,Frontier Airlines
-LGA,DEN,0,American Airlines
-OAK,LGA,1,Spirit Airlines
-DEN,DFW,1,Frontier Airlines
-OAK,DTW,0,Delta
-DEN,MIA,0,United
-ATL,DFW,1,Frontier Airlines
-EWR,ORD,3,American Airlines
-DFW,MIA,1,Frontier Airlines
-CLT,DTW,1,JetBlue Airways
-DEN,EWR,1,Other
-OAK,MIA,1,Spirit Airlines
-BOS,MIA,2,American Airlines
-CLT,LGA,2,Delta
-DEN,OAK,2,Delta
-LGA,DEN,2,United
-DFW,LAX,0,Frontier Airlines
-DEN,LGA,0,JetBlue Airways
-BOS,EWR,1,United
-ORD,DFW,3,Other
-DTW,JFK,0,American Airlines
-MIA,ORD,0,Spirit Airlines
-ORD,BOS,1,JetBlue Airways
-BOS,JFK,1,American Airlines
-SFO,IAD,2,United
-CLT,EWR,1,American Airlines
-DTW,JFK,1,JetBlue Airways
-ATL,DFW,0,Frontier Airlines
-DEN,BOS,2,Delta
-SFO,PHL,1,Other
-DTW,PHL,1,Delta
-SFO,DEN,1,Other
-LAX,DFW,1,Other
-ATL,IAD,1,Delta
-BOS,EWR,1,Delta
-OAK,CLT,1,Frontier Airlines
-ATL,DTW,0,Frontier Airlines
-MIA,ATL,0,Frontier Airlines
-IAD,EWR,2,Other
-CLT,DEN,2,Delta
-DEN,EWR,2,United
-ORD,EWR,3,Other
-PHL,DEN,1,Spirit Airlines
-ORD,SFO,2,Delta
-LAX,PHL,1,Frontier Airlines
-SFO,MIA,1,Frontier Airlines
-ATL,DEN,2,American Airlines
-ATL,EWR,1,Delta
-DEN,ATL,0,Frontier Airlines
-DFW,ORD,1,Other
-MIA,LAX,1,Other
-ORD,JFK,1,JetBlue Airways
-PHL,DEN,2,Delta
-LAX,MIA,2,American Airlines
-DFW,LAX,2,American Airlines
-JFK,BOS,1,American Airlines
-BOS,ATL,1,Frontier Airlines
-LAX,SFO,1,Other
-BOS,JFK,1,JetBlue Airways
-SFO,ORD,2,Alaska Airlines
-DTW,LAX,2,United
-DTW,LGA,1,Spirit Airlines
-BOS,LAX,2,American Airlines
-ATL,MIA,2,American Airlines
-LGA,ORD,2,United
-EWR,DEN,1,JetBlue Airways
-ATL,DFW,1,Delta
-PHL,DFW,1,Other
-LAX,LGA,2,Alaska Airlines
-DTW,ORD,1,Delta
-LGA,PHL,2,United
-ORD,LGA,2,United
-LAX,MIA,1,JetBlue Airways
-DEN,PHL,1,Alaska Airlines
-ORD,IAD,3,Other
-DTW,DEN,2,American Airlines
-OAK,LGA,1,Delta
-DFW,LGA,1,JetBlue Airways
-LGA,DFW,1,JetBlue Airways
-CLT,IAD,2,American Airlines
-ATL,JFK,2,Delta
-CLT,MIA,2,United
-CLT,DEN,0,United
-PHL,DEN,0,Frontier Airlines
-DEN,CLT,1,JetBlue Airways
-SFO,EWR,1,Other
-DEN,ATL,3,United
-ORD,BOS,1,Other
-OAK,DEN,1,Frontier Airlines
-ATL,ORD,3,Delta
-ATL,LAX,2,United
-LGA,BOS,1,JetBlue Airways
-LAX,SFO,2,Other
-SFO,PHL,2,American Airlines
-PHL,JFK,2,American Airlines
-EWR,SFO,2,United
-IAD,LAX,2,United
-MIA,JFK,1,JetBlue Airways
-DEN,SFO,1,Other
-MIA,CLT,1,JetBlue Airways
-PHL,BOS,1,Delta
-DEN,DTW,1,Alaska Airlines
-JFK,DEN,1,Alaska Airlines
-LAX,PHL,2,United
-DEN,BOS,0,Delta
-LAX,EWR,2,American Airlines
-DTW,PHL,2,JetBlue Airways
-SFO,IAD,2,Delta
-SFO,ORD,2,Delta
-DTW,PHL,1,Alaska Airlines
-ORD,LGA,3,Other
-LAX,DEN,1,Other
-ORD,ATL,2,American Airlines
-JFK,DEN,1,JetBlue Airways
-JFK,SFO,1,Alaska Airlines
-OAK,PHL,0,Spirit Airlines
-ATL,DEN,1,Alaska Airlines
-EWR,MIA,1,JetBlue Airways
-DEN,OAK,0,Frontier Airlines
-DEN,DFW,1,Other
-JFK,SFO,2,American Airlines
-DFW,EWR,2,Delta
-DTW,MIA,2,Delta
-DTW,ORD,3,Delta
-PHL,ATL,2,American Airlines
-OAK,BOS,3,Delta
-CLT,DEN,1,JetBlue Airways
-ORD,DTW,2,Other
-JFK,OAK,2,Alaska Airlines
-DEN,BOS,1,Other
-MIA,DEN,0,Frontier Airlines
-CLT,DFW,1,Frontier Airlines
-EWR,DFW,2,American Airlines
-SFO,BOS,1,Other
-BOS,DTW,2,Delta
-DEN,LAX,2,United
-SFO,EWR,2,American Airlines
-CLT,BOS,2,United
-LAX,PHL,2,American Airlines
-DEN,CLT,1,Spirit Airlines
-CLT,PHL,2,United
-DFW,MIA,1,JetBlue Airways
-ATL,LAX,2,American Airlines
-ORD,JFK,3,Other
-DEN,MIA,2,United
-BOS,LAX,2,Delta
-IAD,ORD,3,American Airlines
-DFW,ATL,0,Frontier Airlines
-PHL,EWR,2,Delta
-DFW,IAD,2,United
-ORD,DEN,2,American Airlines
-LAX,DTW,2,American Airlines
-IAD,DTW,2,American Airlines
-ATL,SFO,2,United
-LAX,BOS,2,Alaska Airlines
-ATL,CLT,2,Delta
-LGA,CLT,2,Delta
-ORD,SFO,2,American Airlines
-PHL,LAX,2,Delta
-DFW,DEN,2,Other
-DFW,JFK,1,JetBlue Airways
-SFO,ORD,1,Other
-ORD,EWR,1,Other
-ORD,LAX,2,Delta
-CLT,DEN,2,American Airlines
-EWR,SFO,2,Delta
-OAK,MIA,1,Frontier Airlines
-DEN,CLT,2,United
-EWR,LAX,2,United
-DFW,CLT,2,Other
-DEN,LGA,2,United
-CLT,DEN,1,Spirit Airlines
-LAX,CLT,2,American Airlines
-DEN,BOS,1,Frontier Airlines
-DFW,LAX,1,Other
-EWR,DFW,2,Delta
-BOS,IAD,2,Delta
-JFK,BOS,2,Delta
-PHL,CLT,1,Frontier Airlines
-DFW,EWR,1,JetBlue Airways
-PHL,DTW,2,Delta
-ORD,LAX,2,American Airlines
-LGA,ATL,2,American Airlines
-IAD,PHL,2,American Airlines
-LGA,LAX,2,United
-BOS,MIA,2,United
-MIA,PHL,0,Spirit Airlines
-BOS,SFO,1,Other
-LGA,CLT,1,Delta
-SFO,JFK,2,Delta
-ATL,SFO,2,American Airlines
-EWR,DTW,2,United
-PHL,ORD,1,Other
-ORD,BOS,2,Delta
-ATL,DFW,2,Delta
-EWR,OAK,2,Delta
-SFO,LAX,1,United
-PHL,IAD,2,Delta
-PHL,LAX,2,United
-DEN,BOS,0,American Airlines
-ATL,JFK,1,JetBlue Airways
-OAK,DEN,2,Delta
-LAX,IAD,2,United
-LAX,DTW,2,United
-LGA,DEN,2,American Airlines
-IAD,JFK,2,Delta
-DFW,CLT,1,JetBlue Airways
-DEN,PHL,2,United
-ATL,PHL,2,United
-DEN,DTW,2,United
-OAK,ORD,0,Spirit Airlines
-LAX,CLT,2,United
-PHL,IAD,2,United
-ORD,DFW,1,Other
-DEN,JFK,2,United
-CLT,DTW,1,Frontier Airlines
-ORD,PHL,2,JetBlue Airways
-SFO,JFK,2,JetBlue Airways
-ATL,CLT,2,United
-DEN,PHL,1,Other
-SFO,JFK,2,United
-OAK,PHL,1,Frontier Airlines
-ORD,ATL,2,Delta
-LAX,ORD,2,American Airlines
-LAX,SFO,1,United
-DEN,LGA,2,American Airlines
-LAX,ATL,2,American Airlines
-SFO,BOS,2,JetBlue Airways
-ATL,OAK,2,Alaska Airlines
-JFK,MIA,2,American Airlines
-SFO,LAX,1,Frontier Airlines
-JFK,ATL,2,American Airlines
-EWR,ORD,1,Other
-DTW,ATL,2,American Airlines
-EWR,DFW,2,United
-DTW,DFW,2,Delta
-IAD,JFK,1,Delta
-PHL,DEN,2,American Airlines
-BOS,DEN,0,Delta
-SFO,LAX,2,American Airlines
-OAK,DFW,1,American Airlines
-ATL,PHL,1,Delta
-CLT,ATL,2,Delta
-PHL,ORD,1,United
-BOS,ORD,2,United
-DTW,PHL,2,American Airlines
-ORD,MIA,2,United
-BOS,DFW,1,Frontier Airlines
-MIA,IAD,2,Delta
-ORD,DTW,1,United
-EWR,IAD,2,United
-IAD,ATL,3,United
-IAD,MIA,2,Other
-DFW,BOS,2,American Airlines
-CLT,LGA,1,Frontier Airlines
-DFW,DEN,1,Frontier Airlines
-MIA,LAX,1,JetBlue Airways
-JFK,DEN,2,American Airlines
-BOS,OAK,3,United
-BOS,LAX,2,JetBlue Airways
-JFK,DEN,1,United
-LAX,EWR,2,United
-DEN,EWR,2,Delta
-PHL,CLT,2,American Airlines
-DFW,DTW,2,Delta
-OAK,EWR,0,Spirit Airlines
-OAK,SFO,2,Alaska Airlines
-ATL,DFW,2,American Airlines
-LAX,DEN,2,Alaska Airlines
-SFO,ATL,2,American Airlines
-EWR,MIA,2,American Airlines
-ATL,LAX,1,JetBlue Airways
-DEN,ATL,2,Delta
-DFW,DTW,2,American Airlines
-ATL,ORD,2,Delta
-ATL,IAD,2,Delta
-CLT,EWR,2,American Airlines
-JFK,MIA,2,Delta
-PHL,LAX,2,JetBlue Airways
-LGA,PHL,2,Delta
-DFW,OAK,1,American Airlines
-EWR,OAK,0,Spirit Airlines
-OAK,JFK,2,Alaska Airlines
-MIA,ATL,1,Delta
-MIA,DTW,2,United
-DEN,JFK,2,Delta
-DTW,LGA,1,Frontier Airlines
-LAX,JFK,2,American Airlines
-DTW,PHL,2,Delta
-LAX,ORD,2,United
-CLT,PHL,2,American Airlines
-PHL,DTW,2,JetBlue Airways
-SFO,DFW,1,JetBlue Airways
-ORD,LAX,1,JetBlue Airways
-DFW,DEN,1,JetBlue Airways
-ATL,BOS,2,Delta
-JFK,ORD,2,Delta
-OAK,LAX,1,Other
-MIA,JFK,1,Delta
-PHL,DTW,1,Alaska Airlines
-DFW,BOS,1,Other
-JFK,MIA,1,JetBlue Airways
-BOS,IAD,1,Other
-DFW,ATL,1,Delta
-PHL,DFW,2,American Airlines
-MIA,BOS,2,Delta
-ATL,DFW,2,Other
-ATL,PHL,2,Delta
-LAX,DTW,2,Alaska Airlines
-EWR,ORD,2,Delta
-DTW,LAX,2,American Airlines
-MIA,PHL,2,Delta
-MIA,CLT,2,United
-DEN,DTW,0,Frontier Airlines
-DTW,DFW,1,Frontier Airlines
-CLT,DTW,2,United
-IAD,ORD,2,Delta
-ORD,ATL,3,United
-EWR,ORD,2,United
-CLT,DTW,2,American Airlines
-LGA,CLT,1,Frontier Airlines
-DTW,BOS,2,United
-MIA,EWR,2,Delta
-IAD,BOS,2,Delta
-BOS,DFW,2,Delta
-EWR,PHL,2,United
-ORD,JFK,2,Delta
-MIA,ORD,2,Delta
-MIA,LGA,1,Frontier Airlines
-PHL,ATL,2,United
-OAK,ATL,3,Delta
-DTW,ORD,2,American Airlines
-ORD,PHL,1,Other
-ORD,PHL,2,United
-DTW,ORD,2,United
-ATL,DEN,2,Delta
-DFW,LAX,2,Other
-MIA,EWR,1,United
-EWR,DFW,1,Other
-DFW,SFO,1,Other
-BOS,ATL,2,Delta
-BOS,LGA,1,JetBlue Airways
-ATL,LGA,2,American Airlines
-DEN,OAK,2,Alaska Airlines
-ORD,DFW,1,JetBlue Airways
-EWR,BOS,2,American Airlines
-DTW,SFO,2,JetBlue Airways
-ORD,PHL,3,American Airlines
-DTW,DFW,2,American Airlines
-OAK,PHL,3,Delta
-SFO,ORD,1,Frontier Airlines
-ORD,SFO,1,Other
-DTW,LAX,3,United
-ORD,CLT,2,American Airlines
-ORD,OAK,2,Alaska Airlines
-LGA,OAK,3,United
-ORD,DTW,3,United
-PHL,LGA,2,United
-BOS,CLT,2,American Airlines
-PHL,LAX,1,Alaska Airlines
-ATL,LAX,1,Alaska Airlines
-PHL,JFK,2,United
-DEN,PHL,2,JetBlue Airways
-ORD,CLT,2,JetBlue Airways
-MIA,DTW,2,JetBlue Airways
-JFK,PHL,2,JetBlue Airways
-JFK,PHL,2,Delta
-CLT,ATL,1,JetBlue Airways
-JFK,PHL,2,Other
-JFK,PHL,2,American Airlines
-ATL,DTW,2,American Airlines
-ORD,SFO,1,JetBlue Airways
-SFO,OAK,2,Alaska Airlines
-OAK,SFO,2,American Airlines
-OAK,LAX,1,American Airlines
-MIA,SFO,1,Frontier Airlines
-PHL,JFK,2,Delta
-LGA,DTW,2,Delta
-CLT,ORD,2,United
-DEN,CLT,2,American Airlines
-LAX,LGA,2,JetBlue Airways
-DTW,DFW,2,United
-JFK,BOS,2,American Airlines
-PHL,OAK,3,United
-DFW,CLT,2,American Airlines
-IAD,CLT,2,United
-MIA,DEN,2,Delta
-ORD,DTW,2,United
-ORD,ATL,2,United
-DEN,LGA,2,Delta
-BOS,IAD,2,American Airlines
-MIA,DTW,2,Delta
-SFO,ORD,1,JetBlue Airways
-MIA,JFK,2,United
-DTW,BOS,2,JetBlue Airways
-OAK,MIA,3,Alaska Airlines
-SFO,OAK,2,United
-DEN,EWR,2,American Airlines
-DTW,LAX,2,Delta
-DFW,ORD,1,JetBlue Airways
-PHL,ORD,2,American Airlines
-DEN,LAX,2,Delta
-ORD,MIA,2,JetBlue Airways
-DFW,ATL,1,JetBlue Airways
-ORD,DEN,1,JetBlue Airways
-DFW,DEN,0,JetBlue Airways
-DFW,CLT,2,United
-JFK,CLT,2,JetBlue Airways
-PHL,DFW,2,JetBlue Airways
-CLT,ATL,2,United
-ATL,LGA,2,Delta
-DEN,DFW,0,JetBlue Airways
-DFW,OAK,2,Alaska Airlines
-OAK,ORD,2,American Airlines
-OAK,JFK,2,American Airlines
-DTW,MIA,2,JetBlue Airways
-MIA,OAK,2,American Airlines
-EWR,DEN,1,Alaska Airlines
-DTW,OAK,2,American Airlines
-LGA,OAK,2,American Airlines
-OAK,BOS,2,American Airlines
-OAK,SFO,1,American Airlines
-OAK,EWR,2,American Airlines
-EWR,CLT,2,American Airlines
-ATL,OAK,2,American Airlines
-OAK,CLT,2,American Airlines
-DFW,PHL,2,United
-CLT,OAK,2,American Airlines
-ATL,PHL,2,JetBlue Airways
-SFO,OAK,1,American Airlines
-OAK,PHL,2,American Airlines
-ATL,BOS,1,Frontier Airlines
-EWR,OAK,2,American Airlines
-ORD,DEN,1,Frontier Airlines
-MIA,JFK,2,Delta
-LAX,ORD,1,JetBlue Airways
-OAK,ATL,2,American Airlines
-ORD,JFK,2,United
-ORD,OAK,2,American Airlines
-BOS,OAK,2,American Airlines
-MIA,LGA,2,American Airlines
-EWR,OAK,1,American Airlines
-DFW,DTW,2,United
-OAK,LGA,2,American Airlines
-PHL,JFK,2,JetBlue Airways
-ORD,DTW,1,JetBlue Airways
-ORD,DFW,2,United
-PHL,DEN,2,JetBlue Airways
-DFW,BOS,2,United
-OAK,DTW,2,American Airlines
-MIA,CLT,2,American Airlines
-OAK,DEN,1,American Airlines
-BOS,OAK,1,American Airlines
-BOS,LAX,1,Frontier Airlines
-MIA,EWR,2,American Airlines
-DTW,CLT,1,Frontier Airlines
-MIA,OAK,2,Frontier Airlines
-LAX,ATL,2,Delta
-OAK,IAD,2,American Airlines
-DFW,EWR,2,United
-OAK,PHL,1,American Airlines
-CLT,MIA,2,American Airlines
-DFW,ORD,1,Frontier Airlines
-PHL,OAK,2,American Airlines
-DTW,CLT,2,JetBlue Airways
-PHL,CLT,2,United
-DTW,ATL,2,JetBlue Airways
-OAK,MIA,1,American Airlines
-DFW,OAK,2,Frontier Airlines
-MIA,LAX,1,Frontier Airlines
-SFO,ATL,0,Frontier Airlines
-PHL,DFW,2,United
-MIA,ORD,2,JetBlue Airways
-OAK,PHL,3,Alaska Airlines
-DTW,LGA,2,Delta
-JFK,IAD,2,Delta
-DTW,MIA,1,Frontier Airlines
-ORD,BOS,1,Frontier Airlines
-DEN,ATL,2,American Airlines
-LGA,DEN,1,Frontier Airlines
-PHL,OAK,1,American Airlines
-OAK,BOS,1,American Airlines
-MIA,DFW,0,JetBlue Airways
-OAK,MIA,2,American Airlines
-OAK,CLT,1,American Airlines
-ATL,LAX,2,Delta
-DTW,EWR,2,United
-JFK,OAK,2,American Airlines
-IAD,OAK,2,American Airlines
-CLT,OAK,1,American Airlines
-CLT,LGA,1,Delta
-DTW,LAX,2,JetBlue Airways
-LGA,CLT,2,American Airlines
-IAD,BOS,2,American Airlines
-DEN,DFW,2,United
-DFW,EWR,2,American Airlines
-CLT,DTW,2,JetBlue Airways
-ORD,EWR,2,American Airlines
-SFO,LGA,2,Frontier Airlines
-DTW,CLT,2,American Airlines
-JFK,CLT,2,American Airlines
-LAX,ORD,2,Alaska Airlines
-CLT,JFK,2,American Airlines
-DEN,ORD,1,Frontier Airlines
-DEN,ORD,2,United
-IAD,DTW,2,United
-DFW,MIA,0,JetBlue Airways
-LAX,MIA,1,Other
-ORD,DTW,1,Delta
-ORD,LAX,1,Frontier Airlines
-IAD,DFW,2,United
-SFO,EWR,2,Alaska Airlines
-ATL,OAK,2,Frontier Airlines
-DTW,JFK,2,American Airlines
-CLT,LGA,1,Spirit Airlines
-ATL,SFO,2,Alaska Airlines
-CLT,MIA,1,JetBlue Airways
-DTW,CLT,2,United
-PHL,ORD,2,JetBlue Airways
-CLT,LGA,2,American Airlines
-MIA,SFO,1,Alaska Airlines
-ATL,DTW,2,JetBlue Airways
-JFK,IAD,2,Other
-OAK,DEN,2,American Airlines
-DFW,OAK,1,Frontier Airlines
-DTW,DEN,2,Delta
-BOS,DFW,2,United
-PHL,ATL,2,JetBlue Airways
-DFW,LGA,2,American Airlines
-ATL,ORD,1,Frontier Airlines
-LGA,DFW,2,Delta
-DEN,OAK,1,American Airlines
-LAX,DTW,2,Delta
-SFO,PHL,2,JetBlue Airways
-LGA,ORD,2,American Airlines
-ATL,PHL,2,American Airlines
-ORD,LGA,2,Delta
-EWR,MIA,2,United
-ORD,JFK,2,American Airlines
-LAX,DEN,0,Spirit Airlines
-MIA,SFO,0,United
-SFO,DEN,2,Delta
-DTW,DEN,0,Spirit Airlines
-LGA,IAD,0,Delta
-DFW,ORD,2,Other
-SFO,OAK,2,Delta
-CLT,MIA,0,Spirit Airlines
-BOS,SFO,2,JetBlue Airways
-DTW,EWR,1,Delta
-PHL,SFO,2,JetBlue Airways
-DEN,OAK,2,American Airlines
-DTW,ATL,3,Delta
-BOS,LAX,2,United
-SFO,MIA,0,United
-DTW,SFO,2,Alaska Airlines
-CLT,DFW,1,JetBlue Airways
-PHL,OAK,2,Frontier Airlines
-PHL,ORD,2,United
-ATL,DFW,1,JetBlue Airways
-JFK,ORD,2,Other
-PHL,DTW,2,United
-ORD,SFO,2,Alaska Airlines
-SFO,MIA,1,Other
-DEN,ORD,1,JetBlue Airways
-DTW,EWR,2,Delta
-ORD,PHL,2,American Airlines
-MIA,LGA,0,Frontier Airlines
-DFW,OAK,2,American Airlines
-DTW,OAK,3,United
-IAD,BOS,2,Other
-IAD,LGA,0,Delta
-MIA,CLT,0,Spirit Airlines
-OAK,DTW,3,Alaska Airlines
-OAK,LGA,3,Delta
+origin,destination,stops,airline,n
+ATL,BOS,0,American Airlines,18
+ATL,BOS,0,Delta,172
+ATL,BOS,0,JetBlue Airways,17
+ATL,BOS,0,Spirit Airlines,3
+ATL,BOS,1,American Airlines,222
+ATL,BOS,1,Delta,214
+ATL,BOS,1,Frontier Airlines,3
+ATL,BOS,1,JetBlue Airways,77
+ATL,BOS,1,Spirit Airlines,64
+ATL,BOS,1,United,123
+ATL,BOS,2,Delta,1
+ATL,BOS,2,United,8
+ATL,CLT,0,American Airlines,80
+ATL,CLT,0,Delta,109
+ATL,CLT,1,American Airlines,31
+ATL,CLT,1,Delta,8
+ATL,CLT,1,JetBlue Airways,12
+ATL,CLT,1,United,102
+ATL,CLT,2,American Airlines,25
+ATL,CLT,2,Delta,9
+ATL,CLT,2,United,1
+ATL,DEN,0,Delta,130
+ATL,DEN,0,Frontier Airlines,23
+ATL,DEN,0,United,40
+ATL,DEN,1,Alaska Airlines,1
+ATL,DEN,1,American Airlines,187
+ATL,DEN,1,Delta,3
+ATL,DEN,1,Frontier Airlines,11
+ATL,DEN,1,JetBlue Airways,34
+ATL,DEN,1,Spirit Airlines,69
+ATL,DEN,1,United,79
+ATL,DEN,2,American Airlines,1
+ATL,DEN,2,Delta,1
+ATL,DEN,2,United,4
+ATL,DFW,0,American Airlines,115
+ATL,DFW,0,Delta,196
+ATL,DFW,0,Frontier Airlines,8
+ATL,DFW,0,Spirit Airlines,17
+ATL,DFW,1,American Airlines,43
+ATL,DFW,1,Delta,1
+ATL,DFW,1,Frontier Airlines,14
+ATL,DFW,1,JetBlue Airways,3
+ATL,DFW,1,Spirit Airlines,61
+ATL,DFW,1,United,108
+ATL,DFW,2,American Airlines,1
+ATL,DFW,2,Delta,1
+ATL,DFW,2,Other,6
+ATL,DTW,0,Delta,135
+ATL,DTW,0,Frontier Airlines,7
+ATL,DTW,0,Spirit Airlines,48
+ATL,DTW,1,American Airlines,125
+ATL,DTW,1,Delta,128
+ATL,DTW,1,JetBlue Airways,40
+ATL,DTW,1,Spirit Airlines,67
+ATL,DTW,1,United,83
+ATL,DTW,2,American Airlines,7
+ATL,DTW,2,JetBlue Airways,1
+ATL,DTW,3,Delta,9
+ATL,EWR,0,Delta,126
+ATL,EWR,0,Spirit Airlines,25
+ATL,EWR,0,United,108
+ATL,EWR,1,American Airlines,131
+ATL,EWR,1,Delta,4
+ATL,EWR,1,JetBlue Airways,12
+ATL,EWR,1,Spirit Airlines,130
+ATL,EWR,1,United,35
+ATL,IAD,0,Delta,80
+ATL,IAD,0,United,60
+ATL,IAD,1,American Airlines,77
+ATL,IAD,1,Delta,5
+ATL,IAD,1,United,18
+ATL,IAD,2,Delta,1
+ATL,IAD,3,Delta,11
+ATL,JFK,0,American Airlines,73
+ATL,JFK,0,Delta,121
+ATL,JFK,0,JetBlue Airways,45
+ATL,JFK,1,American Airlines,112
+ATL,JFK,1,Delta,96
+ATL,JFK,1,JetBlue Airways,2
+ATL,JFK,1,United,40
+ATL,JFK,2,American Airlines,4
+ATL,JFK,2,Delta,5
+ATL,JFK,2,United,59
+ATL,LAX,0,Alaska Airlines,17
+ATL,LAX,0,American Airlines,17
+ATL,LAX,0,Delta,237
+ATL,LAX,0,Spirit Airlines,26
+ATL,LAX,1,Alaska Airlines,18
+ATL,LAX,1,American Airlines,275
+ATL,LAX,1,Delta,184
+ATL,LAX,1,Frontier Airlines,11
+ATL,LAX,1,JetBlue Airways,31
+ATL,LAX,1,Spirit Airlines,288
+ATL,LAX,1,United,238
+ATL,LAX,2,American Airlines,4
+ATL,LAX,2,Delta,3
+ATL,LAX,2,Spirit Airlines,3
+ATL,LAX,2,United,7
+ATL,LGA,0,American Airlines,71
+ATL,LGA,0,Delta,204
+ATL,LGA,0,Frontier Airlines,29
+ATL,LGA,0,JetBlue Airways,69
+ATL,LGA,1,American Airlines,201
+ATL,LGA,1,Delta,63
+ATL,LGA,1,JetBlue Airways,45
+ATL,LGA,1,Spirit Airlines,101
+ATL,LGA,1,United,142
+ATL,LGA,2,American Airlines,2
+ATL,LGA,2,Delta,1
+ATL,MIA,0,American Airlines,77
+ATL,MIA,0,Delta,114
+ATL,MIA,0,Frontier Airlines,24
+ATL,MIA,0,Spirit Airlines,16
+ATL,MIA,1,American Airlines,23
+ATL,MIA,1,Delta,9
+ATL,MIA,1,Frontier Airlines,8
+ATL,MIA,1,JetBlue Airways,46
+ATL,MIA,1,Spirit Airlines,26
+ATL,MIA,1,United,129
+ATL,MIA,2,American Airlines,1
+ATL,OAK,1,Alaska Airlines,42
+ATL,OAK,1,Delta,85
+ATL,OAK,1,Frontier Airlines,4
+ATL,OAK,1,Spirit Airlines,90
+ATL,OAK,2,Alaska Airlines,11
+ATL,OAK,2,American Airlines,11
+ATL,OAK,2,Delta,54
+ATL,OAK,2,Frontier Airlines,1
+ATL,OAK,2,Spirit Airlines,56
+ATL,OAK,2,United,289
+ATL,OAK,3,United,2
+ATL,ORD,0,American Airlines,56
+ATL,ORD,0,Delta,108
+ATL,ORD,0,Spirit Airlines,24
+ATL,ORD,0,United,68
+ATL,ORD,1,American Airlines,182
+ATL,ORD,1,Delta,59
+ATL,ORD,1,Frontier Airlines,1
+ATL,ORD,1,JetBlue Airways,25
+ATL,ORD,1,Spirit Airlines,66
+ATL,ORD,1,United,51
+ATL,ORD,2,Delta,1
+ATL,ORD,3,Delta,7
+ATL,PHL,0,American Airlines,54
+ATL,PHL,0,Delta,124
+ATL,PHL,0,Frontier Airlines,44
+ATL,PHL,0,Spirit Airlines,18
+ATL,PHL,1,American Airlines,99
+ATL,PHL,1,Delta,4
+ATL,PHL,1,Frontier Airlines,15
+ATL,PHL,1,JetBlue Airways,22
+ATL,PHL,1,Spirit Airlines,85
+ATL,PHL,1,United,79
+ATL,PHL,2,American Airlines,1
+ATL,PHL,2,Delta,2
+ATL,PHL,2,JetBlue Airways,5
+ATL,PHL,2,United,5
+ATL,SFO,0,Delta,111
+ATL,SFO,0,Frontier Airlines,4
+ATL,SFO,0,United,10
+ATL,SFO,1,Alaska Airlines,64
+ATL,SFO,1,American Airlines,139
+ATL,SFO,1,Delta,156
+ATL,SFO,1,Frontier Airlines,17
+ATL,SFO,1,JetBlue Airways,60
+ATL,SFO,1,United,145
+ATL,SFO,2,Alaska Airlines,1
+ATL,SFO,2,American Airlines,7
+ATL,SFO,2,Delta,73
+ATL,SFO,2,United,7
+BOS,ATL,0,American Airlines,25
+BOS,ATL,0,Delta,166
+BOS,ATL,0,JetBlue Airways,18
+BOS,ATL,1,American Airlines,244
+BOS,ATL,1,Delta,229
+BOS,ATL,1,Frontier Airlines,7
+BOS,ATL,1,JetBlue Airways,57
+BOS,ATL,1,Spirit Airlines,44
+BOS,ATL,1,United,180
+BOS,ATL,2,Delta,1
+BOS,ATL,2,United,4
+BOS,CLT,0,American Airlines,143
+BOS,CLT,0,Delta,40
+BOS,CLT,0,JetBlue Airways,38
+BOS,CLT,1,American Airlines,221
+BOS,CLT,1,Delta,146
+BOS,CLT,1,Frontier Airlines,6
+BOS,CLT,1,JetBlue Airways,16
+BOS,CLT,1,Spirit Airlines,28
+BOS,CLT,1,United,144
+BOS,CLT,2,American Airlines,10
+BOS,CLT,2,Other,22
+BOS,CLT,2,United,2
+BOS,DEN,0,American Airlines,14
+BOS,DEN,0,Delta,7
+BOS,DEN,0,JetBlue Airways,24
+BOS,DEN,0,United,76
+BOS,DEN,1,American Airlines,212
+BOS,DEN,1,Delta,148
+BOS,DEN,1,Frontier Airlines,7
+BOS,DEN,1,JetBlue Airways,55
+BOS,DEN,1,Other,6
+BOS,DEN,1,Spirit Airlines,3
+BOS,DEN,1,United,159
+BOS,DEN,2,American Airlines,8
+BOS,DEN,2,Delta,8
+BOS,DEN,2,United,17
+BOS,DFW,0,American Airlines,109
+BOS,DFW,0,Delta,32
+BOS,DFW,0,JetBlue Airways,18
+BOS,DFW,1,American Airlines,237
+BOS,DFW,1,Delta,206
+BOS,DFW,1,Frontier Airlines,1
+BOS,DFW,1,JetBlue Airways,51
+BOS,DFW,1,Spirit Airlines,44
+BOS,DFW,1,United,144
+BOS,DFW,2,American Airlines,18
+BOS,DFW,2,Delta,2
+BOS,DFW,2,United,2
+BOS,DTW,0,American Airlines,36
+BOS,DTW,0,Delta,72
+BOS,DTW,0,JetBlue Airways,34
+BOS,DTW,1,American Airlines,188
+BOS,DTW,1,Delta,54
+BOS,DTW,1,JetBlue Airways,27
+BOS,DTW,1,Spirit Airlines,69
+BOS,DTW,1,United,161
+BOS,DTW,2,American Airlines,2
+BOS,DTW,2,Delta,3
+BOS,DTW,2,United,3
+BOS,EWR,0,American Airlines,41
+BOS,EWR,0,Delta,40
+BOS,EWR,0,JetBlue Airways,27
+BOS,EWR,0,United,108
+BOS,EWR,1,American Airlines,89
+BOS,EWR,1,Delta,4
+BOS,EWR,1,JetBlue Airways,8
+BOS,EWR,1,Spirit Airlines,20
+BOS,EWR,1,United,12
+BOS,EWR,2,American Airlines,2
+BOS,IAD,0,United,71
+BOS,IAD,1,American Airlines,122
+BOS,IAD,1,Delta,103
+BOS,IAD,1,Other,1
+BOS,IAD,1,United,38
+BOS,IAD,2,American Airlines,29
+BOS,IAD,2,Delta,1
+BOS,IAD,3,Other,2
+BOS,JFK,0,American Airlines,234
+BOS,JFK,0,Delta,104
+BOS,JFK,0,JetBlue Airways,206
+BOS,JFK,1,American Airlines,3
+BOS,JFK,1,Delta,31
+BOS,JFK,1,JetBlue Airways,7
+BOS,JFK,1,Other,3
+BOS,JFK,1,United,36
+BOS,JFK,2,United,41
+BOS,LAX,0,American Airlines,131
+BOS,LAX,0,Delta,51
+BOS,LAX,0,JetBlue Airways,89
+BOS,LAX,0,United,31
+BOS,LAX,1,Alaska Airlines,36
+BOS,LAX,1,American Airlines,296
+BOS,LAX,1,Delta,158
+BOS,LAX,1,Frontier Airlines,9
+BOS,LAX,1,JetBlue Airways,103
+BOS,LAX,1,Other,21
+BOS,LAX,1,Spirit Airlines,30
+BOS,LAX,1,United,251
+BOS,LAX,2,American Airlines,9
+BOS,LAX,2,Delta,6
+BOS,LAX,2,JetBlue Airways,1
+BOS,LAX,2,United,1
+BOS,LGA,0,American Airlines,183
+BOS,LGA,0,Delta,206
+BOS,LGA,0,JetBlue Airways,196
+BOS,LGA,1,American Airlines,181
+BOS,LGA,1,JetBlue Airways,1
+BOS,LGA,1,United,132
+BOS,LGA,2,American Airlines,17
+BOS,MIA,0,American Airlines,99
+BOS,MIA,0,Delta,29
+BOS,MIA,0,Frontier Airlines,6
+BOS,MIA,0,JetBlue Airways,110
+BOS,MIA,0,Spirit Airlines,19
+BOS,MIA,1,American Airlines,172
+BOS,MIA,1,Delta,97
+BOS,MIA,1,Frontier Airlines,3
+BOS,MIA,1,JetBlue Airways,99
+BOS,MIA,1,Spirit Airlines,6
+BOS,MIA,1,United,143
+BOS,MIA,2,American Airlines,3
+BOS,MIA,2,United,1
+BOS,OAK,1,Alaska Airlines,57
+BOS,OAK,1,American Airlines,1
+BOS,OAK,1,Delta,59
+BOS,OAK,1,Spirit Airlines,16
+BOS,OAK,1,United,10
+BOS,OAK,2,Alaska Airlines,4
+BOS,OAK,2,American Airlines,11
+BOS,OAK,2,Delta,51
+BOS,OAK,2,United,288
+BOS,OAK,3,United,2
+BOS,ORD,0,American Airlines,154
+BOS,ORD,0,Delta,70
+BOS,ORD,0,JetBlue Airways,172
+BOS,ORD,0,United,89
+BOS,ORD,1,American Airlines,157
+BOS,ORD,1,Delta,65
+BOS,ORD,1,Frontier Airlines,1
+BOS,ORD,1,JetBlue Airways,55
+BOS,ORD,1,Other,5
+BOS,ORD,1,Spirit Airlines,25
+BOS,ORD,1,United,40
+BOS,ORD,2,United,8
+BOS,PHL,0,American Airlines,114
+BOS,PHL,0,Delta,35
+BOS,PHL,0,Frontier Airlines,15
+BOS,PHL,0,JetBlue Airways,49
+BOS,PHL,1,American Airlines,19
+BOS,PHL,1,Spirit Airlines,20
+BOS,PHL,1,United,94
+BOS,SFO,0,Alaska Airlines,20
+BOS,SFO,0,American Airlines,63
+BOS,SFO,0,Delta,24
+BOS,SFO,0,JetBlue Airways,60
+BOS,SFO,0,United,91
+BOS,SFO,1,Alaska Airlines,38
+BOS,SFO,1,American Airlines,164
+BOS,SFO,1,Delta,125
+BOS,SFO,1,JetBlue Airways,92
+BOS,SFO,1,Other,13
+BOS,SFO,1,United,172
+BOS,SFO,2,American Airlines,16
+BOS,SFO,2,Delta,8
+BOS,SFO,2,JetBlue Airways,1
+BOS,SFO,2,United,12
+CLT,ATL,0,American Airlines,109
+CLT,ATL,0,Delta,97
+CLT,ATL,1,American Airlines,43
+CLT,ATL,1,Delta,18
+CLT,ATL,1,JetBlue Airways,11
+CLT,ATL,1,United,120
+CLT,ATL,2,American Airlines,29
+CLT,ATL,2,Delta,5
+CLT,ATL,2,United,2
+CLT,BOS,0,American Airlines,130
+CLT,BOS,0,Delta,37
+CLT,BOS,0,JetBlue Airways,26
+CLT,BOS,1,American Airlines,146
+CLT,BOS,1,Delta,131
+CLT,BOS,1,JetBlue Airways,18
+CLT,BOS,1,Spirit Airlines,37
+CLT,BOS,1,United,116
+CLT,BOS,2,American Airlines,23
+CLT,BOS,2,Delta,5
+CLT,BOS,2,United,1
+CLT,DEN,0,American Airlines,85
+CLT,DEN,0,Frontier Airlines,15
+CLT,DEN,0,United,21
+CLT,DEN,1,Alaska Airlines,2
+CLT,DEN,1,American Airlines,74
+CLT,DEN,1,Delta,125
+CLT,DEN,1,Frontier Airlines,17
+CLT,DEN,1,JetBlue Airways,9
+CLT,DEN,1,Spirit Airlines,6
+CLT,DEN,1,United,107
+CLT,DEN,2,American Airlines,1
+CLT,DEN,2,Delta,1
+CLT,DEN,2,United,4
+CLT,DFW,0,American Airlines,154
+CLT,DFW,1,American Airlines,344
+CLT,DFW,1,Delta,228
+CLT,DFW,1,Frontier Airlines,8
+CLT,DFW,1,JetBlue Airways,1
+CLT,DFW,1,Spirit Airlines,42
+CLT,DFW,1,United,103
+CLT,DFW,2,American Airlines,27
+CLT,DFW,3,American Airlines,62
+CLT,DTW,0,American Airlines,67
+CLT,DTW,0,Delta,73
+CLT,DTW,1,American Airlines,102
+CLT,DTW,1,Delta,112
+CLT,DTW,1,Frontier Airlines,1
+CLT,DTW,1,JetBlue Airways,15
+CLT,DTW,1,Spirit Airlines,42
+CLT,DTW,1,United,124
+CLT,DTW,2,American Airlines,7
+CLT,DTW,2,Delta,59
+CLT,DTW,2,JetBlue Airways,5
+CLT,DTW,2,United,1
+CLT,EWR,0,American Airlines,99
+CLT,EWR,0,JetBlue Airways,106
+CLT,EWR,0,United,74
+CLT,EWR,1,American Airlines,37
+CLT,EWR,1,Delta,118
+CLT,EWR,1,JetBlue Airways,13
+CLT,EWR,1,Spirit Airlines,59
+CLT,EWR,1,United,36
+CLT,EWR,2,American Airlines,3
+CLT,EWR,2,United,16
+CLT,IAD,0,American Airlines,52
+CLT,IAD,0,United,53
+CLT,IAD,1,Delta,89
+CLT,IAD,1,United,24
+CLT,IAD,2,American Airlines,1
+CLT,IAD,2,United,1
+CLT,JFK,0,American Airlines,79
+CLT,JFK,0,Delta,88
+CLT,JFK,0,JetBlue Airways,81
+CLT,JFK,1,American Airlines,210
+CLT,JFK,1,Delta,28
+CLT,JFK,1,JetBlue Airways,56
+CLT,JFK,1,United,23
+CLT,JFK,2,American Airlines,1
+CLT,JFK,2,Delta,18
+CLT,JFK,2,United,89
+CLT,LAX,0,American Airlines,110
+CLT,LAX,1,Alaska Airlines,1
+CLT,LAX,1,American Airlines,252
+CLT,LAX,1,Delta,211
+CLT,LAX,1,Frontier Airlines,7
+CLT,LAX,1,JetBlue Airways,66
+CLT,LAX,1,Spirit Airlines,26
+CLT,LAX,1,United,267
+CLT,LAX,2,American Airlines,7
+CLT,LAX,2,Delta,36
+CLT,LAX,2,United,15
+CLT,LGA,0,American Airlines,135
+CLT,LGA,0,Delta,89
+CLT,LGA,0,JetBlue Airways,135
+CLT,LGA,1,American Airlines,373
+CLT,LGA,1,Delta,3
+CLT,LGA,1,Frontier Airlines,1
+CLT,LGA,1,JetBlue Airways,48
+CLT,LGA,1,Spirit Airlines,3
+CLT,LGA,1,United,119
+CLT,LGA,2,American Airlines,2
+CLT,LGA,2,Delta,3
+CLT,MIA,0,American Airlines,117
+CLT,MIA,0,Spirit Airlines,1
+CLT,MIA,1,American Airlines,353
+CLT,MIA,1,Delta,184
+CLT,MIA,1,Frontier Airlines,3
+CLT,MIA,1,JetBlue Airways,5
+CLT,MIA,1,Spirit Airlines,46
+CLT,MIA,1,United,72
+CLT,MIA,2,American Airlines,9
+CLT,MIA,2,United,4
+CLT,OAK,1,American Airlines,1
+CLT,OAK,1,Delta,14
+CLT,OAK,1,Frontier Airlines,3
+CLT,OAK,1,Spirit Airlines,26
+CLT,OAK,2,American Airlines,2
+CLT,OAK,2,Delta,69
+CLT,OAK,2,United,277
+CLT,ORD,0,American Airlines,126
+CLT,ORD,0,United,59
+CLT,ORD,1,American Airlines,366
+CLT,ORD,1,Delta,130
+CLT,ORD,1,JetBlue Airways,21
+CLT,ORD,1,Spirit Airlines,33
+CLT,ORD,1,United,42
+CLT,ORD,2,American Airlines,15
+CLT,ORD,2,United,1
+CLT,ORD,3,American Airlines,31
+CLT,PHL,0,American Airlines,121
+CLT,PHL,0,Frontier Airlines,22
+CLT,PHL,1,American Airlines,225
+CLT,PHL,1,Delta,104
+CLT,PHL,1,Frontier Airlines,15
+CLT,PHL,1,JetBlue Airways,26
+CLT,PHL,1,Spirit Airlines,42
+CLT,PHL,1,United,70
+CLT,PHL,2,American Airlines,5
+CLT,PHL,2,United,4
+CLT,SFO,0,American Airlines,50
+CLT,SFO,1,Alaska Airlines,7
+CLT,SFO,1,American Airlines,183
+CLT,SFO,1,Delta,190
+CLT,SFO,1,Frontier Airlines,9
+CLT,SFO,1,JetBlue Airways,43
+CLT,SFO,1,United,201
+CLT,SFO,2,American Airlines,37
+CLT,SFO,2,Delta,29
+CLT,SFO,2,United,20
+DEN,ATL,0,Delta,112
+DEN,ATL,0,Frontier Airlines,24
+DEN,ATL,0,United,48
+DEN,ATL,1,American Airlines,195
+DEN,ATL,1,Delta,14
+DEN,ATL,1,Frontier Airlines,29
+DEN,ATL,1,JetBlue Airways,33
+DEN,ATL,1,Spirit Airlines,37
+DEN,ATL,1,United,69
+DEN,ATL,2,American Airlines,1
+DEN,ATL,2,Delta,1
+DEN,ATL,2,United,1
+DEN,ATL,3,United,2
+DEN,BOS,0,American Airlines,19
+DEN,BOS,0,Delta,10
+DEN,BOS,0,JetBlue Airways,32
+DEN,BOS,0,United,90
+DEN,BOS,1,American Airlines,218
+DEN,BOS,1,Delta,151
+DEN,BOS,1,Frontier Airlines,3
+DEN,BOS,1,JetBlue Airways,55
+DEN,BOS,1,Other,7
+DEN,BOS,1,United,149
+DEN,BOS,2,American Airlines,7
+DEN,BOS,2,Delta,8
+DEN,BOS,2,United,20
+DEN,CLT,0,American Airlines,91
+DEN,CLT,0,Frontier Airlines,14
+DEN,CLT,0,United,28
+DEN,CLT,1,American Airlines,99
+DEN,CLT,1,Delta,141
+DEN,CLT,1,Frontier Airlines,18
+DEN,CLT,1,JetBlue Airways,10
+DEN,CLT,1,Spirit Airlines,10
+DEN,CLT,1,United,79
+DEN,CLT,2,American Airlines,1
+DEN,CLT,2,Spirit Airlines,2
+DEN,CLT,2,United,3
+DEN,DFW,0,American Airlines,132
+DEN,DFW,0,Frontier Airlines,58
+DEN,DFW,0,JetBlue Airways,11
+DEN,DFW,0,United,86
+DEN,DFW,1,American Airlines,25
+DEN,DFW,1,Delta,130
+DEN,DFW,1,Frontier Airlines,8
+DEN,DFW,1,Other,1
+DEN,DFW,1,Spirit Airlines,43
+DEN,DFW,1,United,51
+DEN,DFW,2,United,2
+DEN,DTW,0,Delta,53
+DEN,DTW,0,Frontier Airlines,8
+DEN,DTW,0,United,27
+DEN,DTW,1,Alaska Airlines,1
+DEN,DTW,1,American Airlines,130
+DEN,DTW,1,Delta,47
+DEN,DTW,1,Frontier Airlines,15
+DEN,DTW,1,JetBlue Airways,29
+DEN,DTW,1,Spirit Airlines,34
+DEN,DTW,1,United,83
+DEN,DTW,2,United,5
+DEN,EWR,0,United,142
+DEN,EWR,1,American Airlines,159
+DEN,EWR,1,Delta,98
+DEN,EWR,1,JetBlue Airways,20
+DEN,EWR,1,Other,6
+DEN,EWR,1,Spirit Airlines,24
+DEN,EWR,1,United,103
+DEN,EWR,2,American Airlines,1
+DEN,EWR,2,Delta,2
+DEN,EWR,2,United,3
+DEN,IAD,0,United,108
+DEN,IAD,1,American Airlines,63
+DEN,IAD,1,Delta,128
+DEN,IAD,1,United,96
+DEN,IAD,2,American Airlines,5
+DEN,IAD,2,Delta,4
+DEN,IAD,3,United,7
+DEN,JFK,0,American Airlines,29
+DEN,JFK,0,Delta,28
+DEN,JFK,0,JetBlue Airways,28
+DEN,JFK,1,American Airlines,141
+DEN,JFK,1,Delta,59
+DEN,JFK,1,JetBlue Airways,1
+DEN,JFK,1,United,535
+DEN,JFK,2,Delta,2
+DEN,JFK,2,United,40
+DEN,LAX,0,Alaska Airlines,19
+DEN,LAX,0,American Airlines,34
+DEN,LAX,0,Delta,43
+DEN,LAX,0,Frontier Airlines,28
+DEN,LAX,0,Spirit Airlines,2
+DEN,LAX,0,United,153
+DEN,LAX,1,Alaska Airlines,51
+DEN,LAX,1,American Airlines,114
+DEN,LAX,1,Delta,137
+DEN,LAX,1,Frontier Airlines,4
+DEN,LAX,1,Other,8
+DEN,LAX,1,Spirit Airlines,25
+DEN,LAX,1,United,92
+DEN,LAX,2,Delta,1
+DEN,LAX,2,Other,53
+DEN,LAX,2,United,1
+DEN,LGA,0,American Airlines,24
+DEN,LGA,0,Delta,34
+DEN,LGA,0,JetBlue Airways,30
+DEN,LGA,0,United,122
+DEN,LGA,1,American Airlines,189
+DEN,LGA,1,Delta,51
+DEN,LGA,1,Frontier Airlines,20
+DEN,LGA,1,JetBlue Airways,26
+DEN,LGA,1,Spirit Airlines,25
+DEN,LGA,1,United,112
+DEN,LGA,2,American Airlines,5
+DEN,LGA,2,Delta,1
+DEN,LGA,2,United,3
+DEN,MIA,0,American Airlines,22
+DEN,MIA,0,Frontier Airlines,18
+DEN,MIA,0,Spirit Airlines,19
+DEN,MIA,0,United,10
+DEN,MIA,1,American Airlines,191
+DEN,MIA,1,Delta,147
+DEN,MIA,1,Frontier Airlines,29
+DEN,MIA,1,JetBlue Airways,43
+DEN,MIA,1,United,85
+DEN,MIA,2,American Airlines,10
+DEN,MIA,2,Delta,1
+DEN,MIA,2,United,5
+DEN,OAK,0,Frontier Airlines,4
+DEN,OAK,1,Alaska Airlines,55
+DEN,OAK,1,American Airlines,1
+DEN,OAK,1,Delta,57
+DEN,OAK,1,Frontier Airlines,10
+DEN,OAK,1,Spirit Airlines,37
+DEN,OAK,1,United,147
+DEN,OAK,2,Alaska Airlines,1
+DEN,OAK,2,American Airlines,1
+DEN,OAK,2,Delta,5
+DEN,OAK,2,United,51
+DEN,ORD,0,American Airlines,42
+DEN,ORD,0,United,163
+DEN,ORD,1,American Airlines,83
+DEN,ORD,1,Delta,135
+DEN,ORD,1,Frontier Airlines,4
+DEN,ORD,1,JetBlue Airways,1
+DEN,ORD,1,Spirit Airlines,1
+DEN,ORD,1,United,30
+DEN,ORD,2,United,1
+DEN,ORD,3,United,2
+DEN,PHL,0,American Airlines,25
+DEN,PHL,0,Frontier Airlines,22
+DEN,PHL,0,United,40
+DEN,PHL,1,Alaska Airlines,1
+DEN,PHL,1,American Airlines,131
+DEN,PHL,1,Delta,97
+DEN,PHL,1,Frontier Airlines,64
+DEN,PHL,1,JetBlue Airways,12
+DEN,PHL,1,Other,2
+DEN,PHL,1,Spirit Airlines,17
+DEN,PHL,1,United,103
+DEN,PHL,2,American Airlines,5
+DEN,PHL,2,JetBlue Airways,21
+DEN,PHL,2,United,9
+DEN,SFO,0,Frontier Airlines,35
+DEN,SFO,0,United,148
+DEN,SFO,1,Alaska Airlines,93
+DEN,SFO,1,American Airlines,55
+DEN,SFO,1,Delta,94
+DEN,SFO,1,Frontier Airlines,9
+DEN,SFO,1,Other,10
+DEN,SFO,1,United,112
+DEN,SFO,2,Delta,14
+DEN,SFO,2,United,3
+DFW,ATL,0,American Airlines,92
+DFW,ATL,0,Delta,171
+DFW,ATL,0,Frontier Airlines,10
+DFW,ATL,0,Spirit Airlines,19
+DFW,ATL,1,American Airlines,34
+DFW,ATL,1,Delta,1
+DFW,ATL,1,Frontier Airlines,16
+DFW,ATL,1,JetBlue Airways,14
+DFW,ATL,1,Spirit Airlines,61
+DFW,ATL,1,United,120
+DFW,ATL,2,American Airlines,1
+DFW,BOS,0,American Airlines,99
+DFW,BOS,0,Delta,22
+DFW,BOS,0,JetBlue Airways,14
+DFW,BOS,1,American Airlines,169
+DFW,BOS,1,Delta,186
+DFW,BOS,1,Frontier Airlines,2
+DFW,BOS,1,JetBlue Airways,93
+DFW,BOS,1,Other,1
+DFW,BOS,1,Spirit Airlines,33
+DFW,BOS,1,United,138
+DFW,BOS,2,American Airlines,13
+DFW,BOS,2,Delta,2
+DFW,BOS,2,United,3
+DFW,CLT,0,American Airlines,143
+DFW,CLT,1,American Airlines,362
+DFW,CLT,1,Delta,219
+DFW,CLT,1,Frontier Airlines,16
+DFW,CLT,1,JetBlue Airways,6
+DFW,CLT,1,Spirit Airlines,44
+DFW,CLT,1,United,97
+DFW,CLT,2,American Airlines,2
+DFW,CLT,2,Other,7
+DFW,CLT,2,United,1
+DFW,CLT,3,American Airlines,16
+DFW,DEN,0,American Airlines,128
+DFW,DEN,0,Frontier Airlines,42
+DFW,DEN,0,JetBlue Airways,16
+DFW,DEN,0,United,73
+DFW,DEN,1,Alaska Airlines,2
+DFW,DEN,1,American Airlines,11
+DFW,DEN,1,Delta,105
+DFW,DEN,1,Frontier Airlines,5
+DFW,DEN,1,JetBlue Airways,1
+DFW,DEN,1,Other,9
+DFW,DEN,1,Spirit Airlines,52
+DFW,DEN,1,United,53
+DFW,DEN,2,Other,1
+DFW,DTW,0,American Airlines,55
+DFW,DTW,0,Delta,50
+DFW,DTW,0,Spirit Airlines,11
+DFW,DTW,1,American Airlines,39
+DFW,DTW,1,Delta,131
+DFW,DTW,1,Frontier Airlines,8
+DFW,DTW,1,JetBlue Airways,11
+DFW,DTW,1,Spirit Airlines,90
+DFW,DTW,1,United,108
+DFW,DTW,2,American Airlines,5
+DFW,DTW,2,Delta,8
+DFW,DTW,2,United,5
+DFW,EWR,0,American Airlines,76
+DFW,EWR,0,JetBlue Airways,69
+DFW,EWR,0,United,92
+DFW,EWR,1,American Airlines,55
+DFW,EWR,1,Delta,180
+DFW,EWR,1,JetBlue Airways,7
+DFW,EWR,1,Spirit Airlines,102
+DFW,EWR,1,United,57
+DFW,EWR,2,American Airlines,2
+DFW,EWR,2,Delta,2
+DFW,EWR,2,United,5
+DFW,IAD,0,American Airlines,38
+DFW,IAD,0,United,32
+DFW,IAD,1,American Airlines,35
+DFW,IAD,1,Delta,136
+DFW,IAD,1,United,99
+DFW,IAD,2,American Airlines,19
+DFW,IAD,2,United,4
+DFW,JFK,0,American Airlines,51
+DFW,JFK,0,Delta,18
+DFW,JFK,0,JetBlue Airways,63
+DFW,JFK,1,American Airlines,88
+DFW,JFK,1,Delta,92
+DFW,JFK,1,JetBlue Airways,27
+DFW,JFK,1,United,50
+DFW,JFK,2,Delta,4
+DFW,JFK,2,United,43
+DFW,LAX,0,American Airlines,253
+DFW,LAX,0,Delta,34
+DFW,LAX,0,Frontier Airlines,11
+DFW,LAX,0,Spirit Airlines,74
+DFW,LAX,1,Alaska Airlines,55
+DFW,LAX,1,American Airlines,171
+DFW,LAX,1,Delta,99
+DFW,LAX,1,Frontier Airlines,17
+DFW,LAX,1,Other,9
+DFW,LAX,1,Spirit Airlines,88
+DFW,LAX,1,United,275
+DFW,LAX,2,American Airlines,1
+DFW,LAX,2,Other,3
+DFW,LAX,2,United,23
+DFW,LGA,0,American Airlines,176
+DFW,LGA,0,Delta,83
+DFW,LGA,0,JetBlue Airways,205
+DFW,LGA,0,Spirit Airlines,18
+DFW,LGA,1,American Airlines,158
+DFW,LGA,1,Delta,86
+DFW,LGA,1,Frontier Airlines,2
+DFW,LGA,1,JetBlue Airways,13
+DFW,LGA,1,Spirit Airlines,24
+DFW,LGA,1,United,168
+DFW,LGA,2,American Airlines,1
+DFW,LGA,2,United,1
+DFW,MIA,0,American Airlines,139
+DFW,MIA,0,Frontier Airlines,2
+DFW,MIA,0,JetBlue Airways,4
+DFW,MIA,0,Spirit Airlines,30
+DFW,MIA,1,American Airlines,300
+DFW,MIA,1,Delta,176
+DFW,MIA,1,Frontier Airlines,14
+DFW,MIA,1,JetBlue Airways,9
+DFW,MIA,1,Spirit Airlines,41
+DFW,MIA,1,United,101
+DFW,OAK,1,Alaska Airlines,59
+DFW,OAK,1,American Airlines,3
+DFW,OAK,1,Delta,56
+DFW,OAK,1,Frontier Airlines,1
+DFW,OAK,1,Spirit Airlines,126
+DFW,OAK,2,Alaska Airlines,2
+DFW,OAK,2,American Airlines,1
+DFW,OAK,2,Frontier Airlines,4
+DFW,OAK,2,Spirit Airlines,66
+DFW,OAK,2,United,419
+DFW,ORD,0,American Airlines,123
+DFW,ORD,0,Spirit Airlines,12
+DFW,ORD,0,United,58
+DFW,ORD,1,American Airlines,123
+DFW,ORD,1,Delta,158
+DFW,ORD,1,Frontier Airlines,2
+DFW,ORD,1,JetBlue Airways,9
+DFW,ORD,1,Other,1
+DFW,ORD,1,Spirit Airlines,69
+DFW,ORD,1,United,61
+DFW,ORD,2,Other,1
+DFW,ORD,3,American Airlines,6
+DFW,PHL,0,American Airlines,109
+DFW,PHL,0,Frontier Airlines,12
+DFW,PHL,0,Spirit Airlines,12
+DFW,PHL,1,American Airlines,243
+DFW,PHL,1,Delta,162
+DFW,PHL,1,Frontier Airlines,25
+DFW,PHL,1,JetBlue Airways,10
+DFW,PHL,1,Spirit Airlines,58
+DFW,PHL,1,United,89
+DFW,PHL,2,American Airlines,9
+DFW,PHL,2,United,3
+DFW,SFO,0,Alaska Airlines,13
+DFW,SFO,0,American Airlines,121
+DFW,SFO,0,Frontier Airlines,18
+DFW,SFO,0,United,23
+DFW,SFO,1,Alaska Airlines,35
+DFW,SFO,1,American Airlines,42
+DFW,SFO,1,Delta,85
+DFW,SFO,1,Frontier Airlines,24
+DFW,SFO,1,Other,4
+DFW,SFO,1,United,148
+DFW,SFO,2,American Airlines,13
+DFW,SFO,2,United,18
+DTW,ATL,0,Delta,129
+DTW,ATL,0,Frontier Airlines,7
+DTW,ATL,0,Spirit Airlines,39
+DTW,ATL,1,American Airlines,143
+DTW,ATL,1,Delta,134
+DTW,ATL,1,JetBlue Airways,32
+DTW,ATL,1,Spirit Airlines,45
+DTW,ATL,1,United,107
+DTW,ATL,2,American Airlines,2
+DTW,ATL,2,JetBlue Airways,3
+DTW,ATL,2,United,2
+DTW,ATL,3,Delta,1
+DTW,ATL,3,United,1
+DTW,BOS,0,American Airlines,37
+DTW,BOS,0,Delta,68
+DTW,BOS,0,JetBlue Airways,38
+DTW,BOS,1,American Airlines,178
+DTW,BOS,1,Delta,76
+DTW,BOS,1,JetBlue Airways,58
+DTW,BOS,1,Spirit Airlines,80
+DTW,BOS,1,United,125
+DTW,BOS,2,American Airlines,4
+DTW,BOS,2,JetBlue Airways,3
+DTW,BOS,2,United,1
+DTW,CLT,0,American Airlines,49
+DTW,CLT,0,Delta,50
+DTW,CLT,1,American Airlines,109
+DTW,CLT,1,Delta,75
+DTW,CLT,1,Frontier Airlines,1
+DTW,CLT,1,JetBlue Airways,35
+DTW,CLT,1,Spirit Airlines,40
+DTW,CLT,1,United,83
+DTW,CLT,2,American Airlines,3
+DTW,CLT,2,Delta,72
+DTW,CLT,2,JetBlue Airways,4
+DTW,CLT,2,United,2
+DTW,CLT,3,American Airlines,6
+DTW,DEN,0,Delta,71
+DTW,DEN,0,Frontier Airlines,11
+DTW,DEN,0,Spirit Airlines,1
+DTW,DEN,0,United,24
+DTW,DEN,1,American Airlines,122
+DTW,DEN,1,Delta,29
+DTW,DEN,1,Frontier Airlines,7
+DTW,DEN,1,JetBlue Airways,41
+DTW,DEN,1,Spirit Airlines,23
+DTW,DEN,1,United,73
+DTW,DEN,2,American Airlines,11
+DTW,DEN,2,Delta,1
+DTW,DEN,2,United,19
+DTW,DFW,0,American Airlines,75
+DTW,DFW,0,Delta,73
+DTW,DFW,0,Spirit Airlines,10
+DTW,DFW,1,American Airlines,41
+DTW,DFW,1,Delta,107
+DTW,DFW,1,Frontier Airlines,9
+DTW,DFW,1,JetBlue Airways,18
+DTW,DFW,1,Spirit Airlines,76
+DTW,DFW,1,United,123
+DTW,DFW,2,American Airlines,1
+DTW,DFW,2,Delta,6
+DTW,DFW,2,United,4
+DTW,DFW,3,American Airlines,5
+DTW,EWR,0,Delta,81
+DTW,EWR,0,United,65
+DTW,EWR,1,American Airlines,105
+DTW,EWR,1,Delta,1
+DTW,EWR,1,JetBlue Airways,24
+DTW,EWR,1,Spirit Airlines,145
+DTW,EWR,1,United,28
+DTW,EWR,2,Delta,2
+DTW,EWR,2,United,2
+DTW,IAD,0,Delta,58
+DTW,IAD,0,United,53
+DTW,IAD,1,American Airlines,49
+DTW,IAD,1,Delta,16
+DTW,IAD,1,United,35
+DTW,JFK,0,American Airlines,28
+DTW,JFK,0,Delta,47
+DTW,JFK,0,JetBlue Airways,37
+DTW,JFK,1,American Airlines,65
+DTW,JFK,1,Delta,117
+DTW,JFK,1,JetBlue Airways,15
+DTW,JFK,1,United,10
+DTW,JFK,2,American Airlines,3
+DTW,JFK,2,Delta,6
+DTW,JFK,2,United,271
+DTW,LAX,0,Delta,99
+DTW,LAX,0,Spirit Airlines,33
+DTW,LAX,1,Alaska Airlines,21
+DTW,LAX,1,American Airlines,232
+DTW,LAX,1,Delta,149
+DTW,LAX,1,Frontier Airlines,10
+DTW,LAX,1,JetBlue Airways,117
+DTW,LAX,1,Spirit Airlines,136
+DTW,LAX,1,United,246
+DTW,LAX,2,American Airlines,2
+DTW,LAX,2,Delta,7
+DTW,LAX,2,JetBlue Airways,1
+DTW,LAX,2,United,17
+DTW,LAX,3,United,1
+DTW,LGA,0,American Airlines,53
+DTW,LGA,0,Delta,104
+DTW,LGA,0,JetBlue Airways,53
+DTW,LGA,0,Spirit Airlines,28
+DTW,LGA,1,American Airlines,131
+DTW,LGA,1,Delta,22
+DTW,LGA,1,Frontier Airlines,9
+DTW,LGA,1,JetBlue Airways,77
+DTW,LGA,1,Spirit Airlines,23
+DTW,LGA,1,United,141
+DTW,LGA,2,American Airlines,1
+DTW,LGA,2,Delta,1
+DTW,MIA,0,American Airlines,20
+DTW,MIA,0,Delta,36
+DTW,MIA,0,Spirit Airlines,28
+DTW,MIA,1,American Airlines,170
+DTW,MIA,1,Delta,75
+DTW,MIA,1,Frontier Airlines,3
+DTW,MIA,1,JetBlue Airways,62
+DTW,MIA,1,Spirit Airlines,36
+DTW,MIA,1,United,82
+DTW,MIA,2,American Airlines,7
+DTW,MIA,2,Delta,4
+DTW,MIA,2,JetBlue Airways,7
+DTW,MIA,2,United,1
+DTW,OAK,0,Delta,2
+DTW,OAK,1,Alaska Airlines,18
+DTW,OAK,1,Delta,73
+DTW,OAK,1,Frontier Airlines,2
+DTW,OAK,1,Spirit Airlines,85
+DTW,OAK,2,Alaska Airlines,7
+DTW,OAK,2,American Airlines,7
+DTW,OAK,2,Delta,25
+DTW,OAK,2,United,278
+DTW,OAK,3,United,1
+DTW,ORD,0,American Airlines,52
+DTW,ORD,0,Delta,63
+DTW,ORD,0,United,76
+DTW,ORD,1,American Airlines,61
+DTW,ORD,1,Delta,2
+DTW,ORD,1,JetBlue Airways,35
+DTW,ORD,1,United,2
+DTW,ORD,2,American Airlines,1
+DTW,ORD,2,United,1
+DTW,ORD,3,Delta,4
+DTW,PHL,0,American Airlines,51
+DTW,PHL,0,Delta,50
+DTW,PHL,0,Spirit Airlines,11
+DTW,PHL,1,Alaska Airlines,2
+DTW,PHL,1,American Airlines,58
+DTW,PHL,1,Delta,31
+DTW,PHL,1,Frontier Airlines,12
+DTW,PHL,1,JetBlue Airways,49
+DTW,PHL,1,Spirit Airlines,22
+DTW,PHL,1,United,106
+DTW,PHL,2,American Airlines,14
+DTW,PHL,2,Delta,6
+DTW,PHL,2,JetBlue Airways,7
+DTW,PHL,2,United,3
+DTW,SFO,0,Delta,51
+DTW,SFO,1,Alaska Airlines,19
+DTW,SFO,1,American Airlines,95
+DTW,SFO,1,Delta,195
+DTW,SFO,1,Frontier Airlines,8
+DTW,SFO,1,JetBlue Airways,53
+DTW,SFO,1,United,217
+DTW,SFO,2,Alaska Airlines,1
+DTW,SFO,2,American Airlines,13
+DTW,SFO,2,Delta,27
+DTW,SFO,2,JetBlue Airways,1
+DTW,SFO,2,United,23
+EWR,ATL,0,Delta,124
+EWR,ATL,0,Spirit Airlines,27
+EWR,ATL,0,United,78
+EWR,ATL,1,American Airlines,155
+EWR,ATL,1,Delta,7
+EWR,ATL,1,JetBlue Airways,5
+EWR,ATL,1,Spirit Airlines,89
+EWR,ATL,1,United,23
+EWR,BOS,0,American Airlines,42
+EWR,BOS,0,Delta,60
+EWR,BOS,0,JetBlue Airways,39
+EWR,BOS,0,United,123
+EWR,BOS,1,American Airlines,89
+EWR,BOS,1,JetBlue Airways,12
+EWR,BOS,1,Spirit Airlines,28
+EWR,BOS,1,United,14
+EWR,BOS,2,American Airlines,2
+EWR,CLT,0,American Airlines,144
+EWR,CLT,0,JetBlue Airways,117
+EWR,CLT,0,United,82
+EWR,CLT,1,American Airlines,36
+EWR,CLT,1,Delta,119
+EWR,CLT,1,JetBlue Airways,10
+EWR,CLT,1,Spirit Airlines,48
+EWR,CLT,1,United,46
+EWR,CLT,2,American Airlines,2
+EWR,CLT,2,United,17
+EWR,DEN,0,United,132
+EWR,DEN,1,Alaska Airlines,8
+EWR,DEN,1,American Airlines,124
+EWR,DEN,1,Delta,128
+EWR,DEN,1,JetBlue Airways,20
+EWR,DEN,1,Other,6
+EWR,DEN,1,Spirit Airlines,21
+EWR,DEN,1,United,118
+EWR,DEN,2,American Airlines,1
+EWR,DEN,2,Delta,3
+EWR,DEN,2,United,7
+EWR,DFW,0,American Airlines,79
+EWR,DFW,0,JetBlue Airways,69
+EWR,DFW,0,United,88
+EWR,DFW,1,American Airlines,41
+EWR,DFW,1,Delta,194
+EWR,DFW,1,Other,2
+EWR,DFW,1,Spirit Airlines,90
+EWR,DFW,1,United,66
+EWR,DFW,2,American Airlines,3
+EWR,DFW,2,Delta,3
+EWR,DFW,2,United,5
+EWR,DTW,0,Delta,71
+EWR,DTW,0,United,58
+EWR,DTW,1,American Airlines,92
+EWR,DTW,1,Delta,5
+EWR,DTW,1,JetBlue Airways,11
+EWR,DTW,1,Spirit Airlines,153
+EWR,DTW,1,United,44
+EWR,DTW,2,JetBlue Airways,1
+EWR,DTW,2,United,2
+EWR,IAD,0,United,88
+EWR,IAD,1,American Airlines,147
+EWR,IAD,1,Delta,90
+EWR,IAD,1,United,69
+EWR,IAD,2,Delta,2
+EWR,IAD,2,United,1
+EWR,LAX,0,Alaska Airlines,43
+EWR,LAX,0,American Airlines,47
+EWR,LAX,0,JetBlue Airways,47
+EWR,LAX,0,Spirit Airlines,8
+EWR,LAX,0,United,124
+EWR,LAX,1,Alaska Airlines,15
+EWR,LAX,1,American Airlines,276
+EWR,LAX,1,Delta,178
+EWR,LAX,1,JetBlue Airways,4
+EWR,LAX,1,Other,21
+EWR,LAX,1,Spirit Airlines,74
+EWR,LAX,1,United,151
+EWR,LAX,2,American Airlines,11
+EWR,LAX,2,Delta,13
+EWR,LAX,2,United,2
+EWR,MIA,0,American Airlines,63
+EWR,MIA,0,JetBlue Airways,85
+EWR,MIA,0,Spirit Airlines,21
+EWR,MIA,0,United,75
+EWR,MIA,1,American Airlines,39
+EWR,MIA,1,Delta,106
+EWR,MIA,1,JetBlue Airways,3
+EWR,MIA,1,Spirit Airlines,65
+EWR,MIA,1,United,10
+EWR,MIA,2,American Airlines,1
+EWR,MIA,2,United,1
+EWR,OAK,0,Spirit Airlines,7
+EWR,OAK,1,Alaska Airlines,65
+EWR,OAK,1,American Airlines,1
+EWR,OAK,1,Delta,14
+EWR,OAK,1,Spirit Airlines,34
+EWR,OAK,1,United,106
+EWR,OAK,2,Alaska Airlines,4
+EWR,OAK,2,American Airlines,8
+EWR,OAK,2,Delta,20
+EWR,OAK,2,United,30
+EWR,ORD,0,American Airlines,92
+EWR,ORD,0,JetBlue Airways,101
+EWR,ORD,0,United,126
+EWR,ORD,1,American Airlines,22
+EWR,ORD,1,Delta,105
+EWR,ORD,1,JetBlue Airways,10
+EWR,ORD,1,Other,5
+EWR,ORD,1,Spirit Airlines,99
+EWR,ORD,1,United,142
+EWR,ORD,2,Delta,1
+EWR,ORD,2,United,1
+EWR,ORD,3,American Airlines,1
+EWR,PHL,0,United,28
+EWR,PHL,1,American Airlines,267
+EWR,PHL,1,Delta,94
+EWR,PHL,1,JetBlue Airways,27
+EWR,PHL,1,United,68
+EWR,PHL,2,American Airlines,26
+EWR,PHL,2,United,2
+EWR,SFO,0,Alaska Airlines,46
+EWR,SFO,0,American Airlines,36
+EWR,SFO,0,JetBlue Airways,22
+EWR,SFO,0,United,119
+EWR,SFO,1,Alaska Airlines,40
+EWR,SFO,1,American Airlines,125
+EWR,SFO,1,Delta,98
+EWR,SFO,1,JetBlue Airways,25
+EWR,SFO,1,Other,18
+EWR,SFO,1,United,136
+EWR,SFO,2,American Airlines,5
+EWR,SFO,2,Delta,6
+EWR,SFO,2,United,5
+IAD,ATL,0,Delta,94
+IAD,ATL,0,United,51
+IAD,ATL,1,American Airlines,94
+IAD,ATL,1,Delta,5
+IAD,ATL,1,United,39
+IAD,ATL,3,United,2
+IAD,BOS,0,United,66
+IAD,BOS,1,American Airlines,141
+IAD,BOS,1,Delta,77
+IAD,BOS,1,United,85
+IAD,BOS,2,American Airlines,24
+IAD,BOS,2,Delta,2
+IAD,BOS,2,Other,1
+IAD,BOS,3,Delta,2
+IAD,CLT,0,American Airlines,70
+IAD,CLT,0,United,51
+IAD,CLT,1,Delta,117
+IAD,CLT,1,United,19
+IAD,CLT,2,Other,10
+IAD,CLT,2,United,2
+IAD,DEN,0,United,103
+IAD,DEN,1,American Airlines,76
+IAD,DEN,1,Delta,109
+IAD,DEN,1,United,83
+IAD,DEN,2,American Airlines,4
+IAD,DEN,2,United,3
+IAD,DFW,0,American Airlines,28
+IAD,DFW,0,United,32
+IAD,DFW,1,American Airlines,35
+IAD,DFW,1,Delta,160
+IAD,DFW,1,United,118
+IAD,DFW,2,American Airlines,13
+IAD,DFW,2,United,1
+IAD,DTW,0,Delta,53
+IAD,DTW,0,United,66
+IAD,DTW,1,American Airlines,44
+IAD,DTW,1,Delta,14
+IAD,DTW,1,United,23
+IAD,DTW,2,American Airlines,2
+IAD,DTW,2,United,1
+IAD,EWR,0,United,102
+IAD,EWR,1,American Airlines,139
+IAD,EWR,1,Delta,97
+IAD,EWR,1,United,73
+IAD,EWR,2,Other,1
+IAD,JFK,0,Delta,54
+IAD,JFK,1,American Airlines,119
+IAD,JFK,1,Delta,2
+IAD,JFK,1,United,108
+IAD,JFK,2,American Airlines,85
+IAD,JFK,2,Delta,5
+IAD,JFK,2,Other,5
+IAD,LAX,0,Alaska Airlines,11
+IAD,LAX,0,United,74
+IAD,LAX,1,Alaska Airlines,17
+IAD,LAX,1,American Airlines,134
+IAD,LAX,1,Delta,211
+IAD,LAX,1,United,184
+IAD,LAX,2,American Airlines,24
+IAD,LAX,2,Delta,25
+IAD,LAX,2,United,10
+IAD,LGA,0,Delta,1
+IAD,LGA,0,United,141
+IAD,LGA,1,American Airlines,207
+IAD,LGA,1,Delta,181
+IAD,LGA,1,United,193
+IAD,LGA,2,American Airlines,97
+IAD,LGA,2,Delta,67
+IAD,LGA,2,Other,20
+IAD,MIA,0,United,8
+IAD,MIA,1,American Airlines,101
+IAD,MIA,1,Delta,105
+IAD,MIA,1,United,67
+IAD,MIA,2,American Airlines,28
+IAD,MIA,2,Other,1
+IAD,MIA,2,United,1
+IAD,OAK,1,Alaska Airlines,28
+IAD,OAK,1,Delta,33
+IAD,OAK,1,United,76
+IAD,OAK,2,Alaska Airlines,10
+IAD,OAK,2,American Airlines,5
+IAD,OAK,2,Delta,64
+IAD,OAK,2,United,154
+IAD,ORD,0,United,75
+IAD,ORD,1,American Airlines,105
+IAD,ORD,1,Delta,100
+IAD,ORD,1,United,50
+IAD,ORD,2,American Airlines,12
+IAD,ORD,2,Delta,1
+IAD,ORD,2,Other,14
+IAD,ORD,2,United,1
+IAD,ORD,3,American Airlines,1
+IAD,ORD,3,United,30
+IAD,PHL,1,American Airlines,92
+IAD,PHL,1,Delta,73
+IAD,PHL,1,United,116
+IAD,PHL,2,American Airlines,30
+IAD,PHL,2,Other,24
+IAD,PHL,2,United,21
+IAD,SFO,0,Alaska Airlines,16
+IAD,SFO,0,American Airlines,13
+IAD,SFO,0,United,74
+IAD,SFO,1,Alaska Airlines,33
+IAD,SFO,1,American Airlines,77
+IAD,SFO,1,Delta,147
+IAD,SFO,1,United,168
+IAD,SFO,2,American Airlines,24
+IAD,SFO,2,Delta,26
+IAD,SFO,2,United,26
+JFK,ATL,0,American Airlines,62
+JFK,ATL,0,Delta,126
+JFK,ATL,0,JetBlue Airways,49
+JFK,ATL,1,American Airlines,143
+JFK,ATL,1,Delta,97
+JFK,ATL,1,JetBlue Airways,8
+JFK,ATL,2,American Airlines,5
+JFK,ATL,2,Delta,59
+JFK,BOS,0,American Airlines,216
+JFK,BOS,0,Delta,90
+JFK,BOS,0,JetBlue Airways,213
+JFK,BOS,1,American Airlines,3
+JFK,BOS,1,Delta,62
+JFK,BOS,1,Other,15
+JFK,BOS,2,American Airlines,1
+JFK,BOS,2,Delta,21
+JFK,BOS,2,Other,2
+JFK,CLT,0,American Airlines,59
+JFK,CLT,0,Delta,76
+JFK,CLT,0,JetBlue Airways,83
+JFK,CLT,1,American Airlines,208
+JFK,CLT,1,Delta,62
+JFK,CLT,1,JetBlue Airways,35
+JFK,CLT,2,American Airlines,1
+JFK,CLT,2,Delta,59
+JFK,CLT,2,JetBlue Airways,2
+JFK,DEN,0,American Airlines,23
+JFK,DEN,0,Delta,31
+JFK,DEN,0,JetBlue Airways,37
+JFK,DEN,1,Alaska Airlines,8
+JFK,DEN,1,American Airlines,104
+JFK,DEN,1,Delta,503
+JFK,DEN,1,JetBlue Airways,2
+JFK,DEN,1,United,21
+JFK,DEN,2,American Airlines,13
+JFK,DEN,2,Delta,18
+JFK,DFW,0,American Airlines,62
+JFK,DFW,0,Delta,21
+JFK,DFW,0,JetBlue Airways,48
+JFK,DFW,1,American Airlines,146
+JFK,DFW,1,Delta,137
+JFK,DFW,1,JetBlue Airways,5
+JFK,DFW,2,Delta,277
+JFK,DTW,0,American Airlines,43
+JFK,DTW,0,Delta,46
+JFK,DTW,0,JetBlue Airways,25
+JFK,DTW,1,American Airlines,63
+JFK,DTW,1,Delta,125
+JFK,DTW,1,JetBlue Airways,28
+JFK,DTW,2,American Airlines,5
+JFK,DTW,2,Delta,93
+JFK,IAD,0,Delta,56
+JFK,IAD,1,American Airlines,82
+JFK,IAD,1,Delta,126
+JFK,IAD,2,American Airlines,61
+JFK,IAD,2,Delta,2
+JFK,IAD,2,Other,4
+JFK,IAD,3,Other,5
+JFK,LAX,0,American Airlines,193
+JFK,LAX,0,Delta,129
+JFK,LAX,0,JetBlue Airways,235
+JFK,LAX,0,United,36
+JFK,LAX,1,Alaska Airlines,157
+JFK,LAX,1,American Airlines,202
+JFK,LAX,1,Delta,75
+JFK,LAX,1,JetBlue Airways,24
+JFK,LAX,1,United,20
+JFK,LAX,2,American Airlines,7
+JFK,LAX,2,Delta,3
+JFK,MIA,0,American Airlines,179
+JFK,MIA,0,Delta,55
+JFK,MIA,0,JetBlue Airways,201
+JFK,MIA,1,American Airlines,43
+JFK,MIA,1,Delta,37
+JFK,MIA,1,JetBlue Airways,1
+JFK,MIA,2,American Airlines,2
+JFK,MIA,2,Delta,46
+JFK,OAK,1,Alaska Airlines,73
+JFK,OAK,1,Delta,93
+JFK,OAK,1,United,12
+JFK,OAK,2,Alaska Airlines,16
+JFK,OAK,2,American Airlines,4
+JFK,OAK,2,Delta,16
+JFK,OAK,2,United,39
+JFK,ORD,0,American Airlines,61
+JFK,ORD,0,Delta,66
+JFK,ORD,0,JetBlue Airways,67
+JFK,ORD,1,American Airlines,98
+JFK,ORD,1,Delta,669
+JFK,ORD,1,JetBlue Airways,5
+JFK,ORD,2,Delta,10
+JFK,ORD,2,Other,1
+JFK,PHL,1,American Airlines,169
+JFK,PHL,1,Delta,91
+JFK,PHL,1,JetBlue Airways,98
+JFK,PHL,2,American Airlines,4
+JFK,PHL,2,Delta,143
+JFK,PHL,2,JetBlue Airways,1
+JFK,PHL,2,Other,7
+JFK,SFO,0,Alaska Airlines,62
+JFK,SFO,0,American Airlines,141
+JFK,SFO,0,Delta,86
+JFK,SFO,0,JetBlue Airways,133
+JFK,SFO,0,United,30
+JFK,SFO,1,Alaska Airlines,6
+JFK,SFO,1,American Airlines,60
+JFK,SFO,1,Delta,40
+JFK,SFO,1,JetBlue Airways,35
+JFK,SFO,1,United,21
+JFK,SFO,2,American Airlines,6
+JFK,SFO,2,Delta,7
+LAX,ATL,0,Alaska Airlines,15
+LAX,ATL,0,American Airlines,12
+LAX,ATL,0,Delta,194
+LAX,ATL,0,Spirit Airlines,19
+LAX,ATL,1,Alaska Airlines,69
+LAX,ATL,1,American Airlines,274
+LAX,ATL,1,Delta,129
+LAX,ATL,1,Frontier Airlines,23
+LAX,ATL,1,JetBlue Airways,28
+LAX,ATL,1,Spirit Airlines,131
+LAX,ATL,1,United,272
+LAX,ATL,2,Alaska Airlines,7
+LAX,ATL,2,American Airlines,5
+LAX,ATL,2,Delta,1
+LAX,ATL,2,Spirit Airlines,25
+LAX,ATL,2,United,8
+LAX,BOS,0,American Airlines,125
+LAX,BOS,0,Delta,57
+LAX,BOS,0,JetBlue Airways,113
+LAX,BOS,0,United,25
+LAX,BOS,1,Alaska Airlines,101
+LAX,BOS,1,American Airlines,307
+LAX,BOS,1,Delta,133
+LAX,BOS,1,JetBlue Airways,150
+LAX,BOS,1,Other,21
+LAX,BOS,1,Spirit Airlines,24
+LAX,BOS,1,United,181
+LAX,BOS,2,Alaska Airlines,2
+LAX,BOS,2,American Airlines,11
+LAX,BOS,2,United,11
+LAX,CLT,0,American Airlines,119
+LAX,CLT,1,Alaska Airlines,68
+LAX,CLT,1,American Airlines,269
+LAX,CLT,1,Delta,196
+LAX,CLT,1,Frontier Airlines,21
+LAX,CLT,1,JetBlue Airways,47
+LAX,CLT,1,Spirit Airlines,49
+LAX,CLT,1,United,188
+LAX,CLT,2,Alaska Airlines,20
+LAX,CLT,2,American Airlines,13
+LAX,CLT,2,Delta,11
+LAX,CLT,2,United,13
+LAX,DEN,0,Alaska Airlines,29
+LAX,DEN,0,American Airlines,22
+LAX,DEN,0,Delta,46
+LAX,DEN,0,Frontier Airlines,23
+LAX,DEN,0,Spirit Airlines,1
+LAX,DEN,0,United,158
+LAX,DEN,1,Alaska Airlines,66
+LAX,DEN,1,American Airlines,99
+LAX,DEN,1,Delta,126
+LAX,DEN,1,Frontier Airlines,10
+LAX,DEN,1,Other,13
+LAX,DEN,1,Spirit Airlines,31
+LAX,DEN,1,United,89
+LAX,DEN,2,Alaska Airlines,3
+LAX,DEN,2,American Airlines,19
+LAX,DEN,2,United,2
+LAX,DFW,0,Alaska Airlines,1
+LAX,DFW,0,American Airlines,257
+LAX,DFW,0,Delta,31
+LAX,DFW,0,Frontier Airlines,20
+LAX,DFW,0,Spirit Airlines,59
+LAX,DFW,1,Alaska Airlines,63
+LAX,DFW,1,American Airlines,150
+LAX,DFW,1,Delta,96
+LAX,DFW,1,Frontier Airlines,15
+LAX,DFW,1,Other,7
+LAX,DFW,1,Spirit Airlines,125
+LAX,DFW,1,United,279
+LAX,DFW,2,Alaska Airlines,9
+LAX,DFW,2,United,12
+LAX,DTW,0,Delta,89
+LAX,DTW,0,Spirit Airlines,19
+LAX,DTW,1,Alaska Airlines,108
+LAX,DTW,1,American Airlines,262
+LAX,DTW,1,Delta,195
+LAX,DTW,1,Frontier Airlines,16
+LAX,DTW,1,JetBlue Airways,97
+LAX,DTW,1,Spirit Airlines,137
+LAX,DTW,1,United,224
+LAX,DTW,2,Alaska Airlines,3
+LAX,DTW,2,American Airlines,11
+LAX,DTW,2,Delta,3
+LAX,DTW,2,United,8
+LAX,EWR,0,Alaska Airlines,45
+LAX,EWR,0,American Airlines,40
+LAX,EWR,0,JetBlue Airways,39
+LAX,EWR,0,Spirit Airlines,13
+LAX,EWR,0,United,111
+LAX,EWR,1,Alaska Airlines,13
+LAX,EWR,1,American Airlines,259
+LAX,EWR,1,Delta,170
+LAX,EWR,1,JetBlue Airways,12
+LAX,EWR,1,Other,21
+LAX,EWR,1,Spirit Airlines,83
+LAX,EWR,1,United,185
+LAX,EWR,2,American Airlines,16
+LAX,EWR,2,Delta,14
+LAX,EWR,2,United,6
+LAX,IAD,0,Alaska Airlines,15
+LAX,IAD,0,United,72
+LAX,IAD,1,Alaska Airlines,43
+LAX,IAD,1,American Airlines,137
+LAX,IAD,1,Delta,197
+LAX,IAD,1,United,230
+LAX,IAD,2,Alaska Airlines,8
+LAX,IAD,2,American Airlines,24
+LAX,IAD,2,Delta,8
+LAX,IAD,2,United,11
+LAX,JFK,0,American Airlines,154
+LAX,JFK,0,Delta,142
+LAX,JFK,0,JetBlue Airways,216
+LAX,JFK,0,United,35
+LAX,JFK,1,Alaska Airlines,151
+LAX,JFK,1,American Airlines,274
+LAX,JFK,1,Delta,78
+LAX,JFK,1,JetBlue Airways,34
+LAX,JFK,1,United,40
+LAX,JFK,2,American Airlines,3
+LAX,LGA,1,Alaska Airlines,17
+LAX,LGA,1,American Airlines,403
+LAX,LGA,1,Delta,213
+LAX,LGA,1,Frontier Airlines,5
+LAX,LGA,1,JetBlue Airways,154
+LAX,LGA,1,Spirit Airlines,25
+LAX,LGA,1,United,313
+LAX,LGA,2,Alaska Airlines,9
+LAX,LGA,2,American Airlines,18
+LAX,LGA,2,Delta,4
+LAX,LGA,2,JetBlue Airways,3
+LAX,LGA,2,Spirit Airlines,40
+LAX,LGA,2,United,20
+LAX,MIA,0,American Airlines,102
+LAX,MIA,0,JetBlue Airways,27
+LAX,MIA,1,Alaska Airlines,43
+LAX,MIA,1,American Airlines,188
+LAX,MIA,1,Delta,168
+LAX,MIA,1,Frontier Airlines,10
+LAX,MIA,1,JetBlue Airways,28
+LAX,MIA,1,Other,2
+LAX,MIA,1,Spirit Airlines,110
+LAX,MIA,1,United,139
+LAX,MIA,2,Alaska Airlines,42
+LAX,MIA,2,American Airlines,5
+LAX,MIA,2,Delta,12
+LAX,MIA,2,United,13
+LAX,OAK,0,Delta,47
+LAX,OAK,0,Spirit Airlines,36
+LAX,OAK,1,Alaska Airlines,161
+LAX,OAK,1,Delta,11
+LAX,OAK,1,Frontier Airlines,6
+LAX,OAK,1,Spirit Airlines,72
+LAX,OAK,1,United,23
+LAX,OAK,2,Alaska Airlines,25
+LAX,OAK,2,United,27
+LAX,ORD,0,American Airlines,135
+LAX,ORD,0,Spirit Airlines,56
+LAX,ORD,0,United,141
+LAX,ORD,1,Alaska Airlines,144
+LAX,ORD,1,American Airlines,166
+LAX,ORD,1,Delta,203
+LAX,ORD,1,JetBlue Airways,3
+LAX,ORD,1,Other,10
+LAX,ORD,1,Spirit Airlines,173
+LAX,ORD,1,United,181
+LAX,ORD,2,Alaska Airlines,1
+LAX,ORD,2,American Airlines,1
+LAX,ORD,2,United,3
+LAX,PHL,0,American Airlines,77
+LAX,PHL,0,Spirit Airlines,11
+LAX,PHL,1,Alaska Airlines,41
+LAX,PHL,1,American Airlines,290
+LAX,PHL,1,Delta,184
+LAX,PHL,1,Frontier Airlines,26
+LAX,PHL,1,JetBlue Airways,41
+LAX,PHL,1,Other,9
+LAX,PHL,1,Spirit Airlines,64
+LAX,PHL,1,United,225
+LAX,PHL,2,Alaska Airlines,13
+LAX,PHL,2,American Airlines,14
+LAX,PHL,2,Delta,4
+LAX,PHL,2,United,18
+LAX,SFO,0,Alaska Airlines,122
+LAX,SFO,0,American Airlines,51
+LAX,SFO,0,Delta,83
+LAX,SFO,0,Frontier Airlines,7
+LAX,SFO,0,JetBlue Airways,22
+LAX,SFO,0,United,197
+LAX,SFO,1,Alaska Airlines,20
+LAX,SFO,1,American Airlines,65
+LAX,SFO,1,Delta,11
+LAX,SFO,1,Frontier Airlines,12
+LAX,SFO,1,Other,23
+LAX,SFO,1,United,3
+LAX,SFO,2,Other,13
+LGA,ATL,0,American Airlines,59
+LGA,ATL,0,Delta,199
+LGA,ATL,0,Frontier Airlines,36
+LGA,ATL,0,JetBlue Airways,46
+LGA,ATL,1,American Airlines,198
+LGA,ATL,1,Delta,35
+LGA,ATL,1,Frontier Airlines,4
+LGA,ATL,1,JetBlue Airways,28
+LGA,ATL,1,Spirit Airlines,62
+LGA,ATL,1,United,95
+LGA,ATL,2,American Airlines,2
+LGA,BOS,0,American Airlines,182
+LGA,BOS,0,Delta,213
+LGA,BOS,0,JetBlue Airways,197
+LGA,BOS,1,American Airlines,120
+LGA,BOS,1,JetBlue Airways,2
+LGA,BOS,1,United,105
+LGA,BOS,2,American Airlines,18
+LGA,CLT,0,American Airlines,137
+LGA,CLT,0,Delta,64
+LGA,CLT,0,JetBlue Airways,143
+LGA,CLT,1,American Airlines,398
+LGA,CLT,1,Delta,4
+LGA,CLT,1,Frontier Airlines,4
+LGA,CLT,1,JetBlue Airways,56
+LGA,CLT,1,Spirit Airlines,24
+LGA,CLT,1,United,97
+LGA,CLT,2,American Airlines,1
+LGA,CLT,2,Delta,1
+LGA,DEN,0,American Airlines,32
+LGA,DEN,0,Delta,24
+LGA,DEN,0,JetBlue Airways,24
+LGA,DEN,0,United,94
+LGA,DEN,1,American Airlines,219
+LGA,DEN,1,Delta,38
+LGA,DEN,1,Frontier Airlines,5
+LGA,DEN,1,JetBlue Airways,30
+LGA,DEN,1,Spirit Airlines,13
+LGA,DEN,1,United,79
+LGA,DEN,2,American Airlines,6
+LGA,DEN,2,United,2
+LGA,DFW,0,American Airlines,193
+LGA,DFW,0,Delta,70
+LGA,DFW,0,JetBlue Airways,192
+LGA,DFW,0,Spirit Airlines,10
+LGA,DFW,1,American Airlines,179
+LGA,DFW,1,Delta,68
+LGA,DFW,1,Frontier Airlines,8
+LGA,DFW,1,JetBlue Airways,1
+LGA,DFW,1,Spirit Airlines,30
+LGA,DFW,1,United,121
+LGA,DFW,2,Delta,1
+LGA,DTW,0,American Airlines,44
+LGA,DTW,0,Delta,87
+LGA,DTW,0,JetBlue Airways,72
+LGA,DTW,0,Spirit Airlines,32
+LGA,DTW,1,American Airlines,132
+LGA,DTW,1,Delta,34
+LGA,DTW,1,Frontier Airlines,3
+LGA,DTW,1,JetBlue Airways,71
+LGA,DTW,1,Spirit Airlines,9
+LGA,DTW,1,United,115
+LGA,DTW,2,Delta,1
+LGA,IAD,0,Delta,1
+LGA,IAD,0,United,132
+LGA,IAD,1,American Airlines,172
+LGA,IAD,1,Delta,377
+LGA,IAD,1,United,4
+LGA,IAD,2,American Airlines,114
+LGA,IAD,2,Delta,56
+LGA,LAX,0,Spirit Airlines,1
+LGA,LAX,1,American Airlines,427
+LGA,LAX,1,Delta,242
+LGA,LAX,1,JetBlue Airways,99
+LGA,LAX,1,Spirit Airlines,60
+LGA,LAX,1,United,315
+LGA,LAX,2,American Airlines,13
+LGA,LAX,2,Delta,21
+LGA,LAX,2,Spirit Airlines,47
+LGA,LAX,2,United,9
+LGA,MIA,0,American Airlines,167
+LGA,MIA,0,Delta,60
+LGA,MIA,0,JetBlue Airways,142
+LGA,MIA,0,Spirit Airlines,23
+LGA,MIA,1,American Airlines,85
+LGA,MIA,1,Delta,23
+LGA,MIA,1,Frontier Airlines,18
+LGA,MIA,1,JetBlue Airways,39
+LGA,MIA,1,Spirit Airlines,8
+LGA,MIA,1,United,74
+LGA,OAK,1,Delta,1
+LGA,OAK,1,Spirit Airlines,1
+LGA,OAK,2,Alaska Airlines,5
+LGA,OAK,2,American Airlines,5
+LGA,OAK,2,Delta,237
+LGA,OAK,2,United,447
+LGA,OAK,3,United,1
+LGA,ORD,0,American Airlines,190
+LGA,ORD,0,Delta,129
+LGA,ORD,0,JetBlue Airways,214
+LGA,ORD,0,United,171
+LGA,ORD,1,American Airlines,197
+LGA,ORD,1,JetBlue Airways,25
+LGA,ORD,1,Spirit Airlines,56
+LGA,ORD,1,United,30
+LGA,ORD,2,American Airlines,1
+LGA,ORD,2,United,2
+LGA,PHL,1,American Airlines,346
+LGA,PHL,1,Delta,137
+LGA,PHL,1,JetBlue Airways,115
+LGA,PHL,1,United,137
+LGA,PHL,2,American Airlines,76
+LGA,PHL,2,Delta,24
+LGA,PHL,2,United,2
+LGA,SFO,1,American Airlines,216
+LGA,SFO,1,Delta,212
+LGA,SFO,1,Frontier Airlines,6
+LGA,SFO,1,JetBlue Airways,93
+LGA,SFO,1,United,283
+LGA,SFO,2,American Airlines,36
+LGA,SFO,2,Delta,42
+LGA,SFO,2,United,20
+MIA,ATL,0,American Airlines,101
+MIA,ATL,0,Delta,118
+MIA,ATL,0,Frontier Airlines,14
+MIA,ATL,0,Spirit Airlines,21
+MIA,ATL,1,American Airlines,20
+MIA,ATL,1,Delta,8
+MIA,ATL,1,Frontier Airlines,12
+MIA,ATL,1,JetBlue Airways,73
+MIA,ATL,1,Spirit Airlines,22
+MIA,ATL,1,United,104
+MIA,BOS,0,American Airlines,113
+MIA,BOS,0,Delta,33
+MIA,BOS,0,Frontier Airlines,1
+MIA,BOS,0,JetBlue Airways,114
+MIA,BOS,0,Spirit Airlines,12
+MIA,BOS,1,American Airlines,112
+MIA,BOS,1,Delta,98
+MIA,BOS,1,JetBlue Airways,116
+MIA,BOS,1,Spirit Airlines,26
+MIA,BOS,1,United,116
+MIA,BOS,2,American Airlines,4
+MIA,BOS,2,Delta,1
+MIA,CLT,0,American Airlines,110
+MIA,CLT,0,Spirit Airlines,1
+MIA,CLT,1,American Airlines,311
+MIA,CLT,1,Delta,163
+MIA,CLT,1,Frontier Airlines,8
+MIA,CLT,1,JetBlue Airways,3
+MIA,CLT,1,Spirit Airlines,33
+MIA,CLT,1,United,91
+MIA,CLT,2,American Airlines,10
+MIA,CLT,2,United,4
+MIA,DEN,0,American Airlines,34
+MIA,DEN,0,Frontier Airlines,15
+MIA,DEN,0,Spirit Airlines,12
+MIA,DEN,0,United,12
+MIA,DEN,1,Alaska Airlines,1
+MIA,DEN,1,American Airlines,133
+MIA,DEN,1,Delta,164
+MIA,DEN,1,Frontier Airlines,15
+MIA,DEN,1,JetBlue Airways,73
+MIA,DEN,1,Spirit Airlines,12
+MIA,DEN,1,United,78
+MIA,DEN,2,American Airlines,14
+MIA,DEN,2,Delta,2
+MIA,DEN,2,United,5
+MIA,DFW,0,American Airlines,143
+MIA,DFW,0,JetBlue Airways,1
+MIA,DFW,0,Spirit Airlines,42
+MIA,DFW,1,American Airlines,266
+MIA,DFW,1,Delta,227
+MIA,DFW,1,Frontier Airlines,7
+MIA,DFW,1,JetBlue Airways,23
+MIA,DFW,1,Spirit Airlines,61
+MIA,DFW,1,United,84
+MIA,DTW,0,American Airlines,14
+MIA,DTW,0,Delta,29
+MIA,DTW,0,Spirit Airlines,25
+MIA,DTW,1,American Airlines,145
+MIA,DTW,1,Delta,73
+MIA,DTW,1,Frontier Airlines,6
+MIA,DTW,1,JetBlue Airways,40
+MIA,DTW,1,Spirit Airlines,64
+MIA,DTW,1,United,114
+MIA,DTW,2,American Airlines,8
+MIA,DTW,2,Delta,4
+MIA,DTW,2,JetBlue Airways,10
+MIA,DTW,2,United,3
+MIA,EWR,0,American Airlines,69
+MIA,EWR,0,JetBlue Airways,96
+MIA,EWR,0,Spirit Airlines,19
+MIA,EWR,0,United,88
+MIA,EWR,1,American Airlines,55
+MIA,EWR,1,Delta,168
+MIA,EWR,1,JetBlue Airways,6
+MIA,EWR,1,Spirit Airlines,40
+MIA,EWR,1,United,6
+MIA,EWR,2,American Airlines,3
+MIA,EWR,2,Delta,8
+MIA,IAD,0,United,11
+MIA,IAD,1,American Airlines,82
+MIA,IAD,1,Delta,128
+MIA,IAD,1,United,58
+MIA,IAD,2,American Airlines,34
+MIA,IAD,2,Delta,1
+MIA,IAD,2,United,2
+MIA,JFK,0,American Airlines,157
+MIA,JFK,0,Delta,64
+MIA,JFK,0,JetBlue Airways,219
+MIA,JFK,1,American Airlines,13
+MIA,JFK,1,Delta,1
+MIA,JFK,1,JetBlue Airways,2
+MIA,JFK,1,United,49
+MIA,JFK,2,Delta,3
+MIA,JFK,2,United,4
+MIA,LAX,0,American Airlines,92
+MIA,LAX,0,JetBlue Airways,22
+MIA,LAX,1,American Airlines,126
+MIA,LAX,1,Delta,165
+MIA,LAX,1,Frontier Airlines,2
+MIA,LAX,1,JetBlue Airways,48
+MIA,LAX,1,Other,1
+MIA,LAX,1,Spirit Airlines,177
+MIA,LAX,1,United,176
+MIA,LAX,2,American Airlines,7
+MIA,LAX,2,Delta,52
+MIA,LAX,2,United,25
+MIA,LGA,0,American Airlines,168
+MIA,LGA,0,Delta,63
+MIA,LGA,0,Frontier Airlines,1
+MIA,LGA,0,JetBlue Airways,138
+MIA,LGA,0,Spirit Airlines,13
+MIA,LGA,1,American Airlines,82
+MIA,LGA,1,Delta,15
+MIA,LGA,1,Frontier Airlines,1
+MIA,LGA,1,JetBlue Airways,32
+MIA,LGA,1,Spirit Airlines,43
+MIA,LGA,1,United,102
+MIA,LGA,2,American Airlines,5
+MIA,LGA,2,Delta,4
+MIA,OAK,1,Delta,21
+MIA,OAK,1,Frontier Airlines,1
+MIA,OAK,1,Spirit Airlines,39
+MIA,OAK,2,Alaska Airlines,35
+MIA,OAK,2,American Airlines,3
+MIA,OAK,2,Delta,44
+MIA,OAK,2,Frontier Airlines,4
+MIA,OAK,2,United,136
+MIA,OAK,3,United,3
+MIA,ORD,0,American Airlines,105
+MIA,ORD,0,Spirit Airlines,17
+MIA,ORD,0,United,25
+MIA,ORD,1,American Airlines,275
+MIA,ORD,1,Delta,167
+MIA,ORD,1,JetBlue Airways,67
+MIA,ORD,1,Spirit Airlines,32
+MIA,ORD,1,United,23
+MIA,ORD,2,Delta,1
+MIA,ORD,2,JetBlue Airways,3
+MIA,ORD,3,American Airlines,7
+MIA,PHL,0,American Airlines,115
+MIA,PHL,0,Frontier Airlines,14
+MIA,PHL,0,Spirit Airlines,11
+MIA,PHL,1,American Airlines,152
+MIA,PHL,1,Delta,125
+MIA,PHL,1,Frontier Airlines,12
+MIA,PHL,1,JetBlue Airways,9
+MIA,PHL,1,Spirit Airlines,39
+MIA,PHL,1,United,79
+MIA,PHL,2,Delta,2
+MIA,PHL,2,JetBlue Airways,35
+MIA,SFO,0,American Airlines,33
+MIA,SFO,0,United,3
+MIA,SFO,1,Alaska Airlines,1
+MIA,SFO,1,American Airlines,92
+MIA,SFO,1,Delta,176
+MIA,SFO,1,Frontier Airlines,8
+MIA,SFO,1,JetBlue Airways,95
+MIA,SFO,1,United,168
+MIA,SFO,2,Alaska Airlines,3
+MIA,SFO,2,American Airlines,18
+MIA,SFO,2,Delta,22
+MIA,SFO,2,United,42
+OAK,ATL,1,Alaska Airlines,51
+OAK,ATL,1,Delta,102
+OAK,ATL,1,Frontier Airlines,6
+OAK,ATL,1,Spirit Airlines,93
+OAK,ATL,2,Alaska Airlines,93
+OAK,ATL,2,American Airlines,16
+OAK,ATL,2,Delta,184
+OAK,ATL,2,Spirit Airlines,14
+OAK,ATL,3,Delta,2
+OAK,BOS,1,Alaska Airlines,49
+OAK,BOS,1,American Airlines,10
+OAK,BOS,1,Delta,87
+OAK,BOS,1,Spirit Airlines,7
+OAK,BOS,2,Alaska Airlines,154
+OAK,BOS,2,American Airlines,13
+OAK,BOS,2,Delta,161
+OAK,BOS,3,Delta,1
+OAK,CLT,1,American Airlines,3
+OAK,CLT,1,Delta,15
+OAK,CLT,1,Frontier Airlines,5
+OAK,CLT,1,Spirit Airlines,17
+OAK,CLT,2,Alaska Airlines,152
+OAK,CLT,2,American Airlines,11
+OAK,CLT,2,Delta,180
+OAK,DEN,0,Frontier Airlines,11
+OAK,DEN,1,Alaska Airlines,127
+OAK,DEN,1,American Airlines,9
+OAK,DEN,1,Delta,166
+OAK,DEN,1,Frontier Airlines,10
+OAK,DEN,1,Spirit Airlines,50
+OAK,DEN,2,Alaska Airlines,86
+OAK,DEN,2,American Airlines,1
+OAK,DEN,2,Delta,9
+OAK,DFW,1,Alaska Airlines,71
+OAK,DFW,1,American Airlines,22
+OAK,DFW,1,Delta,51
+OAK,DFW,1,Frontier Airlines,14
+OAK,DFW,1,Spirit Airlines,125
+OAK,DFW,2,Alaska Airlines,115
+OAK,DFW,2,Delta,275
+OAK,DFW,2,Spirit Airlines,95
+OAK,DTW,0,Delta,1
+OAK,DTW,1,Alaska Airlines,21
+OAK,DTW,1,Delta,82
+OAK,DTW,1,Spirit Airlines,76
+OAK,DTW,2,Alaska Airlines,97
+OAK,DTW,2,American Airlines,6
+OAK,DTW,2,Delta,196
+OAK,DTW,3,Alaska Airlines,1
+OAK,EWR,0,Spirit Airlines,4
+OAK,EWR,1,Alaska Airlines,74
+OAK,EWR,1,Delta,109
+OAK,EWR,1,Spirit Airlines,40
+OAK,EWR,2,Alaska Airlines,23
+OAK,EWR,2,American Airlines,10
+OAK,EWR,2,Delta,52
+OAK,IAD,1,Alaska Airlines,65
+OAK,IAD,1,Delta,86
+OAK,IAD,2,Alaska Airlines,48
+OAK,IAD,2,American Airlines,3
+OAK,IAD,2,Delta,61
+OAK,JFK,1,Alaska Airlines,87
+OAK,JFK,1,Delta,134
+OAK,JFK,2,Alaska Airlines,59
+OAK,JFK,2,American Airlines,19
+OAK,JFK,2,Delta,28
+OAK,LAX,0,Delta,42
+OAK,LAX,0,Spirit Airlines,22
+OAK,LAX,1,Alaska Airlines,152
+OAK,LAX,1,American Airlines,11
+OAK,LAX,1,Delta,40
+OAK,LAX,1,Frontier Airlines,2
+OAK,LAX,1,Other,1
+OAK,LAX,1,Spirit Airlines,77
+OAK,LAX,2,Alaska Airlines,113
+OAK,LGA,1,Delta,3
+OAK,LGA,1,Spirit Airlines,1
+OAK,LGA,2,Alaska Airlines,259
+OAK,LGA,2,American Airlines,1
+OAK,LGA,2,Delta,426
+OAK,LGA,3,Delta,1
+OAK,MIA,1,American Airlines,5
+OAK,MIA,1,Delta,14
+OAK,MIA,1,Frontier Airlines,8
+OAK,MIA,1,Spirit Airlines,22
+OAK,MIA,2,Alaska Airlines,150
+OAK,MIA,2,American Airlines,8
+OAK,MIA,2,Delta,142
+OAK,MIA,3,Alaska Airlines,1
+OAK,ORD,0,Spirit Airlines,11
+OAK,ORD,1,Alaska Airlines,127
+OAK,ORD,1,Delta,150
+OAK,ORD,1,Spirit Airlines,124
+OAK,ORD,2,Alaska Airlines,26
+OAK,ORD,2,American Airlines,40
+OAK,ORD,2,Delta,30
+OAK,PHL,0,Spirit Airlines,8
+OAK,PHL,1,Alaska Airlines,23
+OAK,PHL,1,American Airlines,6
+OAK,PHL,1,Delta,16
+OAK,PHL,1,Frontier Airlines,9
+OAK,PHL,1,Spirit Airlines,26
+OAK,PHL,2,Alaska Airlines,158
+OAK,PHL,2,American Airlines,6
+OAK,PHL,2,Delta,222
+OAK,PHL,3,Alaska Airlines,2
+OAK,PHL,3,Delta,1
+OAK,SFO,1,Alaska Airlines,164
+OAK,SFO,1,American Airlines,43
+OAK,SFO,1,Delta,243
+OAK,SFO,2,Alaska Airlines,12
+OAK,SFO,2,American Airlines,3
+OAK,SFO,2,Delta,9
+ORD,ATL,0,American Airlines,47
+ORD,ATL,0,Delta,78
+ORD,ATL,0,Spirit Airlines,27
+ORD,ATL,0,United,62
+ORD,ATL,1,American Airlines,165
+ORD,ATL,1,Delta,76
+ORD,ATL,1,Frontier Airlines,6
+ORD,ATL,1,JetBlue Airways,39
+ORD,ATL,1,Spirit Airlines,74
+ORD,ATL,1,United,21
+ORD,ATL,2,American Airlines,2
+ORD,ATL,2,Delta,1
+ORD,ATL,2,Other,3
+ORD,ATL,2,United,2
+ORD,ATL,3,United,9
+ORD,BOS,0,American Airlines,179
+ORD,BOS,0,Delta,51
+ORD,BOS,0,JetBlue Airways,146
+ORD,BOS,0,United,91
+ORD,BOS,1,American Airlines,113
+ORD,BOS,1,Delta,70
+ORD,BOS,1,Frontier Airlines,3
+ORD,BOS,1,JetBlue Airways,59
+ORD,BOS,1,Other,9
+ORD,BOS,1,Spirit Airlines,16
+ORD,BOS,1,United,54
+ORD,BOS,2,American Airlines,1
+ORD,BOS,2,Delta,2
+ORD,BOS,2,United,11
+ORD,BOS,3,Other,3
+ORD,CLT,0,American Airlines,135
+ORD,CLT,0,United,43
+ORD,CLT,1,American Airlines,364
+ORD,CLT,1,Delta,132
+ORD,CLT,1,JetBlue Airways,2
+ORD,CLT,1,Spirit Airlines,43
+ORD,CLT,1,United,25
+ORD,CLT,2,American Airlines,8
+ORD,CLT,2,JetBlue Airways,4
+ORD,CLT,2,United,4
+ORD,CLT,3,American Airlines,18
+ORD,CLT,3,Other,1
+ORD,DEN,0,American Airlines,55
+ORD,DEN,0,Frontier Airlines,1
+ORD,DEN,0,United,136
+ORD,DEN,1,American Airlines,53
+ORD,DEN,1,Delta,98
+ORD,DEN,1,Frontier Airlines,5
+ORD,DEN,1,JetBlue Airways,2
+ORD,DEN,1,Other,10
+ORD,DEN,1,United,40
+ORD,DEN,2,American Airlines,1
+ORD,DEN,3,Other,2
+ORD,DFW,0,American Airlines,163
+ORD,DFW,0,Spirit Airlines,17
+ORD,DFW,0,United,64
+ORD,DFW,1,American Airlines,102
+ORD,DFW,1,Delta,177
+ORD,DFW,1,Frontier Airlines,6
+ORD,DFW,1,JetBlue Airways,4
+ORD,DFW,1,Other,2
+ORD,DFW,1,Spirit Airlines,136
+ORD,DFW,1,United,44
+ORD,DFW,2,American Airlines,10
+ORD,DFW,2,Other,2
+ORD,DFW,2,United,1
+ORD,DFW,3,American Airlines,28
+ORD,DFW,3,Other,1
+ORD,DTW,0,American Airlines,58
+ORD,DTW,0,Delta,85
+ORD,DTW,0,United,60
+ORD,DTW,1,American Airlines,33
+ORD,DTW,1,Delta,1
+ORD,DTW,1,JetBlue Airways,8
+ORD,DTW,1,United,7
+ORD,DTW,2,American Airlines,4
+ORD,DTW,2,Other,3
+ORD,DTW,2,United,2
+ORD,DTW,3,United,2
+ORD,EWR,0,American Airlines,99
+ORD,EWR,0,JetBlue Airways,97
+ORD,EWR,0,United,172
+ORD,EWR,1,American Airlines,14
+ORD,EWR,1,Delta,80
+ORD,EWR,1,JetBlue Airways,1
+ORD,EWR,1,Other,8
+ORD,EWR,1,Spirit Airlines,84
+ORD,EWR,1,United,99
+ORD,EWR,2,American Airlines,1
+ORD,EWR,3,Other,1
+ORD,IAD,0,United,67
+ORD,IAD,1,American Airlines,65
+ORD,IAD,1,Delta,82
+ORD,IAD,1,United,73
+ORD,IAD,2,American Airlines,16
+ORD,IAD,2,United,7
+ORD,IAD,3,Other,2
+ORD,IAD,3,United,17
+ORD,JFK,0,American Airlines,56
+ORD,JFK,0,Delta,60
+ORD,JFK,0,JetBlue Airways,61
+ORD,JFK,1,American Airlines,78
+ORD,JFK,1,Delta,16
+ORD,JFK,1,JetBlue Airways,6
+ORD,JFK,1,United,658
+ORD,JFK,2,American Airlines,1
+ORD,JFK,2,Delta,3
+ORD,JFK,2,United,3
+ORD,JFK,3,Other,1
+ORD,LAX,0,American Airlines,126
+ORD,LAX,0,Spirit Airlines,39
+ORD,LAX,0,United,131
+ORD,LAX,1,Alaska Airlines,105
+ORD,LAX,1,American Airlines,206
+ORD,LAX,1,Delta,171
+ORD,LAX,1,Frontier Airlines,4
+ORD,LAX,1,JetBlue Airways,15
+ORD,LAX,1,Other,10
+ORD,LAX,1,Spirit Airlines,127
+ORD,LAX,1,United,156
+ORD,LAX,2,American Airlines,2
+ORD,LAX,2,Delta,3
+ORD,LGA,0,American Airlines,203
+ORD,LGA,0,Delta,111
+ORD,LGA,0,JetBlue Airways,189
+ORD,LGA,0,United,193
+ORD,LGA,1,American Airlines,211
+ORD,LGA,1,JetBlue Airways,18
+ORD,LGA,1,Spirit Airlines,45
+ORD,LGA,1,United,39
+ORD,LGA,2,Delta,1
+ORD,LGA,2,United,3
+ORD,LGA,3,Other,1
+ORD,MIA,0,American Airlines,102
+ORD,MIA,0,Spirit Airlines,22
+ORD,MIA,0,United,28
+ORD,MIA,1,American Airlines,349
+ORD,MIA,1,Delta,145
+ORD,MIA,1,Frontier Airlines,2
+ORD,MIA,1,JetBlue Airways,52
+ORD,MIA,1,Spirit Airlines,36
+ORD,MIA,1,United,37
+ORD,MIA,2,JetBlue Airways,2
+ORD,MIA,2,United,1
+ORD,MIA,3,Other,1
+ORD,OAK,0,Spirit Airlines,13
+ORD,OAK,1,Alaska Airlines,56
+ORD,OAK,1,Delta,45
+ORD,OAK,1,Spirit Airlines,89
+ORD,OAK,1,United,152
+ORD,OAK,2,Alaska Airlines,2
+ORD,OAK,2,American Airlines,6
+ORD,OAK,2,Delta,15
+ORD,OAK,2,United,40
+ORD,PHL,0,American Airlines,100
+ORD,PHL,0,United,76
+ORD,PHL,1,American Airlines,94
+ORD,PHL,1,Delta,78
+ORD,PHL,1,Frontier Airlines,15
+ORD,PHL,1,JetBlue Airways,4
+ORD,PHL,1,Other,2
+ORD,PHL,1,Spirit Airlines,48
+ORD,PHL,1,United,1
+ORD,PHL,2,American Airlines,2
+ORD,PHL,2,JetBlue Airways,15
+ORD,PHL,2,United,3
+ORD,PHL,3,American Airlines,3
+ORD,PHL,3,Other,2
+ORD,SFO,0,Alaska Airlines,17
+ORD,SFO,0,American Airlines,43
+ORD,SFO,0,United,151
+ORD,SFO,1,Alaska Airlines,28
+ORD,SFO,1,American Airlines,86
+ORD,SFO,1,Delta,95
+ORD,SFO,1,Frontier Airlines,7
+ORD,SFO,1,JetBlue Airways,13
+ORD,SFO,1,Other,1
+ORD,SFO,1,United,204
+ORD,SFO,2,Alaska Airlines,1
+ORD,SFO,2,American Airlines,9
+ORD,SFO,2,Delta,4
+ORD,SFO,2,United,10
+PHL,ATL,0,American Airlines,49
+PHL,ATL,0,Delta,119
+PHL,ATL,0,Frontier Airlines,68
+PHL,ATL,0,Spirit Airlines,13
+PHL,ATL,1,American Airlines,120
+PHL,ATL,1,Frontier Airlines,18
+PHL,ATL,1,JetBlue Airways,10
+PHL,ATL,1,Spirit Airlines,60
+PHL,ATL,1,United,83
+PHL,ATL,2,American Airlines,3
+PHL,ATL,2,JetBlue Airways,2
+PHL,ATL,2,United,1
+PHL,BOS,0,American Airlines,120
+PHL,BOS,0,Delta,40
+PHL,BOS,0,Frontier Airlines,12
+PHL,BOS,0,JetBlue Airways,37
+PHL,BOS,1,American Airlines,15
+PHL,BOS,1,Delta,2
+PHL,BOS,1,Spirit Airlines,6
+PHL,BOS,1,United,80
+PHL,CLT,0,American Airlines,117
+PHL,CLT,0,Frontier Airlines,19
+PHL,CLT,1,American Airlines,282
+PHL,CLT,1,Delta,88
+PHL,CLT,1,Frontier Airlines,11
+PHL,CLT,1,JetBlue Airways,29
+PHL,CLT,1,Spirit Airlines,62
+PHL,CLT,1,United,68
+PHL,CLT,2,American Airlines,12
+PHL,CLT,2,United,1
+PHL,DEN,0,American Airlines,30
+PHL,DEN,0,Frontier Airlines,23
+PHL,DEN,0,United,33
+PHL,DEN,1,American Airlines,130
+PHL,DEN,1,Delta,104
+PHL,DEN,1,Frontier Airlines,22
+PHL,DEN,1,JetBlue Airways,25
+PHL,DEN,1,Other,4
+PHL,DEN,1,Spirit Airlines,1
+PHL,DEN,1,United,114
+PHL,DEN,2,American Airlines,3
+PHL,DEN,2,Delta,3
+PHL,DEN,2,JetBlue Airways,3
+PHL,DEN,2,United,2
+PHL,DFW,0,American Airlines,123
+PHL,DFW,0,Frontier Airlines,16
+PHL,DFW,0,Spirit Airlines,14
+PHL,DFW,1,American Airlines,242
+PHL,DFW,1,Delta,171
+PHL,DFW,1,Frontier Airlines,9
+PHL,DFW,1,Other,1
+PHL,DFW,1,Spirit Airlines,96
+PHL,DFW,1,United,92
+PHL,DFW,2,American Airlines,5
+PHL,DFW,2,JetBlue Airways,4
+PHL,DFW,2,United,5
+PHL,DFW,3,American Airlines,19
+PHL,DTW,0,American Airlines,45
+PHL,DTW,0,Delta,65
+PHL,DTW,0,Spirit Airlines,17
+PHL,DTW,1,Alaska Airlines,1
+PHL,DTW,1,American Airlines,53
+PHL,DTW,1,Delta,40
+PHL,DTW,1,Frontier Airlines,11
+PHL,DTW,1,JetBlue Airways,35
+PHL,DTW,1,Spirit Airlines,70
+PHL,DTW,1,United,88
+PHL,DTW,2,American Airlines,16
+PHL,DTW,2,Delta,5
+PHL,DTW,2,JetBlue Airways,1
+PHL,DTW,2,United,1
+PHL,EWR,0,United,32
+PHL,EWR,1,American Airlines,255
+PHL,EWR,1,Delta,154
+PHL,EWR,1,JetBlue Airways,32
+PHL,EWR,1,United,53
+PHL,EWR,2,American Airlines,38
+PHL,EWR,2,Delta,4
+PHL,IAD,1,American Airlines,111
+PHL,IAD,1,Delta,90
+PHL,IAD,1,United,100
+PHL,IAD,2,American Airlines,35
+PHL,IAD,2,Delta,12
+PHL,IAD,2,United,13
+PHL,JFK,1,American Airlines,145
+PHL,JFK,1,Delta,102
+PHL,JFK,1,JetBlue Airways,106
+PHL,JFK,1,United,7
+PHL,JFK,2,American Airlines,2
+PHL,JFK,2,Delta,17
+PHL,JFK,2,JetBlue Airways,1
+PHL,JFK,2,United,54
+PHL,LAX,0,American Airlines,91
+PHL,LAX,0,Spirit Airlines,13
+PHL,LAX,1,Alaska Airlines,6
+PHL,LAX,1,American Airlines,312
+PHL,LAX,1,Delta,167
+PHL,LAX,1,Frontier Airlines,12
+PHL,LAX,1,JetBlue Airways,35
+PHL,LAX,1,Other,8
+PHL,LAX,1,Spirit Airlines,81
+PHL,LAX,1,United,211
+PHL,LAX,2,American Airlines,5
+PHL,LAX,2,Delta,21
+PHL,LAX,2,JetBlue Airways,5
+PHL,LAX,2,United,8
+PHL,LGA,1,American Airlines,274
+PHL,LGA,1,Delta,150
+PHL,LGA,1,JetBlue Airways,176
+PHL,LGA,1,United,176
+PHL,LGA,2,American Airlines,71
+PHL,LGA,2,Delta,22
+PHL,LGA,2,United,1
+PHL,MIA,0,American Airlines,106
+PHL,MIA,0,Frontier Airlines,9
+PHL,MIA,0,Spirit Airlines,11
+PHL,MIA,1,American Airlines,177
+PHL,MIA,1,Delta,119
+PHL,MIA,1,Frontier Airlines,19
+PHL,MIA,1,JetBlue Airways,12
+PHL,MIA,1,Spirit Airlines,44
+PHL,MIA,1,United,70
+PHL,MIA,2,JetBlue Airways,9
+PHL,OAK,0,Spirit Airlines,12
+PHL,OAK,1,Alaska Airlines,14
+PHL,OAK,1,American Airlines,1
+PHL,OAK,1,Delta,25
+PHL,OAK,1,Frontier Airlines,6
+PHL,OAK,1,Spirit Airlines,13
+PHL,OAK,2,Alaska Airlines,10
+PHL,OAK,2,American Airlines,5
+PHL,OAK,2,Delta,41
+PHL,OAK,2,Frontier Airlines,1
+PHL,OAK,2,United,248
+PHL,OAK,3,United,2
+PHL,ORD,0,American Airlines,109
+PHL,ORD,0,United,82
+PHL,ORD,1,American Airlines,108
+PHL,ORD,1,Delta,64
+PHL,ORD,1,Frontier Airlines,11
+PHL,ORD,1,JetBlue Airways,19
+PHL,ORD,1,Other,4
+PHL,ORD,1,Spirit Airlines,41
+PHL,ORD,1,United,2
+PHL,ORD,2,American Airlines,2
+PHL,ORD,2,JetBlue Airways,2
+PHL,ORD,2,United,1
+PHL,ORD,3,American Airlines,4
+PHL,SFO,0,American Airlines,38
+PHL,SFO,0,United,16
+PHL,SFO,1,Alaska Airlines,22
+PHL,SFO,1,American Airlines,154
+PHL,SFO,1,Delta,99
+PHL,SFO,1,Frontier Airlines,17
+PHL,SFO,1,JetBlue Airways,45
+PHL,SFO,1,Other,6
+PHL,SFO,1,United,116
+PHL,SFO,2,American Airlines,18
+PHL,SFO,2,Delta,46
+PHL,SFO,2,JetBlue Airways,2
+PHL,SFO,2,United,28
+SFO,ATL,0,Delta,104
+SFO,ATL,0,Frontier Airlines,5
+SFO,ATL,0,United,15
+SFO,ATL,1,Alaska Airlines,163
+SFO,ATL,1,American Airlines,126
+SFO,ATL,1,Delta,84
+SFO,ATL,1,Frontier Airlines,17
+SFO,ATL,1,JetBlue Airways,57
+SFO,ATL,1,United,140
+SFO,ATL,2,Alaska Airlines,2
+SFO,ATL,2,American Airlines,5
+SFO,ATL,2,Delta,63
+SFO,ATL,2,United,22
+SFO,BOS,0,Alaska Airlines,17
+SFO,BOS,0,American Airlines,71
+SFO,BOS,0,Delta,28
+SFO,BOS,0,JetBlue Airways,67
+SFO,BOS,0,United,68
+SFO,BOS,1,Alaska Airlines,87
+SFO,BOS,1,American Airlines,167
+SFO,BOS,1,Delta,124
+SFO,BOS,1,JetBlue Airways,93
+SFO,BOS,1,Other,15
+SFO,BOS,1,United,126
+SFO,BOS,2,Alaska Airlines,2
+SFO,BOS,2,American Airlines,7
+SFO,BOS,2,Delta,8
+SFO,BOS,2,JetBlue Airways,1
+SFO,BOS,2,United,26
+SFO,CLT,0,American Airlines,64
+SFO,CLT,1,Alaska Airlines,124
+SFO,CLT,1,American Airlines,159
+SFO,CLT,1,Delta,140
+SFO,CLT,1,Frontier Airlines,27
+SFO,CLT,1,JetBlue Airways,37
+SFO,CLT,1,United,152
+SFO,CLT,2,Alaska Airlines,14
+SFO,CLT,2,American Airlines,48
+SFO,CLT,2,Delta,8
+SFO,CLT,2,United,43
+SFO,DEN,0,Frontier Airlines,30
+SFO,DEN,0,United,136
+SFO,DEN,1,Alaska Airlines,116
+SFO,DEN,1,American Airlines,88
+SFO,DEN,1,Delta,109
+SFO,DEN,1,Frontier Airlines,8
+SFO,DEN,1,Other,13
+SFO,DEN,1,United,128
+SFO,DEN,2,Alaska Airlines,25
+SFO,DEN,2,Delta,1
+SFO,DEN,2,United,4
+SFO,DFW,0,Alaska Airlines,15
+SFO,DFW,0,American Airlines,127
+SFO,DFW,0,Frontier Airlines,10
+SFO,DFW,0,United,33
+SFO,DFW,1,Alaska Airlines,46
+SFO,DFW,1,American Airlines,69
+SFO,DFW,1,Delta,108
+SFO,DFW,1,Frontier Airlines,18
+SFO,DFW,1,JetBlue Airways,1
+SFO,DFW,1,Other,14
+SFO,DFW,1,United,109
+SFO,DFW,2,American Airlines,3
+SFO,DFW,2,United,9
+SFO,DTW,0,Delta,49
+SFO,DTW,1,Alaska Airlines,103
+SFO,DTW,1,American Airlines,97
+SFO,DTW,1,Delta,118
+SFO,DTW,1,Frontier Airlines,23
+SFO,DTW,1,JetBlue Airways,51
+SFO,DTW,1,United,182
+SFO,DTW,2,Alaska Airlines,9
+SFO,DTW,2,American Airlines,16
+SFO,DTW,2,Delta,40
+SFO,DTW,2,United,32
+SFO,EWR,0,Alaska Airlines,43
+SFO,EWR,0,American Airlines,38
+SFO,EWR,0,JetBlue Airways,18
+SFO,EWR,0,United,120
+SFO,EWR,1,Alaska Airlines,50
+SFO,EWR,1,American Airlines,91
+SFO,EWR,1,Delta,125
+SFO,EWR,1,JetBlue Airways,41
+SFO,EWR,1,Other,9
+SFO,EWR,1,United,169
+SFO,EWR,2,Alaska Airlines,1
+SFO,EWR,2,American Airlines,7
+SFO,EWR,2,Delta,9
+SFO,EWR,2,United,11
+SFO,IAD,0,Alaska Airlines,13
+SFO,IAD,0,American Airlines,12
+SFO,IAD,0,United,82
+SFO,IAD,1,Alaska Airlines,63
+SFO,IAD,1,American Airlines,62
+SFO,IAD,1,Delta,101
+SFO,IAD,1,United,191
+SFO,IAD,2,Alaska Airlines,12
+SFO,IAD,2,American Airlines,36
+SFO,IAD,2,Delta,26
+SFO,IAD,2,United,19
+SFO,JFK,0,Alaska Airlines,62
+SFO,JFK,0,American Airlines,128
+SFO,JFK,0,Delta,82
+SFO,JFK,0,JetBlue Airways,149
+SFO,JFK,0,United,35
+SFO,JFK,1,Alaska Airlines,15
+SFO,JFK,1,American Airlines,60
+SFO,JFK,1,Delta,34
+SFO,JFK,1,JetBlue Airways,30
+SFO,JFK,1,United,22
+SFO,JFK,2,American Airlines,9
+SFO,JFK,2,Delta,5
+SFO,JFK,2,JetBlue Airways,3
+SFO,JFK,2,United,1
+SFO,LAX,0,Alaska Airlines,133
+SFO,LAX,0,American Airlines,49
+SFO,LAX,0,Delta,103
+SFO,LAX,0,Frontier Airlines,4
+SFO,LAX,0,JetBlue Airways,28
+SFO,LAX,0,United,198
+SFO,LAX,1,Alaska Airlines,33
+SFO,LAX,1,American Airlines,46
+SFO,LAX,1,Delta,14
+SFO,LAX,1,Frontier Airlines,6
+SFO,LAX,1,Other,26
+SFO,LAX,1,United,4
+SFO,LAX,2,Alaska Airlines,3
+SFO,LAX,2,American Airlines,2
+SFO,LGA,1,Alaska Airlines,89
+SFO,LGA,1,American Airlines,155
+SFO,LGA,1,Delta,154
+SFO,LGA,1,JetBlue Airways,114
+SFO,LGA,1,United,229
+SFO,LGA,2,Alaska Airlines,38
+SFO,LGA,2,American Airlines,28
+SFO,LGA,2,Delta,39
+SFO,LGA,2,Frontier Airlines,2
+SFO,LGA,2,United,40
+SFO,MIA,0,American Airlines,47
+SFO,MIA,0,United,1
+SFO,MIA,1,Alaska Airlines,69
+SFO,MIA,1,American Airlines,124
+SFO,MIA,1,Delta,137
+SFO,MIA,1,Frontier Airlines,20
+SFO,MIA,1,JetBlue Airways,109
+SFO,MIA,1,Other,1
+SFO,MIA,1,United,143
+SFO,MIA,2,Alaska Airlines,43
+SFO,MIA,2,American Airlines,15
+SFO,MIA,2,Delta,5
+SFO,MIA,2,United,29
+SFO,OAK,1,Alaska Airlines,142
+SFO,OAK,1,American Airlines,5
+SFO,OAK,1,Delta,97
+SFO,OAK,1,United,192
+SFO,OAK,2,Alaska Airlines,1
+SFO,OAK,2,Delta,1
+SFO,OAK,2,United,1
+SFO,ORD,0,Alaska Airlines,12
+SFO,ORD,0,American Airlines,49
+SFO,ORD,0,United,137
+SFO,ORD,1,Alaska Airlines,79
+SFO,ORD,1,American Airlines,95
+SFO,ORD,1,Delta,128
+SFO,ORD,1,Frontier Airlines,4
+SFO,ORD,1,JetBlue Airways,3
+SFO,ORD,1,Other,10
+SFO,ORD,1,United,140
+SFO,ORD,2,Alaska Airlines,8
+SFO,ORD,2,American Airlines,8
+SFO,ORD,2,Delta,2
+SFO,ORD,2,United,14
+SFO,PHL,0,American Airlines,40
+SFO,PHL,0,United,16
+SFO,PHL,1,Alaska Airlines,59
+SFO,PHL,1,American Airlines,125
+SFO,PHL,1,Delta,110
+SFO,PHL,1,Frontier Airlines,18
+SFO,PHL,1,JetBlue Airways,35
+SFO,PHL,1,Other,12
+SFO,PHL,1,United,118
+SFO,PHL,2,Alaska Airlines,26
+SFO,PHL,2,American Airlines,16
+SFO,PHL,2,Delta,5
+SFO,PHL,2,JetBlue Airways,3
+SFO,PHL,2,United,23

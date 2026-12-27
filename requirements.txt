@@ -1,10 +1,10 @@
-streamlit
+# packages for the web app (Streamlit Community Cloud installs this file)
+# after the next training run, pin xgboost, keras and tensorflow to the versions in model/versions.txt
+streamlit>=1.50
+altair
 pandas
 numpy
-matplotlib
+xgboost
 shap
-joblib
-scikit-learn==1.6.1
-xgboost==3.2.0
-keras==3.15.1
-tensorflow-cpu
+keras
+tensorflow

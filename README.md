@@ -1,5 +1,4 @@
 # ✈️ US Flight Fare Prediction
-<<<<<<< HEAD
 
 ![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13-blue)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-orange)
@@ -48,7 +47,6 @@ This project predicts the price of a one-way US domestic flight ticket (`total_f
 ### 📦 Dataset
 
 **Source:** [Flight Prices (Expedia)](https://www.kaggle.com/datasets/dilwong/flightprices) by dilwong on Kaggle, file `itineraries.csv` (about 82 million rows).
->>>>>>> e30d9c1227b35311c2ca58430351ab70603d5073
 
 | Step | Result |
 |---|---|
@@ -62,11 +60,9 @@ Cleaning steps:
 - Set `stops` to the number of legs minus one
 - Took the airline of the first leg and grouped airlines below 1% into `Other`
 
-<<<<<<< HEAD
 ### Exploratory Data Analysis
 =======
 ### 🔎 Exploratory Data Analysis
->>>>>>> e30d9c1227b35311c2ca58430351ab70603d5073
 
 The fare is right-skewed: the median is about $304, the mean $338 and the maximum $3,408.
 
@@ -78,13 +74,11 @@ Average fares are highest close to departure and for June flights.
 
 ![Distance and duration](figures/eda_distance_duration.png)
 
-<<<<<<< HEAD
 ## Installation Steps
 =======
 ---
 
 ## 🚀 Installation Steps
->>>>>>> e30d9c1227b35311c2ca58430351ab70603d5073
 
 ```bash
 git clone https://github.com/Navylal/Flight-Price-Prediction.git
@@ -92,10 +86,8 @@ cd Flight-Price-Prediction
 
 python -m venv .venv
 .venv\Scripts\activate          # Windows
-<<<<<<< HEAD
 =======
 # source .venv/bin/activate     # Linux / macOS
->>>>>>> e30d9c1227b35311c2ca58430351ab70603d5073
 
 pip install -r requirements.txt
 streamlit run app.py
@@ -103,13 +95,11 @@ streamlit run app.py
 
 The trained models are included in `model/`, so the app runs without retraining. To retrain, run `notebooks/clean data.ipynb` and then `notebooks/modelling.ipynb` (written for Google Colab, adjust the data paths).
 
-<<<<<<< HEAD
 ## Model Description
 =======
 ---
 
 ## 🏗️ Model Description
->>>>>>> e30d9c1227b35311c2ca58430351ab70603d5073
 
 **Features (50 columns):** stops, duration, distance, a missing-distance flag, basic economy flag, days before departure, departure and arrival hour, day of week, month, and one-hot origin, destination and airline.
 
@@ -117,7 +107,6 @@ Missing distances (7.5%) are filled with the route median from the training data
 
 **Split:** 80/20, grouped by `legId` so the same flight leg is never in both train and test.
 
-<<<<<<< HEAD
 =======
 ### 🔄 Pipeline
 
@@ -151,7 +140,6 @@ Dense(1, linear)  → fare
 
 ### 📚 Models Compared
 
->>>>>>> e30d9c1227b35311c2ca58430351ab70603d5073
 | Model | Description |
 |---|---|
 | Ridge | Linear baseline |
@@ -162,13 +150,11 @@ Dense(1, linear)  → fare
 
 ![Neural network loss](figures/loss_fnn.png)
 
-<<<<<<< HEAD
 ## Results and Analysis
 =======
 ---
 
 ## 📊 Results and Analysis
->>>>>>> e30d9c1227b35311c2ca58430351ab70603d5073
 
 | Model | MAE (USD) | RMSE (USD) | R² | MAPE |
 |---|---|---|---|---|
@@ -182,7 +168,6 @@ Dense(1, linear)  → fare
 - The neural network is close to default XGBoost. It was not tuned with a parameter search, so the comparison with tuned XGBoost is not fully equal.
 - Expensive tickets (above about $1,000) are often predicted too low.
 
-<<<<<<< HEAD
 ![Actual vs predicted](figures/actual_vs_predicted.png)
 
 ### Split check (default XGBoost)
@@ -209,7 +194,6 @@ Ridge              ████████████████████�
 ![Actual vs predicted](figures/actual_vs_predicted.png)
 
 ### 🧪 Split check (default XGBoost)
->>>>>>> e30d9c1227b35311c2ca58430351ab70603d5073
 
 | Split | MAE | R² |
 |---|---|---|
@@ -219,11 +203,9 @@ Ridge              ████████████████████�
 
 The three results are close, so leakage between train and test appears to be small.
 
-<<<<<<< HEAD
 ### Feature ablation (default XGBoost)
 =======
 ### ✂️ Feature ablation (default XGBoost)
->>>>>>> e30d9c1227b35311c2ca58430351ab70603d5073
 
 | Removed group | MAE | R² |
 |---|---|---|
@@ -236,7 +218,6 @@ The three results are close, so leakage between train and test appears to be sma
 | Days before departure | 68.08 | 0.713 |
 | Duration | 65.77 | 0.724 |
 
-<<<<<<< HEAD
 ### Error analysis
 
 ![Error analysis](figures/error_analysis.png)
@@ -248,7 +229,6 @@ The three results are close, so leakage between train and test appears to be sma
 ![Error analysis](figures/error_analysis.png)
 
 ### 💡 Explainable AI (SHAP)
->>>>>>> e30d9c1227b35311c2ca58430351ab70603d5073
 
 Distance, basic economy and flight month are the three most influential features in both XGBoost and the neural network. The neural network SHAP values are in standardized units, not USD.
 
@@ -258,27 +238,14 @@ Distance, basic economy and flight month are the three most influential features
 
 ![SHAP days before departure](figures/shap_dependence_days_left.png)
 
-<<<<<<< HEAD
 ### Limitations
 =======
 ### 🚧 Limitations
->>>>>>> e30d9c1227b35311c2ca58430351ab70603d5073
 
 - US domestic flights only (16 airports), one booking site, searches from April to October 2022, prices in USD. The results do not generalize to Indonesia or other seasons.
 - American, Delta and United make up about 79% of the sample.
 - The predicted value is the price shown at search time, not the final transaction price.
 - Some route and airline combinations have very few rows, and the two models can disagree strongly there. The app shows a warning above 30% difference.
-
-<<<<<<< HEAD
-## Live Demo Link
-
-_add the Streamlit link here_
-=======
----
-
-## 🌐 Live Demo Link
-
-_add the Streamlit link here_
 
 ### 🎨 App Features
 - Fare prediction from two models side by side
@@ -324,4 +291,3 @@ Flight-Price-Prediction/
 GitHub: [@Navylal](https://github.com/Navylal)
 
 </div>
->>>>>>> e30d9c1227b35311c2ca58430351ab70603d5073

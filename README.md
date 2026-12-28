@@ -213,7 +213,7 @@ Distance, basic economy and flight month are the three most influential features
 
 ## 🌐 Live Demo Link
 
-_add the Streamlit link here_
+https://flight-price-prediction-uap.streamlit.app/
 
 ### 🎨 App Features
 - Fare prediction from two models side by side

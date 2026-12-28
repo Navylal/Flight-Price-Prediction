@@ -1,6 +1,3 @@
-# datasets are not pushed (expedia_sample.csv is 148 MB, GitHub rejects files above 100 MB)
-Dataset/
-
 .venv/
 venv/
 __pycache__/

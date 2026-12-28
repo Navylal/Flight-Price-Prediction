@@ -1,0 +1,4 @@
+model,MAE,RMSE,R2,MAPE_%
+"XGBoost (tuned), reference",60.025,92.995,0.756,20.071
+"XGBoost (tuned), log target",58.656,94.075,0.75,18.523
+XGBoost (tuned) + seats_remaining (reference only),59.313,91.69,0.763,19.905

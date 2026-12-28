@@ -86,10 +86,8 @@ cd Flight-Price-Prediction
 
 python -m venv .venv
 .venv\Scripts\activate          # Windows
-<<<<<<< HEAD
 =======
 # source .venv/bin/activate     # Linux / macOS
->>>>>>> e30d9c1227b35311c2ca58430351ab70603d5073
 
 pip install -r requirements.txt
 streamlit run app.py
